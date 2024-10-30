@@ -10,7 +10,7 @@ Interestingly, the camera was developed in collaboration with Toshiba, so it may
 
 Fujifilm began using ARM processors around 2006, as seen in models like the F30 and F80 EXR ([see CPU and OS History](CPU-and-OS-History-Table)). These models ran on a single-core [ARM 1136F-S CPU](https://en.wikipedia.org/wiki/ARM11) with the [Norti MiSPO RTOS](http://www.mispo.co.jp/document/no4guide.pdf).
 
-###  Classical antiquity (2010-2016)
+###  Classical Antiquity (2010-2016)
 
 With the introduction of the X100, Fujifilm migrated to a new and more powerful "EXR Processor" SoC that featured a dual-core ARM Cortex-R4 CPU running an unidentified RTOS (TBD). This ARMv7-R-based CPU lacks an MMU, instead implementing the simpler, potentially faster [ARM Protected Memory System Architecture](https://developer.arm.com/documentation/den0042/a/The-Memory-Protection-Unit). This architecture makes "EXR Processor" cameras somewhat more accessible for reverse engineering due to the absence of address translation, also making them easier to exploit.
 
