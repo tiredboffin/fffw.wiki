@@ -1,8 +1,8 @@
 | **Name**      | **Announcement Date** | **Processor** | **Kernel** | **SoC id** | **Image sensor** | **Comment**|
 | ------------- | --------------------- | ------------- |----------- | ---------- | ---------------- | ---------- |
 | S2PRO         | 01/30/02              |               |            |FF4127      |                  |            |
-| Finepix S7000 | 07/01/03              |Toshiba RBTX4927|VxWorks 5.5 Wind River Systems|| 1/1.7" Super CCD HR, 6.1M 2848x2136 ||
-| S3PRO         |02/05/04               |Toshiba TX49/H2 |VxWorks 5.5 Wind River Systems||Super CCD SR 6M/12M|Based on Nikon F80 Body|
+| Finepix S7000 | 07/01/03              |MIPS Toshiba TX4927|VxWorks 5.5 Wind River Systems|| 1/1.7" Super CCD HR, 6.1M 2848x2136 ||
+| S3PRO         |02/05/04               |MIPS Toshiba TX49/H2|VxWorks 5.5 Wind River Systems||Super CCD SR 6M/12M|Based on Nikon F80 Body|
 |F30            |05/01/06               |ARM1136F-S      |Norti(c) MiSPO||||
 |S5PRO|09/25/06|Real Photo Processor Pro Hitachi Hi8-2600|||Super CCD 12M?|Based on Nikon D200 Body|
 |F80EXR|02/01/10|ARM1136F-S|Norti(c) MiSPO|FF4221|||
