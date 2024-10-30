@@ -31,7 +31,7 @@
 |XE2S|01/15/16|EXR Processor II Cortex-R4F||FF4227|X-Trans CMOS II 16M||
 |XPRO2|01/15/16|X Processor Pro Cortex-A7|ThreadX SMP|FF4229|X-Trans CMOS III 24M||
 |XT2|07/07/16|X Processor Pro Cortex-A7|ThreadX SMP|FF4229|X-Trans CMOS III 24M||
-|GFX50S|09/19/16|X Processor 4 Cortex-A7|ThreadX SMP||51.4MP sensor||
+|GFX50S|09/19/16|X Processor Pro Cortex-A7|ThreadX SMP||51.4MP sensor||
 |X100F|01/19/17|X Processor Pro Cortex-A7|ThreadX SMP|FF4229|X-Trans CMOS III 24M||
 |XT20|01/19/17|X Processor Pro Cortex-A7|ThreadX SMP|FF4229|X-Trans CMOS III 24M||
 |XE3|09/07/17|X Processor Pro Cortex-A7|ThreadX SMP|FF4229|X-Trans CMOS III 24M||
