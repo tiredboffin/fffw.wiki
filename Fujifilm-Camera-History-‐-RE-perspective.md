@@ -1,16 +1,16 @@
 Based on [[CPU-and-OS-History-Table]] 
 
-### Prehistory
+## Prehistory
 
 The Fujifilm Fujix DS-1P camera, released in 1988, is considered the first "truly digital" camera. However, it is likely not very feasible to reverse-engineer today, as finding both the necessary software and compatible hardware is extremely difficult, if not impossible.
 
 Interestingly, the camera was developed in collaboration with Toshiba, so it may not be a coincidence that several Fujifilm digital cameras utilized Toshiba MIPS CPUs until at least 2003–2004, such as the FinePix S7000 bridge camera.
 
-### Ancient History (2006-2010)
+## Ancient History (2006-2010)
 
 Fujifilm began using ARM processors around 2006, as seen in models like the F30 and F80 EXR ([see CPU and OS History](CPU-and-OS-History-Table)). These models ran on a single-core [ARM 1136F-S CPU](https://en.wikipedia.org/wiki/ARM11) with the [Norti MiSPO RTOS](http://www.mispo.co.jp/document/no4guide.pdf).
 
-###  Classical Antiquity (2010-2016)
+##  Classical Antiquity (2010-2016)
 
 With the introduction of the X100, Fujifilm migrated to a new and more powerful "EXR Processor" SoC that featured a dual-core ARM Cortex-R4 CPU running an unidentified RTOS (TBD). This ARMv7-R-based CPU lacks an MMU, instead implementing the simpler, potentially faster [ARM Protected Memory System Architecture](https://developer.arm.com/documentation/den0042/a/The-Memory-Protection-Unit). This architecture makes "EXR Processor" cameras somewhat more accessible for reverse engineering due to the absence of address translation, also making them easier to exploit.
 
@@ -32,7 +32,7 @@ With the X-T3, the "X Processor Pro" was upgraded to the "X Processor 4," featur
 
 Starting with the X-H1, some cameras also include a Renesas RX module (and later, an RL78 module), believed to control in-body image stabilization (IBIS), though this remains to be confirmed.
 
-### Modern History (2022-)
+## Modern History (2022-)
 
 The new "X Processor 5" SoC was first introduced in the X-T5 camera. This SoC is based on a quad-core ARM Cortex-A53 and runs the ThreadX SMP ARM64 RTOS, with Linux handling some network-related tasks.
 
