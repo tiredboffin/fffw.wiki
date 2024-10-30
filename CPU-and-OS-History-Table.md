@@ -20,8 +20,6 @@
 |XA1|09/17/13|EXR Processor II Cortex-R4F|||Bayer CMOS 16M||
 |XT1|01/28/14|EXR Processor II Cortex-R4F||FF4227|X-Trans CMOS II 16M||
 |X30|08/26/14|EXR Processor II Cortex-R4F||FF4227|X-Trans CMOS II 2/3||
-|XA1|08/26/14|EXR Processor II Cortex-R4F||FF4227|CMOS Bayer APC 16M||
-|XA2|08/26/14|EXR Processor II Cortex-R4F||FF4227|CMOS Bayer APC 16M||
 |XE2|08/26/14|EXR Processor II Cortex-R4F||FF4227|X-Trans CMOS II 16M||
 |XM1|08/26/14|EXR Processor II Cortex-R4F||FF4227|X-Trans CMOS 16M||
 |XQ1|08/26/14|EXR Processor II Cortex-R4F||FF4227|X-Trans CMOS II 2/3||
