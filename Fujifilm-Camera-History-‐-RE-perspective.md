@@ -8,7 +8,7 @@ Interestingly, the camera was developed in collaboration with Toshiba, so it may
 
 ### Ancient History (2006-2010)
 
-Fujifilm began using ARM processors around 2006, as seen in models like the F30 and F80 EXR ([see CPU and OS History](CPU-and-OS-History)). These models ran on a single-core [ARM 1136F-S CPU](https://en.wikipedia.org/wiki/ARM11) with the [Norti MiSPO RTOS](http://www.mispo.co.jp/document/no4guide.pdf).
+Fujifilm began using ARM processors around 2006, as seen in models like the F30 and F80 EXR ([see CPU and OS History](CPU-and-OS-History-Table)). These models ran on a single-core [ARM 1136F-S CPU](https://en.wikipedia.org/wiki/ARM11) with the [Norti MiSPO RTOS](http://www.mispo.co.jp/document/no4guide.pdf).
 
 ###  Classical antiquity (2010-2016)
 
