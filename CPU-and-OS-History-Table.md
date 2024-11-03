@@ -16,8 +16,8 @@
 |XE1|09/06/12|EXR Pro Cortex-R4F||FF4224, FF4226|X-Trans CMOS 16M||
 |XF1|09/17/12|EXR Processor Cortex-R4F||FF4224 + ?|EXR CMOS 2/3 12M||
 |HS50EXR|01/07/13|EXR Processor II Cortex-R4F|||||
-|X100S|01/07/13|EXR Processor II Cortex-R4F||FF4227|X-Trans CMOS II 16M||
-|XA1|09/17/13|EXR Processor II Cortex-R4F|||Bayer CMOS 16M||
+|X100S|01/07/13|EXR Processor II Cortex-R4F|||X-Trans CMOS II 16M||
+|XA1|09/17/13|EXR Processor II Cortex-R4F||FF4227|Bayer CMOS 16M||
 |XT1|01/28/14|EXR Processor II Cortex-R4F||FF4227|X-Trans CMOS II 16M||
 |X30|08/26/14|EXR Processor II Cortex-R4F||FF4227|X-Trans CMOS II 2/3||
 |XE2|08/26/14|EXR Processor II Cortex-R4F||FF4227|X-Trans CMOS II 16M||
