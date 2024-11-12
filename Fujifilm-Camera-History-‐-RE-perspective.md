@@ -4,7 +4,7 @@ Based on [[CPU-and-OS-History-Table]]
 
 The Fujifilm Fujix DS-1P camera, released in 1988, is considered the first "truly digital" camera. However, it is likely not very feasible to reverse-engineer today, as finding both the necessary software and compatible hardware is extremely difficult, if not impossible.
 
-Interestingly, the camera was developed in collaboration with Toshiba, so it may not be a coincidence that several Fujifilm digital cameras utilized Toshiba MIPS CPUs until at least 2003–2004, such as the FinePix S7000 bridge camera.
+*Note:* Interestingly, the camera was developed in collaboration with Toshiba, so it may not be a coincidence that several Fujifilm digital cameras utilized Toshiba MIPS CPUs until at least 2003–2004, such as the FinePix S7000 bridge camera.
 
 ## Ancient History (2006-2010)
 
@@ -12,7 +12,9 @@ Fujifilm began using ARM processors around 2006, as seen in models like the F30 
 
 ##  Classical Antiquity (2010-2016)
 
-With the introduction of the X100, Fujifilm migrated to a new and more powerful "EXR Processor" SoC that featured a dual-core ARM Cortex-R4 CPU running an unidentified RTOS (TBD). This ARMv7-R-based CPU lacks an MMU, instead implementing the simpler, potentially faster [ARM Protected Memory System Architecture](https://developer.arm.com/documentation/den0042/a/The-Memory-Protection-Unit). This architecture makes "EXR Processor" cameras somewhat more accessible for reverse engineering due to the absence of address translation, also making them easier to exploit.
+With the introduction of the X100, Fujifilm migrated to a new and more powerful "EXR Processor" SoC that featured a dual ARM Cortex-R4F CPU running an unidentified RTOS (TBD). This ARMv7-R-based CPU lacks an MMU, instead implementing the simpler, potentially faster [ARM Protected Memory System Architecture](https://developer.arm.com/documentation/den0042/a/The-Memory-Protection-Unit). This architecture makes "EXR Processor" cameras somewhat more accessible for reverse engineering due to the absence of address translation, also making them easier to exploit.
+
+_Note_: Dual-processor Cortex-R4 systems are not standard, and the SoC has other unique characteristics. For more details, see [[EXR Processor]].
 
 In 2012, the original "EXR Processor" SoC was upgraded to the "EXR Pro Processor" design, first seen in the X-E1 and X-Pro1 models. This update added an image processing co-processor as a standalone module while retaining the original "EXR Processor" as the primary SoC.
 
