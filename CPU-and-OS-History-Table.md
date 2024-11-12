@@ -5,28 +5,28 @@
 | S3PRO         |02/05/04               |MIPS Toshiba TX49/H2|VxWorks 5.5 Wind River Systems||Super CCD SR 6M/12M|Based on Nikon F80 Body|
 |F30            |05/01/06               |ARM1136F-S      |Norti(c) MiSPO||||
 |S5PRO|09/25/06|Real Photo Processor Pro Hitachi Hi8-2600|||Super CCD 12M?|Based on Nikon D200 Body|
-|F80EXR|02/01/10|ARM1136F-S|Norti(c) MiSPO|FF4221|||
+|F40fd|04/01/07|Real Photo Processor II|Norti(c) MiSPO||Super CCD HR VI 8.3M 1/1.6" ||
+|Finepix F80EXR|02/01/10|ARM1136F-S|Norti(c) MiSPO|FF4221|1/2" 12M||
 |X100|09/19/10|EXR Processor Cortex-R4F||FF4224|EXR CMOS APC 12M||
-|X10|09/01/11|EXR Processor Cortex-R4F||FF4224|EXR CMOS 2/3 12M||
-|XS1|09/24/11|EXR Processor Cortex-R4F||FF4224|EXR CMOS 2/3 12M||
-|F660|11/08/11|EXR Processor Cortex-R4F||FF4224|||
-|XS1|11/24/11|EXR Processor Cortex-R4F||FF4224|||
-|HS30EXR|01/05/12|EXR Processor Cortex-R4F||FF4224|EXR CMOS ½ 16M||
+|X10|09/01/11|EXR Processor Cortex-R4F||FF4224|EXR CMOS 2/3" 12M||
+|XS1|09/24/11|EXR Processor Cortex-R4F||FF4224|EXR CMOS 2/3" 12M||
+|FinePix F660EXR|11/08/11|EXR Processor Cortex-R4F||FF4224|EXR CMOS 1/2" 16M||
+|HS30EXR|01/05/12|EXR Processor Cortex-R4F||FF4224|EXR CMOS 1/2" 16M||
 |XPRO1|01/09/12|EXR Pro Cortex-R4F||FF4224, FF4226|X-Trans CMOS 16M||
 |XE1|09/06/12|EXR Pro Cortex-R4F||FF4224, FF4226|X-Trans CMOS 16M||
-|XF1|09/17/12|EXR Processor Cortex-R4F||FF4224 + ?|EXR CMOS 2/3 12M||
-|HS50EXR|01/07/13|EXR Processor II Cortex-R4F|||||
+|XF1|09/17/12|EXR Processor Cortex-R4F||FF4224 + ?|EXR CMOS 2/3" 12M||
+|HS50EXR|01/07/13|EXR Processor II Cortex-R4F|||EXR CMOS 1/2" 16M||
 |X100S|01/07/13|EXR Processor II Cortex-R4F|||X-Trans CMOS II 16M||
 |XA1|09/17/13|EXR Processor II Cortex-R4F||FF4227|Bayer CMOS 16M||
 |XT1|01/28/14|EXR Processor II Cortex-R4F||FF4227|X-Trans CMOS II 16M||
 |X30|08/26/14|EXR Processor II Cortex-R4F||FF4227|X-Trans CMOS II 2/3||
 |XE2|08/26/14|EXR Processor II Cortex-R4F||FF4227|X-Trans CMOS II 16M||
 |XM1|08/26/14|EXR Processor II Cortex-R4F||FF4227|X-Trans CMOS 16M||
-|XQ1|08/26/14|EXR Processor II Cortex-R4F||FF4227|X-Trans CMOS II 2/3||
-|XQ2|08/26/14|EXR Processor II Cortex-R4F||FF4227|X-Trans CMOS II 2/3||
+|XQ1|08/26/14|EXR Processor II Cortex-R4F||FF4227|X-Trans CMOS II 2/3"||
+|XQ2|08/26/14|EXR Processor II Cortex-R4F||FF4227|X-Trans CMOS II 2/3"||
 |XT10|08/26/14|EXR Processor II Cortex-R4F||FF4227|X-Trans CMOS II||
 |X100T|09/10/14|EXR Processor II Cortex-R4F||FF4227|X-Trans CMOS II 16M||
-|X20|09/10/14|EXR Processor II Cortex-R4F||FF4227|X-Trans CMOS II 2/3||
+|X20|09/10/14|EXR Processor II Cortex-R4F||FF4227|X-Trans CMOS II 2/3"||
 |XA2|15/01/15|EXR Processor II Cortex-R4F|||Bayer CMOS 16M||
 |XE2S|01/15/16|EXR Processor II Cortex-R4F||FF4227|X-Trans CMOS II 16M||
 |XPRO2|01/15/16|X Processor Pro Cortex-A7|ThreadX SMP|FF4229|X-Trans CMOS III 24M||
