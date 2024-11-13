@@ -27,17 +27,6 @@ On the X-E2, the CPU0 returns a Main ID Register value of `0x411FC144`, which cl
 
 The ARM Cortex-R4 is typically designed for **single-core** implementations. While it supports features like **lock-step operation** where two cores run in tandem for fault tolerance and appear as a single core from a programming perspective. This is different from a conventional multi-core setup where each core operates independently. 
     Despite this, the EXR Processor Pro and EXR II firmware contain code that strongly suggests simultaneous execution on _two_ ARM CPUs, each running its own instance of the RTOS kernel.  
-    For e.g., the firmware uses the following pseudo-code to differentiate CPU0 from CPU1
-```
-	/* return 0 if run on the primary CPU0 */
-	 int exr_get_cpu_n(void) 
-	 {
-		uint32_t dw;
-		/* read DBGDSAR (Debug Self Address Offset Register */
-		asm("mrc p14, #0, %0, c2, c0, #0 " : "=r" (dw));
-		return dw != 0x4003;
-	 }  
-```
-
-This logic appears to be quite unique and could potentially be used to identify the IP.
+    
+If this interpretation of the code as utilizing dual CPUs is correct, it would be quite unique and could potentially be used to identify the underlying IP.
 
