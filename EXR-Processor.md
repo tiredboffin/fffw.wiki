@@ -20,7 +20,9 @@ Starting with the X100S EXR Processor II, the "co-processor" functionality was l
 
 #### Inconsistencies
 
-- On the X-E2, the CPU0 returns a Main ID Register value of `0x411FC144`, which clearly identifies it as a ARM Cortex-R4. The ARM Cortex-R4 is typically designed for **single-core** implementations. Although it supports features like **lock-step operation**—where two cores run in tandem for fault tolerance—this is distinct from a conventional multi-core setup where each core operates independently. However, the EXR Processor Pro and EXR II firmware includes code that strongly indicates simultaneous execution on two ARM CPUs, each running its own instance of the RTOS kernel.
+- On the X-E2, the CPU0 returns a Main ID Register value of `0x411FC144`, which clearly identifies it as a ARM Cortex-R4. The ARM Cortex-R4 is typically designed for **single-core** implementations. Although it supports features like **lock-step operation**—where two cores run in tandem for fault tolerance—this is distinct from a conventional multi-core setup where each core operates independently. 
+
+However, the EXR Pro and the EXR II firmware include code that strongly indicate simultaneous execution on *two* ARM CPUs, each running its own instance of the RTOS kernel.
 
 - The XPro-1 schematic diagram shows an ARM1136J-S CPU, which is likely a copy-paste error.
 
