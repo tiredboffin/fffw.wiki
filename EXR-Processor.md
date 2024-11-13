@@ -10,19 +10,19 @@ The processors in the proposed group are:
 
 The FF4226 module was initially introduced in the X-Pro1
 
-![[Pasted image 20241112224546.png]]
+![[20241112224546.png]]
 
 Based on the snippet from the X-Pro1 schematic diagram, the module appears to correspond to the "Co-Pro" block (highlighted in red) placed between the sensor and the main SoC (highlighted in blue). Both the module and the "Co-Pro" block are linked to two 1Gb DDR2 SDRAM modules, confirming the match.
 
-![[Pasted image 20241112230211.png]]
+![[20241112230211.png]]
 
 Starting with the X100S EXR Processor II, the "co-processor" functionality was likely (TBC) integrated into the single-chip module FF4427 first introduced in X100S camera.
 
-#### Inconsistencies
+#### Note
 
-- On the X-E2, the CPU0 returns a Main ID Register value of `0x411FC144`, which clearly identifies it as a ARM Cortex-R4. The ARM Cortex-R4 is typically designed for **single-core** implementations. Although it supports features like **lock-step operation**—where two cores run in tandem for fault tolerance—this is distinct from a conventional multi-core setup where each core operates independently. 
+On the X-E2, the CPU0 returns a Main ID Register value of `0x411FC144`, which clearly identifies it as a ARM Cortex-R4. 
 
-However, the EXR Pro and the EXR II firmware include code that strongly indicate simultaneous execution on *two* ARM CPUs, each running its own instance of the RTOS kernel.
+1) The XPro-1 schematic diagram indicates the presence of an ARM1136J-S CPU, which appears to be a copy-paste error. This discrepancy could point to broader issues with the reliability of the schematic as a whole.
 
-- The XPro-1 schematic diagram shows an ARM1136J-S CPU, which is likely a copy-paste error.
-
+2) The ARM Cortex-R4 is typically designed for **single-core** implementations. While it supports features like **lock-step operation** where two cores run in tandem for fault tolerance and appear as a single core from a programming perspective. This is different from a conventional multi-core setup where each core operates independently. 
+    Despite this, the EXR Processor Pro and EXR II firmware contain code that strongly suggests simultaneous execution on _two_ ARM CPUs, each running its own instance of the RTOS kernel.  
