@@ -8,7 +8,9 @@ boot:00000000 18 f0 9f e5     ldr        pc=>FUN_00004000,[DAT_00000020]
 comes eventually to 
 ```
 ...
-boot:00004040 9d 00 00 eb     bl         exr_get_cpu_n                         boot:00004044 9f 01 00 eb     bl         FUN_000046c8                            boot:00004048 13 00 02 f1     cps        #19
+boot:00004040 9d 00 00 eb     bl         exr_get_cpu_n                         
+boot:00004044 9f 01 00 eb     bl         FUN_000046c8                            
+boot:00004048 13 00 02 f1     cps        #19
 
 ```
 
@@ -41,7 +43,9 @@ boot:00010000 18 f0 9f e5     ldr        pc=>FUN_00014000,[->FUN_00014000]
 and the entry function at 0x14000 look very similar to the code  at 0x0 and 0x4000
 
 ```
-boot:00014040 9d 00 00 eb     bl         exr_get_cpu_n_2                         boot:00014044 24 01 00 eb     bl         FUN_000144dc                            boot:00014048 13 00 02 f1     cps        #19
+boot:00014040 9d 00 00 eb     bl         exr_get_cpu_n_2                         
+boot:00014044 24 01 00 eb     bl         FUN_000144dc                            
+boot:00014048 13 00 02 f1     cps        #19
 ```
 
 but this time the function changes boot sync_cpu[1] to 0 and waits for waits for the sync_cpu[0]  != 555
