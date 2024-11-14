@@ -1,6 +1,6 @@
 
 ### Example of concurrent code
-The kernel loader at at address 0x0 
+The kernel loader at address 0x0 
 ```
 boot:00000000 18 f0 9f e5     ldr        pc=>FUN_00004000,[DAT_00000020]         
 ```
@@ -48,7 +48,7 @@ boot:00014044 24 01 00 eb     bl         FUN_000144dc
 boot:00014048 13 00 02 f1     cps        #19
 ```
 
-but this time the function changes boot sync_cpu[1] to 0 and waits for waits for the sync_cpu[0]  != 555
+but this time the function changes boot sync_cpu[1] to 0 and  waits for the sync_cpu[0]  != 555
 
 ```
 FUN_000144dc(int cpu_n)
