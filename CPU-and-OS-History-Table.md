@@ -3,10 +3,12 @@
 | S2PRO         | 01/30/02              |               |            |FF4127      |                  |            |
 | Finepix S7000 | 07/01/03              |MIPS Toshiba TX4927|VxWorks 5.5 Wind River Systems|| 1/1.7" Super CCD HR, 6.1M 2848x2136 ||
 | S3PRO         |02/05/04               |MIPS Toshiba TX49/H2|VxWorks 5.5 Wind River Systems||Super CCD SR 6M/12M|Based on Nikon F80 Body|
+|S5200|28/07/05|MIPS Toshiba TX49/H2||||| 
 |Finepix F30    |05/01/06               |"Real Photo Processor" ARM1136F-S      |Norti(c) MiSPO||1/1.7" Super CCD HR VI 6M||
 |S5PRO|09/25/06|Real Photo Processor Pro Hitachi Hi8-2600|||Super CCD 12M?|Based on Nikon D200 Body|
 |F40fd|04/01/07|Real Photo Processor II|Norti(c) MiSPO||Super CCD HR VI 8.3M 1/1.6" ||
 |Finepix F80EXR|02/01/10|ARM1136F-S|Norti(c) MiSPO|FF4221|1/2" 12M||
+|Z800EXR|07/27/10||||1/2"12M CCD with PDAF||
 |X100|09/19/10|EXR Processor Cortex-R4F||FF4224|EXR CMOS APC 12M||
 |X10|09/01/11|EXR Processor Cortex-R4F||FF4224|EXR CMOS 2/3" 12M||
 |XS1|09/24/11|EXR Processor Cortex-R4F||FF4224|EXR CMOS 2/3" 12M||
@@ -17,6 +19,7 @@
 |XF1|09/17/12|EXR Processor Cortex-R4F||FF4224|EXR CMOS 2/3" 12M||
 |HS50EXR|01/07/13|EXR Processor II Cortex-R4F|||EXR CMOS 1/2" 16M||
 |X100S|01/07/13|EXR Processor II Cortex-R4F|||X-Trans CMOS II 16M||
+|X20|04/29/13|EXR Processor II Cortex-R4F|||X-Trans CMOS II 12M 2/3"||
 |XA1|09/17/13|EXR Processor II Cortex-R4F||FF4227|Bayer CMOS 16M||
 |XT1|01/28/14|EXR Processor II Cortex-R4F||FF4227|X-Trans CMOS II 16M||
 |X30|08/26/14|EXR Processor II Cortex-R4F||FF4227|X-Trans CMOS II 2/3||

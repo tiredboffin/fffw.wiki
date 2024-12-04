@@ -7,7 +7,7 @@ The processors in the proposed group are:
 |----------------------------|---|--|
 |EXR Processor|Dual(?) ARM Cortex-R4F|FF4224|
 |EXR Processor Pro|Dual ARM Cortex-R4F|FF4224, co-processor FF4226|
-|EXR Processor II|Dual Cortex-R4F|FF4227|
+|EXR Processor II|Dual Cortex-R4F r1p4|FF4227|
 
 ### Co-processor
 The FF4226 module was initially introduced in the X-Pro1. It might be entirely unrelated, but this was also the first camera to feature an X-Trans sensor.
@@ -22,7 +22,7 @@ Starting with the X100S EXR Processor II, the "co-processor" functionality was l
 
 #### Dual CPU
 
-On the X-E2, the CPU0 returns a Main ID Register value of `0x411FC144`, which clearly identifies it as a ARM Cortex-R4. (For the values of many other co-processor registers see [[Select EXR II coprocessor registers]])
+On the X-E2, the CPU0 returns a Main ID Register value of `0x411FC144`, which clearly identifies it as a ARM Cortex-R4. (For the values of many other co-processor registers see [[EXR II CPU]])
 
 *Note*:  the XPro-1 schematic diagram indicates the presence of a single ARM1136J-S CPU, which appears to be a copy-paste error. This discrepancy could point to broader issues with the reliability of the schematic as a whole.
 
