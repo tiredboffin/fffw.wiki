@@ -27,8 +27,8 @@
 - When BLE is enabled on the Camera and an "pairing destination" profile is selected, the Camera continuously advertises the Advertisement Name and the paired application UUID from the selected profile.
 - The app listens for advertisements filtered by its UUID and with an Advertisement Name matching the one in the profile.
 - Upon a match, the Camera establishes a BLE connection and discovers all services/characteristics. For the complete list of services/characteristics, refer to...
-- The Camera reads the Camera Unique Number to check if it matches the profile and disconnects if it does not.
-- The app sends the Authentication Token to the Camera, which validates it. If the token does not match the value in the profile, the Camera returns an error. Otherwise, the connection is considered successfully established.
+- The app reads the Camera Unique Number to check if it matches the profile and disconnects if it does not.
+- The app sends the Authentication Token to the Camera, which validates it. If the token does not match the value in the "pairing destination" profile, the Camera returns an error. Otherwise, the connection is considered successfully established.
 
 ### Notes on pairing algorithm
 
