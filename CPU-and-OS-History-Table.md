@@ -8,12 +8,15 @@
 |S5PRO|09/25/06|Real Photo Processor Pro Hitachi Hi8-2600|||Super CCD 12M?|Based on Nikon D200 Body|
 |F40fd|04/01/07|Real Photo Processor II|Norti(c) MiSPO||Super CCD HR VI 8.3M 1/1.6" ||
 |Finepix F80EXR|02/01/10|ARM1136F-S|Norti(c) MiSPO|FF4221|1/2" 12M||
-|Z800EXR|07/27/10||||1/2"12M CCD with PDAF||
+|Z800EXR|07/27/10|?|Norti(c) MiSPO||1/2"12M CCD with PDAF||
 |X100|09/19/10|EXR Processor Cortex-R4F||FF4224|EXR CMOS APC 12M||
+|FinePix F500|01/05/11|EXR Processor Cortex-R4F||FF4224|16M EXR CMOS 1/2"||
+|FinePix HS20EXR|01/05/11|EXR Processor Cortex-R4F||FF4224|16M EXR CMOS 1/2"||
 |X10|09/01/11|EXR Processor Cortex-R4F||FF4224|EXR CMOS 2/3" 12M||
 |XS1|09/24/11|EXR Processor Cortex-R4F||FF4224|EXR CMOS 2/3" 12M||
 |FinePix F660EXR|11/08/11|EXR Processor Cortex-R4F||FF4224|EXR CMOS 1/2" 16M||
-|HS30EXR|01/05/12|EXR Processor Cortex-R4F||FF4224|EXR CMOS 1/2" 16M||
+|FinePix F770EXR|01/05/12|EXR Processor Cortex-R4F||FF4224|||
+|FinePix HS30EXR|01/05/12|EXR Processor Cortex-R4F||FF4224|EXR CMOS 1/2" 16M||
 |XPRO1|01/09/12|EXR Pro Cortex-R4F||FF4224, FF4226|X-Trans CMOS 16M||
 |XE1|09/06/12|EXR Pro Cortex-R4F||FF4224, FF4226|X-Trans CMOS 16M||
 |XF1|09/17/12|EXR Processor Cortex-R4F||FF4224|EXR CMOS 2/3" 12M||
