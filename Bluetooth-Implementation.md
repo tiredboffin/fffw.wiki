@@ -44,7 +44,7 @@
 	    
 	    - Pairing with one device automatically makes the other device "inactive." The user must manually switch the active device on the camera before it can be used, or as a workaround always activate pairing mode on the camera, which creates a new record on camera that is automatically activated.
 	    
-	    - If the app is running (e.g., in the background) on a device that is not selected as the "pairing destination" on the camera, the app will continuously attempt to connect to the camera since the app cannot determine from the advertisement data whether it is the "designated" instance, it will go through a lengthy service discovery procedure and only realize it’s not the intended device when it sends the wrong Authentication Token and receives an error. During this failed authentication, other devices cannot connect to the camera. Worse, the app continues to try connecting after the failure, depleting the camera's battery and making it more difficult for the intended app to connect properly.
+            - If the app is running (e.g., in the background) on a device that is not selected as the "pairing destination" on the camera, it will continuously attempt to connect. Since the app cannot determine from the advertisement data whether it is the correct instance, it will go through a lengthy service discovery process (lasting more than 10 seconds on newer cameras). It only realizes that it’s not the intended device when it sends the wrong authentication token and receives an error. During this time, the camera stops advertising, making it harder for the intended app to discover it. Worse, the app continues trying to connect after the failure, leading to unnecessary battery drain on the camera.
 
 ### Protocol details
 
