@@ -9,6 +9,16 @@ The processors in the proposed group are:
 |EXR Processor Pro|Dual ARM Cortex-R4F|FF4224, co-processor FF4226|
 |EXR Processor II|Dual Cortex-R4F r1p4|FF4227|
 
+### EXR (FF4224)
+
+The FF4224 processor includes  ARM Cortex-R4 Core (see [[Does-XF1-have-dual-CPU?]])
+
+![[xf1_pcb_1_bw.png]]
+
+*Note*:  the HS30EXR schematic diagram indicates the presence of a single ARM1136J-S CPU, which appears to be a copy-paste error. This discrepancy could point to broader issues with the reliability of the schematic.
+
+
+
 ### Co-processor
 The FF4226 module was initially introduced in the X-Pro1. It might be entirely unrelated, but this was also the first camera to feature an X-Trans sensor.
 
