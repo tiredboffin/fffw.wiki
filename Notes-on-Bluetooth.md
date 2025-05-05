@@ -83,6 +83,7 @@ The location data includes:
 	- Latitude
 	- Longitude
 	- Altitude
+	- Elevation
 	- Estimated accuracy
 	- Timestamp
 
