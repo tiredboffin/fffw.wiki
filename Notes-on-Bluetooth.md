@@ -104,7 +104,7 @@ For more details, refer to the [furble](https://github.com/gkoh/furble) and [ffb
 - _Backup files_ are compressed using **zlib**, while activity logs use **gzip**.
 - _Activity logs_ are human-readable CSV files.
 >**Note:** The _backup_ file format and _activity logs_ are the subject of ongoing research (see activity [samples](https://github.com/tiredboffin/fffw/tree/main/ffbt/camera)).
-- _Camera Vitals_ is a ~6KB JSON file that contains various statistics, such as the shutter count. Some of this data isn't visible in the camera’s user interface—for example, "lens_connect_count", "command_dial_push_count", and many other values`(see [samples](https://github.com/tiredboffin/fffw/tree/main/ffbt/camera)).). 
+- _Camera Vitals_ is a ~6KB JSON file that contains various statistics, such as the shutter count. Some of this data isn't visible in the camera’s user interface—for example, "lens_connect_count", "command_dial_push_count", and many other values (see [samples](https://github.com/tiredboffin/fffw/tree/main/ffbt/camera)).
 >**Note:** The original file also includes an **error log**, which has always been empty in my testing but still occupies a significant portion (~85%) of the file and is deleted from the sample
 ###### File transfer protocol 
 
