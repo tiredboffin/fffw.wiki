@@ -60,7 +60,7 @@ Once the command completes, XApp requests the camera to terminate the connection
 - The app then sends the _Pairing Token_ to the camera for validation. If the token does not match the value stored in the _pairing destination profile_, the camera returns an error. If it matches, the connection is successfully established.
 - The app reads the firmware version of the camera and appears to check it against an internal compatibility table. If the model name/version is not listed in the table, the app refuses to proceed.
 - The app reads the camera’s name and updates the UI to reflect any changes made to the name on the camera itself. The app sends the client (phone) name to the camera and the camera updates the profile name accordingly.
-- The app reads various data elements, some seemingly unused data (e.g., camera body serial number, lens serial number, lens name, etc.). It also sets up notification handlers for specific shared settings, which are linked to the [Shared Settings Sync] process.
+- The app reads various data elements, some seemingly unused data (e.g., camera body serial number, lens serial number, lens name, etc.). It also sets up notification handlers for specific shared settings, which are linked to the _Shared Settings Sync_ process.
 - For complete details refer to the source code at [ffbt](https://github.com/tiredboffin/fffw/tree/main/ffbt) (TBP)
 
 ### Functions
@@ -112,7 +112,7 @@ The files are transferred using the same file transfer protocol over GATT. The e
 
 ##### Operations over Wifi 
 
-XApp and Camera Remote support several operations over a PTPT/IP Wi-Fi connection:
+XApp and Camera Remote support several operations over a PTP/IP Wi-Fi connection:
 
 - Get and Take pictures
 - Auto image transfer
