@@ -130,5 +130,5 @@ Upon receiving the command, the camera enables its Wi-Fi Access Point (AP), usin
 
 XApp retrieves the SSID from the camera and also obtains the AP's BSSID (i.e., its MAC address). This BSSID is used to uniquely identify the correct AP, since the camera name (SSID) is user-configurable and may not be unique.
 
->**Note:** When running  the `ffbt-camera --app xapp` the emulator should be configured with both the SSID and BSSID of the PTP emulator operating on or behind the access point (AP). Alternatively, it can pass these values as parameters to a (to be) integrated PPTP emulator [vcam](https://github.com/petabyt/vcam). 
+>**Note:** When running  the `ffbt-camera --app xapp` the emulator should be configured with both the SSID and BSSID of the PTP emulator operating on or behind the access point (AP). Alternatively, it can pass these values as parameters to a (to be) integrated PTP emulator [vcam](https://github.com/petabyt/vcam). 
 
