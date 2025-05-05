@@ -7,7 +7,7 @@ The article is not complete.
 Fujifilm cameras use standard Bluetooth Low Energy (BLE) to communicate with mobile apps, but they do not utilize BLE security features such as pairing, bonding, or encryption. Instead, they implement a process called **"Pairing Registration"** (as described in the user guide), which resembles the BLE "Just Works" association model from the user's perspective. During this process, the camera registers a specific instance of the mobile app and provides it with what can be described as a _pairing token_. This token is then used by the app in subsequent sessions with the camera, functioning similarly to an authentication token in API-based systems. However, there is minimal effort to protect or secure this token—it is highly predictable, can be easily eavesdropped, and in _Standby State_  the camera simply broadcasts it.
 
 #### Pairing Advertisements
--When in pairing mode, the Camera periodically broadcasts Bluetooth advertisements that include the _Camera Advertised Name_ (referred to as the "Complete Local Name" in Bluetooth Core terminology), the _Camera Remote UUID_, and _Manufacturer Data_, which contains the _Pairing Token_.
+When in pairing mode, the Camera periodically broadcasts Bluetooth advertisements that include the _Camera Advertised Name_ (referred to as the "Complete Local Name" in Bluetooth Core terminology), the _Camera Remote UUID_, and _Manufacturer Data_, which contains the _Pairing Token_.
 
 - **Camera Remote UUID**: `117c4142-edd4-4c77-8696-dd18eebb770a`
 - **Camera Advertised Name**: Constructed by appending the camera model name (e.g., `X-T4`) to the last four hexadecimal digits of the Camera’s Unique Number. For example: `2A09X-T42A09`. This name is fixed and cannot be changed via the user interface.
@@ -23,7 +23,7 @@ Fujifilm cameras use standard Bluetooth Low Energy (BLE) to communicate with mob
 ##### On Successful Pairing:
 - **The App** creates a new profile and:   
     - Stores the _Camera Advertised Name_ and _Pairing Token_. The camera’s BLE MAC address is not random but is still **not** used.
-    - Reads and stores the _Camera Unique Number_ (or a serial number - extracted from the trailer of the USB Serial Number). 
+    - Reads and stores the _Camera Unique Number_ (exchanged as a _Serial Number String_ GATT charc 0x2a25, also matches the last 18 digits of USB Serial Number).
     - Reads and stores the _Camera Name_, which is editable from both the camera and the app. This name is used for display in the UI and as the Wi-Fi AP SSID. The `FUJIFILM` prefix is fixed and cannot be changed via the UI, though a non-native app may override it. 
     - If the _Camera Unique Number_ matches an existing profile, XApp updates that profile instead of creating a new one.
 - **The Camera** creates a new profile on each pairing and:
@@ -35,7 +35,9 @@ Fujifilm cameras use standard Bluetooth Low Energy (BLE) to communicate with mob
     - Supports up to 7 profiles; when an 8th profile is created, the oldest one is deleted.
 ### Standby State
 
-When the **_Connect While Powered Off_** option is enabled on the camera (available on most newer models), the camera enters **Standby Mode** when powered off. In this mode, it broadcasts a Bluetooth advertisement approximately every 15 seconds using a special standby UUID: `731893f9-744e-4899-b7e3-174106ff2b82`. This advertisement includes the previously stored _Pairing Token_ from the current _pairing destination_ profile. (Note: This makes it possible for unpaired apps to intercept the token and attempt to connect.)
+When the **_Connect While Powered Off_** option is enabled on the camera (available on most newer models), the camera enters **Standby Mode** when powered off. In this mode, it broadcasts a Bluetooth advertisement approximately every 15 seconds using a special standby UUID: `731893f9-744e-4899-b7e3-174106ff2b82`. This advertisement includes the previously stored _Pairing Token_ from the current _pairing destination_ profile.
+
+> **Note:** This makes it possible for unpaired apps to intercept the token and attempt to connect.
 
 In Standby Mode, initial connection attempts from XApp are immediately rejected, resulting in a timeout on the app side. After this rejection, the camera briefly switches to broadcasting using the standard XApp UUID: `af854c2e-b214-458e-97e2-912c4ecf2cb8`, allowing XApp to rediscover the camera and retry the connection.
 
@@ -100,7 +102,7 @@ For more details, refer to the [furble](https://github.com/gkoh/furble) and [ffb
     - _Camera Vitals_ (statistics) reading - supported on the latest cameras only
 - All file operations use the same underlying file transfer protocol.
 - _Backup files_ are compressed using **zlib**, while activity logs use **gzip**.
-- _Activity logs_ are human-readable CSV files, see samples at 
+- _Activity logs_ are human-readable CSV files.
 >**Note:** The _backup_ file format and _activity logs_ are the subject of ongoing research (see activity [samples](https://github.com/tiredboffin/fffw/tree/main/ffbt/camera)).
 - _Camera Vitals_ is a ~6KB JSON file that contains various statistics, such as the shutter count. Some of this data isn't visible in the camera’s user interface—for example, "lens_connect_count", "command_dial_push_count", and many other values`(see [samples](https://github.com/tiredboffin/fffw/tree/main/ffbt/camera)).). 
 >**Note:** The original file also includes an **error log**, which has always been empty in my testing but still occupies a significant portion (~85%) of the file and is deleted from the sample
@@ -118,7 +120,7 @@ XApp and Camera Remote support several operations over a PTP/IP Wi-Fi connection
 - Auto image transfer
 - Firmware Updates
 
->**Note:** For details on PPTP/IP implementation on Fujifilm cameras see also [fudge](https://github.com/petabyt/fudge)
+>**Note:** For details on PTP/IP implementation on Fujifilm cameras see also [fudge](https://github.com/petabyt/fudge)
 
 When XApp needs to perform one of these operations, it sends a corresponding command to the camera, specifying the requested action or "PTP mode".
 
