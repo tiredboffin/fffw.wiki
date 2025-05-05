@@ -4,7 +4,7 @@ The article is not complete.
  > If you're curious about Fujifilm's BLE and the high-level overview below doesn’t cover what you need, feel free to ping me on the [Fujihack server](https://discord.gg/UZXDktvAZP) Your interest might just give me the motivation to wrap it up.
 
 ### Pairing Mode
-Fujifilm cameras use standard Bluetooth Low Energy (BLE) to communicate with mobile apps, but they do not utilize BLE security features such as pairing, bonding, or encryption. Instead, they implement a process called **"Pairing Registration"** (as described in the user guide), which resembles the BLE "Just Works" association model from the user's perspective. During this process, the camera registers a specific instance of the mobile app and provides it with what can be described as a _pairing token_. This token is then used by the app in subsequent sessions with the camera, functioning similarly to an authentication token in API-based systems. However, there is minimal effort to protect or secure this token—it is highly predictable, can be easily eavesdropped, and in [[#Standby Mode]]]  the camera simply broadcasts it.
+Fujifilm cameras use standard Bluetooth Low Energy (BLE) to communicate with mobile apps, but they do not utilize BLE security features such as pairing, bonding, or encryption. Instead, they implement a process called **"Pairing Registration"** (as described in the user guide), which resembles the BLE "Just Works" association model from the user's perspective. During this process, the camera registers a specific instance of the mobile app and provides it with what can be described as a _pairing token_. This token is then used by the app in subsequent sessions with the camera, functioning similarly to an authentication token in API-based systems. However, there is minimal effort to protect or secure this token—it is highly predictable, can be easily eavesdropped, and in _Standby State_  the camera simply broadcasts it.
 
 #### Pairing Advertisements
 -When in pairing mode, the Camera periodically broadcasts Bluetooth advertisements that include the _Camera Advertised Name_ (referred to as the "Complete Local Name" in Bluetooth Core terminology), the _Camera Remote UUID_, and _Manufacturer Data_, which contains the _Pairing Token_.
@@ -19,7 +19,7 @@ Fujifilm cameras use standard Bluetooth Low Energy (BLE) to communicate with mob
 - The _Pairing Token_ value also differs between advertisements with the XApp UUID and those with the Camera Remote UUID.
 #### Pairing Connect
 - When the app connects to the camera, it sends back the _Pairing Token_ obtained from the advertisement. The camera compares this value with the one it advertised. For cameras that support both XApp and Camera Remote, the token must match one of the two advertised values, allowing the camera to distinguish whether it is pairing with XApp or Camera Remote.
--  See [[#Normal Operations#Connect]] for more details. The only notable difference I think is that the camera immediately requests a datetime sync from XApp. Otherwise, the camera and app proceed as usual and are ready for normal operation.
+-  See _Connection_ for more details. The only notable difference I think is that the camera immediately requests a datetime sync from XApp. Otherwise, the camera and app proceed as usual and are ready for normal operation.
 ##### On Successful Pairing:
 - **The App** creates a new profile and:   
     - Stores the _Camera Advertised Name_ and _Pairing Token_. The camera’s BLE MAC address is not random but is still **not** used.
@@ -49,9 +49,9 @@ Once the command completes, XApp requests the camera to terminate the connection
 	- The **Advertisement Name** from the selected profile
 	- The **UUID** associated with the paired application (e.g., XApp or Camera Remote; see above)
 - The app listens (using _Passive Scanning_) for advertisements filtered by its specific UUID and matches the **Camera Advertisement Name** stored in its profile.
-- When a match is found, the Camera proceeds to establish a connection ([[#Connect]]).
+- When a match is found, the Camera proceeds to establish a connection.
 
- > **Note:** If multiple application instances are registered with the camera—such as on two or more mobile devices—each will attempt to connect upon detecting the camera's advertisements, leading to a connection collision. All but one instance will fail due to a pairing token mismatch (see [[#Connection]]).
+ > **Note:** If multiple application instances are registered with the camera—such as on two or more mobile devices—each will attempt to connect upon detecting the camera's advertisements, leading to a connection collision. All but one instance will fail due to a pairing token mismatch (see _Connection_).
 ### Connection
 - The camera establishes a BLE connection and discovers all available services and characteristics using the standard GATT discovery process. For a complete list of the discovered services and characteristics, along with their descriptions, refer to [documentation link].
 - The camera requests _MTU_ update. The value is fixed and depends on the camera model
@@ -75,7 +75,7 @@ Both XApp and the Camera Remote (excluding the very first versions) support sync
 ***XApp:*** the geolocation update interval can be configured via the app settings (starting from 10 seconds). The app then updates this interval on the camera.
 > **Note:** In current firmware versions, there is no option to change the geolocation interval from the camera's UI. (To be confirmed)
 
-Once geolocation sync is enabled—whether from the app or camera side (as this is one of the [[#Shared settings sync|Shared settings]])—the camera begins regularly polling XApp for updated location data.  
+Once geolocation sync is enabled—whether from the app or camera side (as this is one of the _Shared settings_)—the camera begins regularly polling XApp for updated location data.  
 The location data includes:
 
 	- Latitude
@@ -84,7 +84,7 @@ The location data includes:
 	- Estimated accuracy
 	- Timestamp
 
-Time synchronization can also be requested by the camera (see [[#Pairing Connect]]) or XApp may send time updates unsolicited.
+Time synchronization can also be requested by the camera (see _Pairing Connect_) or XApp may send time updates unsolicited.
 XApp uses a newer date-time format that includes UTC time, time zone, and DST (Daylight Saving Time).
 
 ***Camera Remote:*** todo: need to double check 
