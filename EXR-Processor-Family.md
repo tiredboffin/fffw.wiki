@@ -29,6 +29,9 @@ Based on the below snippet from the X-Pro1 schematic diagram, the module appears
 
 Starting with the X100S EXR Processor II, the "co-processor" functionality was likely (TBC) integrated into the single-chip module FF4427 first introduced in X100S camera.
 
+
+![[ff4227.png]]
+
 #### Dual CPU
 
 On the X-E2, the CPU0 returns a Main ID Register value of `0x411FC144`, which clearly identifies it as a ARM Cortex-R4. (For the values of many other co-processor registers see [[EXR II CPU]])
