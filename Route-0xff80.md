@@ -9,6 +9,8 @@ The original [Fujihack](https://github.com/fujihack/fujihack) approach was all a
 
 And I, as the reader, lacked the required background in exploit development to complete that exercise. The hardware was different enough, the details sparse enough, and my exploit skills weak enough that I hit a dead end.
 
+---
+
 ### Front Door
 
 Since I couldn’t get the exploit working, I shifted focus to something more tractable: the firmware file itself. It looked compressed but not encrypted, and thanks to Fujihack, I already knew it wasn’t digitally signed. That made it a much more approachable target.
@@ -34,6 +36,8 @@ Having a RAM dump from the X-A2 helped a lot. It let me compare known-good memor
 
 Turned out it was just Japanese. Not a bug. Just me not reading it.
 
+---
+
 ### For Staff Only
 
 While looking through the decompressed firmware, I noticed something interesting: leftover debug strings. They referenced test commands, memory access, and what looked like a structured request-response protocol. It was clear some kind of diagnostic interface was still in the code -- possibly over USB.
@@ -54,6 +58,7 @@ With that figured out, I started building my own host-side tool to talk to the c
 
 With `ff80` in hand and the protocol mapped out, it was time to explore.
 
+---
 
 ### Peeking at Memory
 
@@ -109,3 +114,6 @@ Since `app80` can permanently modify camera settings — and very easily cause t
 
 But it’s a valuable research tool if used with caution. For example, mapping GPIOs to physical buttons and dials became trivial — I simply pressed buttons on the camera while watching GPIO states update in real time via `app80`. The insights gained through `app80` then helped make sense of some parts of the disassembled code.
 
+---
+
+to be contiuned
