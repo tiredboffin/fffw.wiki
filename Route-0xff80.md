@@ -1,4 +1,4 @@
-This isn’t a step-by-step guide or a polished technical write-up. Think of it as a series of notes and discoveries made while exploring Fujifilm firmware and the mysterious 0xff80 region. Some parts are more story than documentation, mixing experiments, failed attempts, and the occasional accidental success. If you’re here for a clean protocol spec, look elsewhere—but if you want to see how things were actually poked, prodded, and sometimes broken along the way, you’re in the right place.
+>**Note:** This isn’t a step-by-step guide or a polished technical write-up. Think of it as a series of notes and discoveries made while exploring Fujifilm firmware and the mysterious 0xff80 region. Some parts are more story than documentation, mixing experiments, failed attempts, and the occasional accidental success. If you’re here for a clean protocol spec, look elsewhere—but if you want to see how things were actually poked, prodded, and sometimes broken along the way, you’re in the right place.
 
 ### Knocking on the Back Door
 
