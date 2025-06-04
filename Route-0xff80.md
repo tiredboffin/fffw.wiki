@@ -43,7 +43,7 @@ Turned out it was just Japanese. Not a bug. Just me not reading it.
 
 While looking through the decompressed firmware, I noticed something interesting: leftover debug strings. They referenced test commands, memory access, and what looked like a structured request-response protocol. It was clear some kind of diagnostic interface was still in the code -- possibly over USB.
 
-I already knew that the camera could enter a “service mode,” where it identifies over USB with Fujifilm Vendor Id `04cb` and Product  ID `ff80`. What the manual didn’t explain of course was how this interface actually worked or what kind of communication it expected.
+I already knew that the camera could enter a “service mode,” where it identifies over USB with Fujifilm Vendor Id `04cb` and Product  ID `ff80`. It was not known though how this interface actually worked or what kind of communication it expected.
 
 Guessing USB commands blindly didn’t get me far. I tried poking at the interface by sending reads, writes, and control messages to its endpoints. Nothing useful came back -- just silence. Whatever this mode did, it wasn’t responding to random USB traffic.
 
