@@ -90,6 +90,8 @@ So I put this bare-metal side quest on hold. I learned a lot of new and interest
 
 There had to be something more productive to do with this than turn X-E2 camera into a five dollar Arduino, right?
 
+--- 
+
 ### Settings Cabinet
 
 In the camera’s RAM address space, there’s a special region I refer to as **`cfgdata`** in `ff80`. At boot time, the firmware loads configuration data into this section — including the serial number, calibration values, and a ton of other parameters. While it’s just ordinary RAM, it’s accessed via dedicated `ff80` functions rather than generic memory read/write commands. This means that even though the RAM address of `cfgdata` may change between camera models and firmware versions, access to it remains consistent across all models. These `cfgdata` functions behave uniformly, but the internal structure of the data itself varies. Only a handful of basic parameters have fixed, stable offsets within `cfgdata`.
