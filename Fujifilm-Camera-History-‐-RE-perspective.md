@@ -14,7 +14,7 @@ Fujifilm began using ARM processors around 2006, as seen in models like the F30 
 
 With the introduction of the X100, Fujifilm migrated to a new and more powerful "EXR Processor" SoC that featured a dual ARM Cortex-R4F CPU running an unidentified RTOS (TBD). This ARMv7-R-based CPU lacks an MMU, instead implementing the simpler, potentially faster [ARM Protected Memory System Architecture](https://developer.arm.com/documentation/den0042/a/The-Memory-Protection-Unit). This architecture makes "EXR Processor" cameras somewhat more accessible for reverse engineering due to the absence of address translation, also making them easier to exploit.
 
-_Note_: Dual-processor Cortex-R4 systems are not standard, and the SoC has other unique characteristics. For more details, see [[EXR Processor]].
+_Note_: Dual-processor Cortex-R4 systems are not standard, and the SoC has other unique characteristics. For more details, see [EXR Processor](https://github.com/tiredboffin/fffw/wiki/EXR-Processor-Family)
 
 In 2012, the original "EXR Processor" SoC was upgraded to the "EXR Pro Processor" design, first seen in the X-E1 and X-Pro1 models. This update added an image processing co-processor as a standalone module while retaining the original "EXR Processor" as the primary SoC.
 
