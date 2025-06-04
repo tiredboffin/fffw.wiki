@@ -43,7 +43,7 @@ Turned out it was just Japanese. Not a bug. Just me not reading it.
 
 While looking through the decompressed firmware, I noticed something interesting: leftover debug strings. They referenced test commands, memory access, and what looked like a structured request-response protocol. It was clear some kind of diagnostic interface was still in the code -- possibly over USB.
 
-From a leaked Fujifilm service manual, I already knew that the camera could enter a “service mode,” where it identifies over USB with Fujifilm Vendor Id `04cb` and Product  ID `ff80`. What the manual didn’t explain of course was how this interface actually worked or what kind of communication it expected.
+I already knew that the camera could enter a “service mode,” where it identifies over USB with Fujifilm Vendor Id `04cb` and Product  ID `ff80`. What the manual didn’t explain of course was how this interface actually worked or what kind of communication it expected.
 
 Guessing USB commands blindly didn’t get me far. I tried poking at the interface by sending reads, writes, and control messages to its endpoints. Nothing useful came back -- just silence. Whatever this mode did, it wasn’t responding to random USB traffic.
 
@@ -85,7 +85,7 @@ So I did.
 
 I wrote a minimal SD bootloader that could blink an LED on the X-E2 — bare metal, no firmware required. That evolved into a small proof-of-concept platform that could read and write files on the SD card using FAT, with the eventual goal of both analyzing the EEPROM content and loading patched firmware images directly from disk.
 
-The next step I had in mind was to craft custom recovery software — similar to what’s mentioned in the Service Guide — to bring back a bricked camera. But instead of using the per-model “boot software” Fujifilm refers to, I wanted to build a tool that could convert an existing firmware into something bootable from the SD card in “Firmware Update” mode. That way, recovery wouldn’t depend on knowing the exact NAND or EEPROM layout for every model — and it’d reduce the risk of corrupting the EEPROM entirely. Cool in theory, but to actually pull it off, I’d need a much deeper understanding of the firmware’s structure and internal logic.**
+The next step I had in mind was to craft custom recovery software to bring back a bricked camera -- to build a tool that could convert an existing firmware into something bootable from the SD card in “Firmware Update” mode. That way, recovery wouldn’t depend on knowing the exact NAND or EEPROM layout for every model — and it’d reduce the risk of corrupting the EEPROM entirely. Cool in theory, but to actually pull it off, I’d need a much deeper understanding of the firmware’s structure and internal logic.**
 
 So I put this bare-metal side quest on hold. I learned a lot of new and interesting things — though, as it turned out, not everything new was interesting, and not everything interesting was new. 
 
