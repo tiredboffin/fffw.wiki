@@ -99,13 +99,15 @@ There had to be something more productive to do with this than turn X-E2 camera 
 
 In the camera’s RAM address space, there’s a special region I refer to as **`cfgdata`** in `ff80`. At boot time, the firmware loads configuration data into this section — including the serial number, calibration values, and a ton of other parameters. While it’s just ordinary RAM, it’s accessed via dedicated `ff80` functions rather than generic memory read/write commands. This means that even though the RAM address of `cfgdata` may change between camera models and firmware versions, access to it remains consistent across all models. These `cfgdata` functions behave uniformly, but the internal structure of the data itself varies. Only a handful of basic parameters have fixed, stable offsets within `cfgdata`.
 
-When accessed through `ff80`, the API can read these paramers either from RAM or directly (and slowly) from EEPROM. Writes, however, go only to RAM — so to persist changes, one must issue a `ff80 cfgdata save` command to commit them back to EEPROM.
+When accessed through `ff80`, the API can read these parameters either from RAM or directly (and slowly) from EEPROM. Writes, however, go only to RAM — so to persist changes, one must issue a `ff80 cfgdata save` command to commit them back to EEPROM.
 
-Some of the parameter offsets are expected — serial, model ID, calibration data — but others are surprising. For example, offset `0xf7` enables a high-level debug mode: the camera begins logging certain internal operations, and those logs can be read in real time over `ff80`. It’s also possible to configure the camera to boot straight into `ff80` mode, bypassing the normal USB PTP stack — though this disables standard USB functionality.
+Some of the parameter offsets are expected — serial number(s), model ID, firmware internal version number, calibration data etc — but others are surprising. For example, offset `0xf7` enables a high-level debug mode: the camera begins logging certain internal operations, and those logs can be read in real time over `ff80`. It’s also possible to configure the camera to boot straight into `ff80` mode, bypassing the normal USB PTP stack — though this disables standard USB functionality.
 
 Another well-known offset is `0xA2`, which enables **AUTO.SCR** [script processing](https://wiki.fujihack.org/autoactscr/) — a key element in the original Fujihack exploit. There are plenty of other offsets tied to subsystem diagnostics and internal flags.
 
 Figuring out what each offset does isn’t trivial. Right now, the only way is to disassemble the firmware, identify what code references each value, form a hypothesis about its purpose, and then test it on real hardware.
+
+This is how I identified additional "debug" parameters that enable logging and specialized diagnostic behaviors within specific camera subsystems. On the X-E2, for example, it’s possible to configure the camera to save intermediate files from the image processing pipeline—such as the "true" raw sensor data or the demosaiced (but not yet compressed) data, similar to TIFF files. It’s also possible to enable very verbose logging. Interestingly, some of these logs appear to be intended not for human consumption, but as input for off-camera automated analysis—likely as part of an internal test system. The in-camera diagnostic features appear to change from model to model, but the overall approach has remained largely consistent across generations, even in the latest cameras.
 
 ---
 
