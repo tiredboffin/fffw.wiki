@@ -71,7 +71,9 @@ With `ff80` in hand and the protocol mapped out, it was time to explore.
 
 reads as much as possible starting from address 0x0 — effectively replicating RAM dump that was achieved on the X-A2 via exploit, but now applicable to more cameras without needing code injection. However, it has some limitations:  some pre EXR-II cameras implement access restrictions in software, but those can be bypassed with minimal effort. On newer cameras  (from X Processor Pro) MMU protects some memory regions — for e.g. safeguard to catch stack corruption. All normal memory remains readable, though executable memory is not writable. (for more on CPU in Fujifilm read for example [wiki](https://github.com/tiredboffin/fffw/wiki/Fujifilm-Camera-History-%E2%80%90-RE-perspective))
 
-Using `ff80 ram read/write` commands, I could inspect and dump different regions of memory in a live system — a huge help for verifying my assumptions during static analysis. Being able to match code and data found in the DAT file against their live in-memory representations helped me pin down function boundaries, confirm segment base addresses, and better understand system layout.
+Using `ff80 ram read/write` commands, I could inspect, dump and modify different regions of memory in a live system — a huge help for verifying my assumptions during static analysis. Being able to match code and data found in the DAT file against their live in-memory representations helped me pin down function boundaries, confirm segment base addresses, and better understand system layout.
+
+On [EXR* cameras](https://github.com/tiredboffin/fffw/wiki/Fujifilm-Camera-History-%E2%80%90-RE-perspective#classical-antiquity-2010-2016), since executable memory is writable, it’s trivial to inject your own code. That makes it easy to poke around, try out different paths, and quickly experiment or reverse-engineer the camera’s logic.
 
 ---
 
