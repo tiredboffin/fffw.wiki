@@ -52,7 +52,7 @@ which reflected different "EXR modes" the sensor could operate in. The EXR CMOS 
     Sensor mode:
         12MP "High Resolution Priority" (full sensor readout)
         6MP "Low Noise Priority" (pixel binning)
-        6MP "High Dynamic Range Priority" (dual-gain)
+        6MP "High Dynamic Range Priority" (dual-exposure)
 
     Color space:
         sRGB (prefix FF)
