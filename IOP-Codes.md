@@ -31,14 +31,14 @@ Note: Some of the notes below are adapted from comments I originally posted on t
 Information about sensor models and IDs is quite limited for older Fujifilm cameras, but based on a few samples, it appears that early IOPCodes directly referenced the sensor model. For example:
 
 - F40FD:
-  IopCode: FF389701
-  SensorDesc: HA-CCD(HR) FUI-MS3897A 1/1.7 inch 6.3M. 2.7µm Super CCD HR VI
+  IopCode: FF***3897***01
+  SensorDesc: HA-CCD(HR) FUI-MS***3897***A 1/1.7 inch 6.3M. 2.7µm Super CCD HR VI
 - F660EXR:
-  IopCode: FF8EW409
-  SensorDesc: EXR-CMOS T8EW4 (Areus)
+  IopCode: FF***8EW4***09
+  SensorDesc: EXR-CMOS T***8EW4*** (Areus)
 - X10:
-  IopCode: FF8LY903
-  SensorDesc: EXR-CMOS T8LY9 2/3 12M
+  IopCode: FF***8LY9***03
+  SensorDesc: EXR-CMOS T***8LY9*** 2/3 12M
 
 From these examples, a rough pattern emerges: FF***XZZZ***NN, where ***XZZZ*** seems to identify the sensor and NN may be a version or sequence number. At the time, the "image processor" may have been tightly coupled to the sensor itself. However, IOPCode also encoded the "mode" the sensor was operating in when the image was captured. For example, the X10 internally defined six RAF compatibility codes (互換性コード)
 
