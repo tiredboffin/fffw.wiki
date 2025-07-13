@@ -1,6 +1,6 @@
 IOP Codes (presumably Image Output Processor Codes) appear to uniquely identify the Fujifilm image processor used to generate a RAW image. 
 
-The codes are present in RAF file header
+The codes are present in RAF file header[^1]
 
 ![](20250712155637.png)
  
@@ -16,7 +16,7 @@ The codes are returned by Camera over PTP as Data Code 0xd184:
 
 ![](20250713155350.png)
 
- *all samples are for X-T4 fw  2.12
+[^1]all samples are for X-T4 fw  2.12
  
 The exact purpose of the code isn't entirely clear, but it's tempting to associate certain camera properties with it as these codes seem to follow consistent patterns and internal structure, though as far as I know, no serious attempt has been made to decode or document them. While understanding their structure may not have obvious scientific significance, it could be useful for reverse engineering—especially if the hypothesis holds that cameras with "similar" IOPCodes also share similar image processing characteristics or image quality.
 
@@ -62,8 +62,8 @@ However, in standard RAW files from the X10, only FF8LY903 (or the Adobe RGB equ
 
 In all *"non-EXR"*-CMOS cameras I’ve examined, the firmware typically uses only two IOPCodes: one for sRGB and one for Adobe RGB. While there are still six available "slots" for different codes, the remaining four are usually left empty. It’s unclear why Fujifilm continues to use separate IOPCodes for the two color spaces—this might be a legacy decision, possibly to maintain compatibility with some older RAW converters.
 
-[!NOTE]
-It’s worth mentioning a potential known outlier — assuming the sensor model information found online is accurate -- Fujifilm Finepix F30:
+
+*Note:* It’s worth mentioning a potential known outlier — assuming the sensor model information found online is accurate -- Fujifilm Finepix F30:
 ```
     IopCode: FF148801
     SensorDesc: HA-CCD(HR) FUI-MS3897A, 1/1.7", 6.3MP (same as F40FD?)
