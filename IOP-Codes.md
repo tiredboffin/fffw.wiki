@@ -62,6 +62,7 @@ However, in standard RAW files from the X10, only FF8LY903 (or the Adobe RGB equ
 
 In all *"non-EXR"*-CMOS cameras I’ve examined, the firmware typically uses only two IOPCodes: one for sRGB and one for Adobe RGB. While there are still six available "slots" for different codes, the remaining four are usually left empty. It’s unclear why Fujifilm continues to use separate IOPCodes for the two color spaces—this might be a legacy decision, possibly to maintain compatibility with some older RAW converters.
 
+[!NOTE]
 It’s worth mentioning a potential known outlier — assuming the sensor model information found online is accurate -- Fujifilm Finepix F30:
 ```
     IopCode: FF148801
