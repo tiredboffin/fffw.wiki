@@ -72,7 +72,7 @@ Despite using what seems to be the same sensor as the F40FD, the IOPCode is quit
 
 ## More Recent Cameras
 
-At some point—likely around the release of the X-A1 or slightly earlier—a new coding pattern was introduced. Beginning with the X-A1, all IOPCodes follow a consistent format with a fixed prefix where **X = 1**, and the remaining five positions vary.
+At some point—likely around the release of the X-A1 or slightly earlier—a new coding pattern was introduced. Beginning with the X-A1, all IOPCodes follow a consistent format with a fixed prefix  ***FF1***, and the remaining five positions vary.
 
 **FF1**(***ABC***)**NN**
 
