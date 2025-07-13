@@ -86,7 +86,7 @@ At some point—likely around the release of the X-A1 or slightly earlier—a ne
   - 1 on GFX50* models.
   - 5 on all other models
 
-The correspondence between the IOP code and camera model is not strictly one-to-one, some cameras share IOPCode. for. e.g XT4 and XE4 both use value FF159505 . The IOPCode even changed for X-E2 from FF119502  tp FF119507  with firmwrae v4.00 update and is now matches teh code of XE2s.
+The correspondence between the IOP code and camera model is not strictly one-to-one, some cameras share IOPCode. for. e.g XT4 and XE4 both use value FF159505 . The IOPCode even changed for X-E2 from FF119502 to FF119507 with firmware v4.00 update to the code of XE2s.
 
 The ABC triplet appears to identify the sensor or the sensor-plus-platform combination. Most cameras using the same generation of sensor (e.g., X-Trans I, II, etc.) tend to share the same ABC code. There is, however, one notable exception: the X-T50. Despite being an APS-C model, it shares its ABC code with the medium format GFX100 II and GFX100S II—rather than with the X-T5, X100VI, X-E5, or other 40MP X-Trans V cameras.
 
