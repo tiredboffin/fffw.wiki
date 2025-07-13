@@ -1,12 +1,15 @@
 IOP Codes (presumably Image Output Processor Codes) appear to uniquely identify the Fujifilm image processor used to generate a RAW image. 
 
 The codes are present in RAF file header
+
 ![](20250712155637.png)
  
- X Raw Studio Conversion Profile xml files (.FP1) 
+X Raw Studio Conversion Profile xml files (.FP1)
+
 ![](20250712182649.png)
 
 and in firmware "cfgdata" section.
+
 ![](20250712155252.png)
 
 The codes are returned by Camera over PTP as Data Code 0xd184:
