@@ -31,8 +31,8 @@ Note: Some of the notes below are adapted from comments I originally posted on t
 Information about sensor models and IDs is quite limited for older Fujifilm cameras, but based on a few samples, it appears that early IOPCodes directly referenced the sensor model. For example:
 
 - F40FD:
-  IopCode: FF$${\color{red}3897}$$01 
-  SensorDesc: HA-CCD(HR) FUI-MS$${\color{red}3897}$$A 1/1.7 inch 6.3M. 2.7µm Super CCD HR VI
+  IopCode: FF***3897***01 
+  SensorDesc: HA-CCD(HR) FUI-MS***3897***A 1/1.7 inch 6.3M. 2.7µm Super CCD HR VI
 - F660EXR:
   IopCode: FF***8EW4***09
   SensorDesc: EXR-CMOS T***8EW4*** (Areus)
