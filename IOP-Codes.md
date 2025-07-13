@@ -18,7 +18,7 @@ The codes are returned by Camera over PTP as Data Code 0xd184:
 
 [^1]: all samples are for X-T4 fw  2.12
  
-The exact purpose of the code isn't entirely clear, but it's tempting to associate certain camera properties with it as these codes seem to follow consistent patterns and internal structure, though as far as I know, no serious attempt has been made to decode or document them. While understanding their structure may not have obvious scientific significance, it could be useful for reverse engineering—especially if the hypothesis holds that cameras with "similar" IOPCodes also share similar image processing characteristics or image quality.
+The exact purpose of the code isn't entirely clear, but it's tempting to associate certain camera properties with it as these codes seem to follow consistent patterns and internal structure, though as far as I know, no serious attempt has been made to decode or document them. While understanding their structure may not have obvious scientific significance, it could be useful for reverse engineering—especially if the hypothesis holds that cameras with "similar" IOPCodes also share similar image processing characteristics.
 
 And to be honest — it's just fun to dig into this kind of stuff :)
 
