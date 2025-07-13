@@ -1,17 +1,17 @@
 IOP Codes (presumably Image Output Processor Codes) appear to uniquely identify the Fujifilm image processor used to generate a RAW image. 
 
 The codes are present in RAF file header
-![](Pasted%20image%2020250712155637.png)
+![](20250712155637.png)
  
  X Raw Studio Conversion Profile xml files (.FP1) 
-![](Pasted%20image%2020250712182649.png)
+![](20250712182649.png)
 
 and in firmware "cfgdata" section.
-![](Pasted%20image%2020250712155252.png)
+![](20250712155252.png)
 
 The codes are returned by Camera over PTP as Data Code 0xd184:
 
-![](Pasted%20image%2020250713155350.png)
+![](20250713155350.png)
 
  *all samples are for X-T4 fw  2.12
  
