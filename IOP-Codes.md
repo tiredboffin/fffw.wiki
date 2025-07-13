@@ -47,7 +47,7 @@ FF8LY903, FA8LY903
 FF8LY901, FA8LY901 
 FF8LY902, FA8LY901 
 ```
-which reflected different "EXR modes" the sensor could operate in. The EXR CMOS sensors supported pixel binning and dual-gain operations to optimize for either noise reduction or dynamic range.
+which reflected different "EXR modes" the sensor could operate in. The EXR CMOS sensors supported pixel binning and dual-exposure operations to optimize for either noise reduction or higher dynamic range.
 
     Sensor mode:
         12MP "High Resolution Priority" (full sensor readout)
