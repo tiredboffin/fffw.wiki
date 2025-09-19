@@ -33,7 +33,7 @@
 |XT10|08/26/14|EXR Processor II Cortex-R4F||FF4227|X-Trans CMOS II||
 |X100T|09/10/14|EXR Processor II Cortex-R4F||FF4227|X-Trans CMOS II 16M||
 |X20|09/10/14|EXR Processor II Cortex-R4F||FF4227|X-Trans CMOS II 2/3"||
-|XA2|15/01/15|EXR Processor II Cortex-R4F|FF4227||Bayer CMOS 16M||
+|XA2|15/01/15|EXR Processor II Cortex-R4F||FF4227|Bayer CMOS 16M||
 |XE2S|01/15/16|EXR Processor II Cortex-R4F||FF4227|X-Trans CMOS II 16M||
 |XPRO2|01/15/16|X Processor Pro Cortex-A7|ThreadX SMP|FF4229|X-Trans CMOS III 24M||
 |XT2|07/07/16|X Processor Pro Cortex-A7|ThreadX SMP|FF4229|X-Trans CMOS III 24M||
