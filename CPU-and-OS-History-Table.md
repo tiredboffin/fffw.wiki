@@ -20,9 +20,9 @@
 |XPRO1|01/09/12|EXR Pro Cortex-R4F||FF4224, FF4226|X-Trans CMOS 16M||
 |XE1|09/06/12|EXR Pro Cortex-R4F||FF4224, FF4226|X-Trans CMOS 16M||
 |XF1|09/17/12|EXR Processor Cortex-R4F||FF4224|EXR CMOS 2/3" 12M||
-|HS50EXR|01/07/13|EXR Processor II Cortex-R4F|||EXR CMOS 1/2" 16M||
-|X100S|01/07/13|EXR Processor II Cortex-R4F|||X-Trans CMOS II 16M||
-|X20|04/29/13|EXR Processor II Cortex-R4F|||X-Trans CMOS II 12M 2/3"||
+|HS50EXR|01/07/13|EXR Processor II Cortex-R4F||FF4227|EXR CMOS 1/2" 16M||
+|X100S|01/07/13|EXR Processor II Cortex-R4F||FF4227|X-Trans CMOS II 16M||
+|X20|04/29/13|EXR Processor II Cortex-R4F||FF4227|X-Trans CMOS II 12M 2/3"||
 |XA1|09/17/13|EXR Processor II Cortex-R4F||FF4227|Bayer CMOS 16M||
 |XT1|01/28/14|EXR Processor II Cortex-R4F||FF4227|X-Trans CMOS II 16M||
 |X30|08/26/14|EXR Processor II Cortex-R4F||FF4227|X-Trans CMOS II 2/3||
@@ -33,26 +33,26 @@
 |XT10|08/26/14|EXR Processor II Cortex-R4F||FF4227|X-Trans CMOS II||
 |X100T|09/10/14|EXR Processor II Cortex-R4F||FF4227|X-Trans CMOS II 16M||
 |X20|09/10/14|EXR Processor II Cortex-R4F||FF4227|X-Trans CMOS II 2/3"||
-|XA2|15/01/15|EXR Processor II Cortex-R4F|||Bayer CMOS 16M||
+|XA2|15/01/15|EXR Processor II Cortex-R4F|FF4227||Bayer CMOS 16M||
 |XE2S|01/15/16|EXR Processor II Cortex-R4F||FF4227|X-Trans CMOS II 16M||
 |XPRO2|01/15/16|X Processor Pro Cortex-A7|ThreadX SMP|FF4229|X-Trans CMOS III 24M||
 |XT2|07/07/16|X Processor Pro Cortex-A7|ThreadX SMP|FF4229|X-Trans CMOS III 24M||
-|GFX50S|09/19/16|X Processor Pro Cortex-A7|ThreadX SMP||51.4MP sensor||
+|GFX50S|09/19/16|X Processor Pro Cortex-A7|ThreadX SMP|FF4229|51.4MP sensor||
 |X100F|01/19/17|X Processor Pro Cortex-A7|ThreadX SMP|FF4229|X-Trans CMOS III 24M||
 |XT20|01/19/17|X Processor Pro Cortex-A7|ThreadX SMP|FF4229|X-Trans CMOS III 24M||
 |XE3|09/07/17|X Processor Pro Cortex-A7|ThreadX SMP|FF4229|X-Trans CMOS III 24M||
 |XH1|02/15/18|X Processor Pro Cortex-A7|ThreadX SMP|FF4229|X-Trans CMOS III 24M||
-|XT3|09/06/18|X Processor 4 Cortex-A7|ThreadX SMP||X-Trans CMOS 4, 26M||
-|GFX100|09/25/18|X Processor 4 Cortex-A7|ThreadX SMP||102MP 55mm diagonal||
-|XT30|02/14/19|X Processor 4 Cortex-A7|ThreadX SMP||X-Trans CMOS 4, 26M||
-|XPRO3|10/23/19|X Processor 4 Cortex-A7|ThreadX SMP||X-Trans CMOS 4, 26M||
-|XT4|02/25/20|X Processor 4 Cortex-A7|ThreadX SMP||X-Trans CMOS 4, 26M||
-|X100V|04/02/20|X Processor 4 Cortex-A7|ThreadX SMP||X-Trans CMOS 4, 26M||
-|XS10|10/15/20|X Processor 4 Cortex-A7|ThreadX SMP||X-Trans CMOS 4, 26M||
-|GFX100S|01/27/21|X Processor 4 Cortex-A7|ThreadX SMP||102MP 55mm diagonal||
-|XE4|01/27/21|X Processor 4 Cortex-A7|ThreadX SMP||X-Trans CMOS 4, 26M||
-|XT30II|09/02/21|X Processor 4 Cortex-A7|ThreadX SMP||X-Trans CMOS 4, 26M||
-|GFX50SII|09/02/21|X Processor 4 Cortex-A7|ThreadX SMP||51.4MP sensor||
+|XT3|09/06/18|X Processor 4 Cortex-A7|ThreadX SMP|FF4230|X-Trans CMOS 4, 26M||
+|GFX100|09/25/18|X Processor 4 Cortex-A7|ThreadX SMP|FF4230|102MP 55mm diagonal||
+|XT30|02/14/19|X Processor 4 Cortex-A7|ThreadX SMP|FF4230|X-Trans CMOS 4, 26M||
+|XPRO3|10/23/19|X Processor 4 Cortex-A7|ThreadX SMP|FF4230|X-Trans CMOS 4, 26M||
+|XT4|02/25/20|X Processor 4 Cortex-A7|ThreadX SMP|FF4230|X-Trans CMOS 4, 26M||
+|X100V|04/02/20|X Processor 4 Cortex-A7|ThreadX SMP|FF4230|X-Trans CMOS 4, 26M||
+|XS10|10/15/20|X Processor 4 Cortex-A7|ThreadX SMP|FF4230|X-Trans CMOS 4, 26M||
+|GFX100S|01/27/21|X Processor 4 Cortex-A7|ThreadX SMP|FF4230|102MP 55mm diagonal||
+|XE4|01/27/21|X Processor 4 Cortex-A7|ThreadX SMP|FF4230|X-Trans CMOS 4, 26M||
+|XT30II|09/02/21|X Processor 4 Cortex-A7|ThreadX SMP|FF4230|X-Trans CMOS 4, 26M||
+|GFX50SII|09/02/21|X Processor 4 Cortex-A7|ThreadX SMP|FF4230|51.4MP sensor||
 |instax mini Evo|11/17/21|MIPS32_4Kx|ThreadX||||
 |XT5|02/09/22|X Processor 5 Cortex-A53|ThreadX SMP 64||X-Trans CMOS 5||
 |XH2S|07/14/22|X Processor 5 Cortex-A53|ThreadX SMP 64||X-Trans CMOS 5 HS||
