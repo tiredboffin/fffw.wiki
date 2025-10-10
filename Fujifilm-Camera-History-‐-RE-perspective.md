@@ -32,7 +32,9 @@ From a reverse-engineering perspective, the inclusion of a standard GIC interrup
 
 With the X-T3, the "X Processor Pro" was upgraded to the "X Processor 4," featuring a quad-core ARM Cortex-A7. However, from a reverse-engineering perspective, it appears quite similar to the "X Processor Pro."
 
-Starting with the X-H1, some cameras also include a Renesas RX module (and later, an RL78 module), believed to control in-body image stabilization (IBIS), though this remains to be confirmed.
+Starting with the X-H1, some cameras also include a Renesas RX module (and later, an RL78 module), believed to control USB 3.0 chip, though this remains to be confirmed.
+
+
 
 ## Modern History (2022-)
 
