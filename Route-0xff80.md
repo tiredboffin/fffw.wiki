@@ -14,7 +14,7 @@ And I, as the reader, lacked the required background in exploit development to c
 
 ### Front Door
 
-Since I couldn’t get the exploit working, I shifted focus to something more tractable: the firmware file itself. It looked compressed but not encrypted, and thanks to Fujihack, I already knew it wasn’t digitally signed. That made it a much more approachable target.
+Since I couldn’t get the exploit working, I shifted focus to something more tractable: the firmware file itself. It looked compressed but not encrypted, and thanks to Fujihack, I already knew it wasn’t digitally signed (that changed with the 'security' firmware update — the firmware for X-T5, X-T50, X-S20, X-M5 and X100VI is now signed). That made it a much more approachable target.
 
 Most of the file was compressed -- which blocked static analysis -- but if I could decompress it, I’d have access to more code and structure to work with.
 
