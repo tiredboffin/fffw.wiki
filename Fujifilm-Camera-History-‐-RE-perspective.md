@@ -32,7 +32,7 @@ From a reverse-engineering perspective, the inclusion of a standard GIC interrup
 
 With the X-T3, the "X Processor Pro" was upgraded to the "X Processor 4," featuring a quad-core ARM Cortex-A7. However, from a reverse-engineering perspective, it appears quite similar to the "X Processor Pro."
 
-Starting with the X-H1, X-E3 cameras also include a Renesas R5F chip that provides UART interface that in turn is used for e.g. to interface  with Bluetooth module.
+Starting with the X-H1, X-E3 cameras also include a Renesas RL78 (for e.g. R5F10x) chip that is used to control USB charging.
 
 Cameras equipped with IBIS (X-H1, X-T4, X-S10, GFX100, etc.) use a dedicated ARM-based module that manages IBIS operation and coordinates it with lens stabilization (OIS).
 
