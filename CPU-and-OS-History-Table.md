@@ -5,7 +5,7 @@
 | S3PRO         |02/05/04               |MIPS Toshiba TX49/H2|VxWorks 5.5 Wind River Systems||Super CCD SR 6M/12M|Based on Nikon F80 Body|
 |S5200|28/07/05|MIPS Toshiba TX49/H2||||| 
 |Finepix F30    |05/01/06               |"Real Photo Processor" ARM1136F-S      |Norti(c) MiSPO||1/1.7" Super CCD HR VI 6M||
-|S5PRO|09/25/06|Real Photo Processor Pro Hitachi Hi8-2600|||Super CCD 12M?|Based on Nikon D200 Body|
+|S5PRO|09/25/06|Real Photo Processor Pro Hitachi H8S|HI8-2600 µITRON-specification real-time OS ||Super CCD 12M?|Based on Nikon D200 Body|
 |F40fd|04/01/07|Real Photo Processor II|Norti(c) MiSPO||Super CCD HR VI 8.3M 1/1.6" ||
 |Finepix F80EXR|02/01/10|ARM1136F-S|Norti(c) MiSPO|FF4221|1/2" 12M||
 |Z800EXR|07/27/10|?|Norti(c) MiSPO||1/2"12M CCD with PDAF||
