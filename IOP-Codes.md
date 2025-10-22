@@ -79,7 +79,7 @@ At some point—likely around the release of the X-A1 or slightly earlier—a ne
 - **FF1** / **FA1** – A fixed prefix in the new schema; FA1 is used for Adobe RGB.
 - **NN** apperas to be a sequence number
 - ***A*** varies from 1 to 8. It seems to reflect the image processor version or model, while B and C act more like platform or category identifiers.
-- ***B*** is 9 on most cameras but it is 6 on XE1, XPRO1, XM1 and GFX50* -- I haven't identified a common trait shared by these models that would explain the difference.
+- ***B*** is 9 on most cameras but it is 6 on XE1, XPRO1, XM1 and GFX50* -- I haven't identified a common trait shared by these models that would explain the difference. Note: This may be related to the absence of PDAF on these cameras, which rely solely on contrast-based autofocus.
 - ***C*** – This value is:
 
   - 3 on all Xacti-developed cameras (e.g., X-A3+, X-T100, X-T200) — if Fujirumors is [accurate](https://www.fujirumors.com/fujifilm-outsourced-development-x-line-rd-needed-fujifilm-gfx/).
