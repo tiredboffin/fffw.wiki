@@ -30,9 +30,6 @@ Note: Some of the notes below are adapted from comments I originally posted on t
 
 Information about sensor models and IDs is quite limited for older Fujifilm cameras, but based on a few samples, it appears that early IOPCodes directly referenced the sensor model. For example:
 
-- F40FD:
-  IopCode: FF***3897***01 
-  SensorDesc: HA-CCD(HR) FUI-MS***3897***A 1/1.7 inch 6.3M. 2.7µm Super CCD HR VI
 - F660EXR:
   IopCode: FF***8EW4***09
   SensorDesc: EXR-CMOS T***8EW4*** (Areus)
@@ -40,7 +37,16 @@ Information about sensor models and IDs is quite limited for older Fujifilm came
   IopCode: FF***8LY9***03
   SensorDesc: EXR-CMOS T***8LY9*** 2/3 12M
 
-From these examples, a rough pattern emerges: FF***XZZZ***NN, where ***XZZZ*** seems to identify the sensor and NN may be a version or sequence number. At the time, the "image processor" may have been tightly coupled to the sensor itself. However, IOPCode also encoded the "mode" the sensor was operating in when the image was captured. For example, the X10 internally defined six RAF compatibility codes (互換性コード)
+From these examples, a rough pattern emerges: FF***XZZZ***NN, where ***XZZZ*** seems to identify the sensor and NN may be a version or sequence number. At the time, the "image processor" may have been tightly coupled to the sensor itself. 
+
+Howevever this pattern does not work for some cameras, for e.g. Fujifilm Finepix F30:
+```
+    IopCode: FF148801
+    SensorDesc: HA-CCD(HR) FUI-MS3897A, 1/1.7", 6.3MP (same as F40FD?)
+```
+The IopCode for the sensor should be something like FF3897xx but this code is used by F40FD (IopCode FF389701) that uses a differnt 8M sensor.
+
+IOPCode also encoded the "mode" the sensor was operating in when the image was captured. For example, the X10 internally defined six RAF compatibility codes (互換性コード)
 
 ```
 FF8LY903, FA8LY903
@@ -58,17 +64,9 @@ which reflected different "EXR modes" the sensor could operate in. The EXR CMOS 
         sRGB (prefix FF)
         Adobe RGB (prefix FA)
 
-However, in standard RAW files from the X10, only FF8LY903 (or the Adobe RGB equivalent FA8LY903) is present, because the camera only supported RAW output in the high-resolution mode. 
+Standard RAW files from the X10 use only FF8LY903 (or the Adobe RGB equivalent FA8LY903), perhaps because the camera only supported RAW output in the high-resolution mode. 
 
 In all *"non-EXR"*-CMOS cameras I’ve examined, the firmware typically uses only two IOPCodes: one for sRGB and one for Adobe RGB. While there are still six available "slots" for different codes, the remaining four are usually left empty. It’s unclear why Fujifilm continues to use separate IOPCodes for the two color spaces—this might be a legacy decision, possibly to maintain compatibility with some older RAW converters.
-
-
-*Note:* It’s worth mentioning a potential known outlier — assuming the sensor model information found online is accurate -- Fujifilm Finepix F30:
-```
-    IopCode: FF148801
-    SensorDesc: HA-CCD(HR) FUI-MS3897A, 1/1.7", 6.3MP (same as F40FD?)
-```
-Despite using what seems to be the same sensor as the F40FD, the IOPCode is quite different (FF148801 vs. FF389701).
 
 ## More Recent Cameras
 
