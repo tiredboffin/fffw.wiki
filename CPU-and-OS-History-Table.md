@@ -56,7 +56,7 @@
 |GFX100S|01/27/21|X Processor 4 Cortex-A7|ThreadX SMP|FF4230|102MP 55mm diagonal|SPX4|
 |XE4|01/27/21|X Processor 4 Cortex-A7|ThreadX SMP|FF4230|X-Trans CMOS 4, 26M|LX24|
 |XT30II|09/02/21|X Processor 4 Cortex-A7|ThreadX SMP|FF4230|X-Trans CMOS 4, 26M||
-|GFX50SII|09/02/21|X Processor Pro Cortex-A7|ThreadX SMP|FF4229|51.4MP sensor|SPX5|
+|GFX50SII|09/02/21|X Processor Pro Cortex-A7|ThreadX SMP||51.4MP sensor|SPX5|
 |instax mini Evo|11/17/21|MIPS32_4Kx|ThreadX||||
 |XH2S|05/31/22|X Processor 5 Cortex-A53|ThreadX SMP 64||X-Trans CMOS 5 HS|LX46|
 |XH2|10/09/22|X Processor 5 Cortex-A53|ThreadX SMP 64||X-Trans CMOS 5|LX47|
