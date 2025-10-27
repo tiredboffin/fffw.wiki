@@ -62,6 +62,7 @@
 |XH2|10/09/22|X Processor 5 Cortex-A53|ThreadX SMP 64||X-Trans CMOS 5|LX47|
 |XT5|11/02/22|X Processor 5 Cortex-A53|ThreadX SMP 64||X-Trans CMOS 5|LX48|
 |XS20|05/24/23|X Processor 5 Cortex-A53|ThreadX SMP 64||X-Trans CMOS 4, 26M|LX61|
+|GFX100II|09/12/23|X Processor 5 Cortex-A53|ThreadX SMP 64||102MP 55mm diag|SPX6|
 |X100VI|02/20/24|X Processor 5 Cortex-A53|ThreadX SMP 64||X-Trans CMOS 5|X105|
 |XT50|05/16/24|X Processor 5 Cortex-A53|ThreadX SMP 64||X-Trans CMOS 5|LX54|
 |GFX100SII|05/16/24|X Processor 5 Cortex-A53|ThreadX SMP 64||102MP 55mm diag|SPX7|
