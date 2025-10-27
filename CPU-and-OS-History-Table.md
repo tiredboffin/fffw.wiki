@@ -6,7 +6,10 @@
 |S5200|28/07/05|MIPS Toshiba TX49/H2||||| 
 |Finepix F30    |05/01/06               |"Real Photo Processor" ARM1136F-S      |Norti(c) MiSPO||1/1.7" Super CCD HR VI 6M||
 |S5PRO|09/25/06|Real Photo Processor Pro Hitachi H8S|HI8-2600 µITRON-specification real-time OS ||Super CCD 12M?|Based on Nikon D200 Body|
-|F40fd|04/01/07|Real Photo Processor II|Norti(c) MiSPO||Super CCD HR VI 8.3M 1/1.6" ||
+|Finepix F40fd|04/01/07|Real Photo Processor II|Norti(c) MiSPO||Super CCD HR VI 8.3M 1/1.6" ||
+|Finepix F100FD|/01/24/08|Real Photo Processor III|Norti(c) MiSPO|FF4209|Super CCD VIII HR 12M|| 
+|Finepix S1000FD|/01/24/08|Real Photo Processor Lexra LX4180 MIPS|ThreadX||CCD 1/2.3" 10M 3648 x 2736|| 
+|Finepix S100FS|/01/24/08|Real Photo Processor III|?|FF4202|Super CCD VIII 2/3" 11.1M|| 
 |Finepix F80EXR|02/01/10|ARM1136F-S|Norti(c) MiSPO|FF4221|1/2" 12M||
 |Z800EXR|07/27/10|?|Norti(c) MiSPO||1/2"12M CCD with PDAF||
 |X100|09/19/10|EXR Processor Cortex-R4F||FF4224|EXR CMOS APC 12M||
