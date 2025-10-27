@@ -40,25 +40,31 @@
 |XE2S|01/15/16|EXR Processor II Cortex-R4F||FF4227|X-Trans CMOS II 16M||
 |XPRO2|01/15/16|X Processor Pro Cortex-A7|ThreadX SMP|FF4229|X-Trans CMOS III 24M||
 |XT2|07/07/16|X Processor Pro Cortex-A7|ThreadX SMP|FF4229|X-Trans CMOS III 24M||
-|GFX50S|09/19/16|X Processor Pro Cortex-A7|ThreadX SMP|FF4229|51.4MP sensor||
+|GFX50S|09/19/16|X Processor Pro Cortex-A7|ThreadX SMP|FF4229|51.4MP sensor|SPX1|
 |X100F|01/19/17|X Processor Pro Cortex-A7|ThreadX SMP|FF4229|X-Trans CMOS III 24M||
 |XT20|01/19/17|X Processor Pro Cortex-A7|ThreadX SMP|FF4229|X-Trans CMOS III 24M||
 |XE3|09/07/17|X Processor Pro Cortex-A7|ThreadX SMP|FF4229|X-Trans CMOS III 24M||
-|XH1|02/15/18|X Processor Pro Cortex-A7|ThreadX SMP|FF4229|X-Trans CMOS III 24M||
+|XH1|02/15/18|X Processor Pro Cortex-A7|ThreadX SMP|FF4229|X-Trans CMOS III 24M|LX43|
 |XT3|09/06/18|X Processor 4 Cortex-A7|ThreadX SMP|FF4230|X-Trans CMOS 4, 26M||
-|GFX100|09/25/18|X Processor 4 Cortex-A7|ThreadX SMP|FF4230|102MP 55mm diagonal||
+|GFX100|09/25/18|X Processor 4 Cortex-A7|ThreadX SMP|FF4230|102MP 55mm diagonal|SPX2|
+|GFX50R|09/25/18|X Processor 4 Cortex-A7|ThreadX SMP|FF4230|51.4MP 55mm diag|SPX3|
 |XT30|02/14/19|X Processor 4 Cortex-A7|ThreadX SMP|FF4230|X-Trans CMOS 4, 26M||
 |XPRO3|10/23/19|X Processor 4 Cortex-A7|ThreadX SMP|FF4230|X-Trans CMOS 4, 26M||
 |XT4|02/25/20|X Processor 4 Cortex-A7|ThreadX SMP|FF4230|X-Trans CMOS 4, 26M||
 |X100V|04/02/20|X Processor 4 Cortex-A7|ThreadX SMP|FF4230|X-Trans CMOS 4, 26M||
 |XS10|10/15/20|X Processor 4 Cortex-A7|ThreadX SMP|FF4230|X-Trans CMOS 4, 26M||
-|GFX100S|01/27/21|X Processor 4 Cortex-A7|ThreadX SMP|FF4230|102MP 55mm diagonal||
-|XE4|01/27/21|X Processor 4 Cortex-A7|ThreadX SMP|FF4230|X-Trans CMOS 4, 26M||
+|GFX100S|01/27/21|X Processor 4 Cortex-A7|ThreadX SMP|FF4230|102MP 55mm diagonal|SPX4|
+|XE4|01/27/21|X Processor 4 Cortex-A7|ThreadX SMP|FF4230|X-Trans CMOS 4, 26M|LX24|
 |XT30II|09/02/21|X Processor 4 Cortex-A7|ThreadX SMP|FF4230|X-Trans CMOS 4, 26M||
-|GFX50SII|09/02/21|X Processor 4 Cortex-A7|ThreadX SMP|FF4230|51.4MP sensor||
+|GFX50SII|09/02/21|X Processor Pro Cortex-A7|ThreadX SMP|FF4229|51.4MP sensor|SPX5|
 |instax mini Evo|11/17/21|MIPS32_4Kx|ThreadX||||
-|XT5|02/09/22|X Processor 5 Cortex-A53|ThreadX SMP 64||X-Trans CMOS 5||
-|XH2S|07/14/22|X Processor 5 Cortex-A53|ThreadX SMP 64||X-Trans CMOS 5 HS||
-|XS20|05/24/23|X Processor 5 Cortex-A53|ThreadX SMP 64||X-Trans CMOS 4, 26M||
-|X100VI|02/20/24|X Processor 5 Cortex-A53|ThreadX SMP 64||X-Trans CMOS 5||
-|XT50|05/16/24|X Processor 5 Cortex-A53|ThreadX SMP 64||X-Trans CMOS 5||
+|XH2S|05/31/22|X Processor 5 Cortex-A53|ThreadX SMP 64||X-Trans CMOS 5 HS|LX46|
+|XH2|10/09/22|X Processor 5 Cortex-A53|ThreadX SMP 64||X-Trans CMOS 5|LX47|
+|XT5|11/02/22|X Processor 5 Cortex-A53|ThreadX SMP 64||X-Trans CMOS 5|LX48|
+|XS20|05/24/23|X Processor 5 Cortex-A53|ThreadX SMP 64||X-Trans CMOS 4, 26M|LX61|
+|X100VI|02/20/24|X Processor 5 Cortex-A53|ThreadX SMP 64||X-Trans CMOS 5|X105|
+|XT50|05/16/24|X Processor 5 Cortex-A53|ThreadX SMP 64||X-Trans CMOS 5|LX54|
+|GFX100SII|05/16/24|X Processor 5 Cortex-A53|ThreadX SMP 64||102MP 55mm diag|SPX7|
+|XM5|10/14/24|X Processor 5 Cortex-A53|ThreadX SMP 64||X-Trans CMOS 4|LX63|
+|GFX100RF|03/25/25|X Processor 5 Cortex-A53|ThreadX SMP 64||102MP 55mm diag|SPX9|
+|XE5|06/12/25|X Processor 5 Cortex-A53|ThreadX SMP 64||X-Trans CMOS 5|LX25|
