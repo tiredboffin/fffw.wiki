@@ -12,7 +12,7 @@
 |Finepix S100FS|01/24/08|Real Photo Processor III|?|FF4202|Super CCD VIII 2/3" 11.1M|| 
 |Finepix F80EXR|02/01/10|ARM1136F-S|Norti(c) MiSPO|FF4221|1/2" 12M||
 |Z800EXR|07/27/10|?|Norti(c) MiSPO||1/2"12M CCD with PDAF||
-|Finepix REAL 3D W3|08/17/2010|?|Norti(c) MiSPO||Two CCD 1/2.3” 10M||
+|Finepix REAL 3D W3|08/17/2010|Real Photo Processor (?)|Norti(c) MiSPO||Two CCD 1/2.3” 10M||
 |X100|09/19/10|EXR Processor Cortex-R4F||FF4224|EXR CMOS APC 12M|X100|
 |FinePix F500|01/05/11|EXR Processor Cortex-R4F||FF4224|16M EXR CMOS 1/2"||
 |FinePix HS20EXR|01/05/11|EXR Processor Cortex-R4F||FF4224|16M EXR CMOS 1/2"||
