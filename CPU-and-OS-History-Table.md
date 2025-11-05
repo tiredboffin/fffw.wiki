@@ -1,8 +1,8 @@
-| **Name**      | **Announcement Date** | **Processor** | **Kernel** | **SoC id** | **Image sensor** | **fw fmt** | **Comment**|
-| ------------- | --------------------- | ------------- |----------- | ---------- | ---------------- | ---------- | ---------- |
-| S2PRO         | 01/30/02              |               |            |FF4127      |                  |   NA       |            |
-| Finepix S7000 | 07/01/03              |MIPS Toshiba TX4927|VxWorks 5.5 Wind River Systems|FF4169| 1/1.7" Super CCD HR, 6.1M 2848x2136 |NA||
-| S3PRO         |02/05/04               |MIPS Toshiba TX49/H2|VxWorks 5.5 Wind River Systems|FF4147|Super CCD SR 6M/12M|X1|Nikon F80 Body|
+| **Name**      | **Date** | **Processor** | **Kernel** | **SoC id** | **Image sensor** | **fw fmt** | **Comment**|
+| ------------- | ---------| ------------- |----------- | ---------- | ---------------- | ---------- | ---------- |
+| S2PRO         | 01/30/02 |               |            |FF4127      |                  |   NA       |            |
+| Finepix S7000 | 07/01/03 |MIPS Toshiba TX4927|VxWorks 5.5 Wind River Systems|FF4169| 1/1.7" Super CCD HR, 6.1M 2848x2136 |NA||
+| S3PRO         |02/05/04  |MIPS Toshiba TX49/H2|VxWorks 5.5 Wind River Systems|FF4147|Super CCD SR 6M/12M|X1|Nikon F80 Body|
 |S5200|28/07/05|MIPS Toshiba TX49/H2|||NA|| 
 |Finepix F30    |05/01/06               |"Real Photo Processor" ARM1136F-S      |Norti(c) MiSPO||1/1.7" Super CCD HR VI 6M|X2||
 |S5PRO|09/25/06|Real Photo Processor Pro Hitachi H8S|HI8-2600 µITRON-specification real-time OS |FF4193,FF4199|Super CCD 12M?|X1|Nikon D200 Body|
