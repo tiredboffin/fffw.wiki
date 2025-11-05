@@ -21,7 +21,7 @@
 |X10|09/01/11|EXR Processor Cortex-R4F|Dual-Kernel µITRON|FF4224|EXR CMOS 2/3" 12M|X4|pid:X007|
 |XS1|09/24/11|EXR Processor Cortex-R4F|Dual-Kernel µITRON|FF4224|EXR CMOS 2/3" 12M|X4|pid:XS30|
 |FinePix F660EXR|11/08/11|EXR Processor Cortex-R4F|Dual-Kernel µITRON|FF4224|EXR CMOS 1/2" 16M|X4||
-|FinePix F770EXR|01/05/12|EXR Processor Cortex-R4F|Dual-Kernel µITRON|FF4224||||
+|FinePix F770EXR|01/05/12|EXR Processor Cortex-R4F|Dual-Kernel µITRON|FF4224|EXR CMOS 1/2" 16M|X4||
 |FinePix HS30EXR|01/05/12|EXR Processor Cortex-R4F|Dual-Kernel µITRON|FF4224|EXR CMOS 1/2" 16M|X4||
 |FinePix S4200|01/05/12|ARC International||Altek AL8926|EXR CMOS 1/2" 16M|RHIR||
 |XPRO1|01/09/12|EXR Pro Cortex-R4F|Dual-Kernel µITRON|FF4224, FF4226|X-Trans CMOS 16M|X4||
