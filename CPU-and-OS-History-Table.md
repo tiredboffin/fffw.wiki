@@ -1,73 +1,74 @@
-| **Name**      | **Announcement Date** | **Processor** | **Kernel** | **SoC id** | **Image sensor** | **Comment**|
-| ------------- | --------------------- | ------------- |----------- | ---------- | ---------------- | ---------- |
-| S2PRO         | 01/30/02              |               |            |FF4127      |                  |            |
-| Finepix S7000 | 07/01/03              |MIPS Toshiba TX4927|VxWorks 5.5 Wind River Systems|| 1/1.7" Super CCD HR, 6.1M 2848x2136 ||
-| S3PRO         |02/05/04               |MIPS Toshiba TX49/H2|VxWorks 5.5 Wind River Systems||Super CCD SR 6M/12M|Based on Nikon F80 Body|
+| **Name**      | **Announcement Date** | **Processor** | **Kernel** | **SoC id** | **Image sensor** | **FW format| **Comment**|
+| ------------- | --------------------- | ------------- |----------- | ---------- | ---------------- | ---------- | ---------- |
+| S2PRO         | 01/30/02              |               |            |FF4127      |                  |            |            |
+| Finepix S7000 | 07/01/03              |MIPS Toshiba TX4927|VxWorks 5.5 Wind River Systems|| 1/1.7" Super CCD HR, 6.1M 2848x2136 |||
+| S3PRO         |02/05/04               |MIPS Toshiba TX49/H2|VxWorks 5.5 Wind River Systems||Super CCD SR 6M/12M|XDAT1|Based on Nikon F80 Body|
 |S5200|28/07/05|MIPS Toshiba TX49/H2||||| 
-|Finepix F30    |05/01/06               |"Real Photo Processor" ARM1136F-S      |Norti(c) MiSPO||1/1.7" Super CCD HR VI 6M||
-|S5PRO|09/25/06|Real Photo Processor Pro Hitachi H8S|HI8-2600 µITRON-specification real-time OS ||Super CCD 12M?|Based on Nikon D200 Body|
-|Finepix F40fd|04/01/07|Real Photo Processor II|Norti(c) MiSPO|FF4206|Super CCD HR VI 8.3M 1/1.6" ||
-|Finepix F100FD|01/24/08|Real Photo Processor III|Norti(c) MiSPO|FF4209|Super CCD VIII HR 12M|| 
-|Finepix S1000FD|01/24/08|Zoran COACH 10 (based on Lexra? LX4180 MIPS?)|COACHWARE 10/ThreadX||CCD 1/2.3" 10M 3648 x 2736|| 
-|Finepix S100FS|01/24/08|Real Photo Processor III|?|FF4202|Super CCD VIII 2/3" 11.1M|| 
-|Finepix F80EXR|02/01/10|ARM1136F-S|Norti(c) MiSPO|FF4221|1/2" 12M||
-|Z800EXR|07/27/10|?|Norti(c) MiSPO||1/2"12M CCD with PDAF||
-|Finepix REAL 3D W3|08/17/2010|Real Photo Processor (?)|Norti(c) MiSPO||Two CCD 1/2.3” 10M||
-|X100|09/19/10|EXR Processor Cortex-R4F||FF4224|EXR CMOS APC 12M|X100|
-|FinePix F500|01/05/11|EXR Processor Cortex-R4F||FF4224|16M EXR CMOS 1/2"||
-|FinePix HS20EXR|01/05/11|EXR Processor Cortex-R4F||FF4224|16M EXR CMOS 1/2"||
-|X10|09/01/11|EXR Processor Cortex-R4F||FF4224|EXR CMOS 2/3" 12M|X007|
-|XS1|09/24/11|EXR Processor Cortex-R4F||FF4224|EXR CMOS 2/3" 12M|XS30|
-|FinePix F660EXR|11/08/11|EXR Processor Cortex-R4F||FF4224|EXR CMOS 1/2" 16M||
-|FinePix F770EXR|01/05/12|EXR Processor Cortex-R4F||FF4224|||
-|FinePix HS30EXR|01/05/12|EXR Processor Cortex-R4F||FF4224|EXR CMOS 1/2" 16M||
-|XPRO1|01/09/12|EXR Pro Cortex-R4F||FF4224, FF4226|X-Trans CMOS 16M||
-|XE1|09/06/12|EXR Pro Cortex-R4F||FF4224, FF4226|X-Trans CMOS 16M|LX20|
-|XF1|09/17/12|EXR Processor Cortex-R4F||FF4224|EXR CMOS 2/3" 12M|XF10|
-|HS50EXR|01/07/13|EXR Processor II Cortex-R4F||FF4227|EXR CMOS 1/2" 16M||
-|X100S|01/07/13|EXR Processor II Cortex-R4F||FF4227|X-Trans CMOS II 16M|X101|
-|X20|04/29/13|EXR Processor II Cortex-R4F||FF4227|X-Trans CMOS II 12M 2/3"||
-|XA1|09/17/13|EXR Processor II Cortex-R4F||FF4227|Bayer CMOS 16M|LX30B|
-|XT1|01/28/14|EXR Processor II Cortex-R4F||FF4227|X-Trans CMOS II 16M|LX40|
-|X30|08/26/14|EXR Processor II Cortex-R4F||FF4227|X-Trans CMOS II 2/3|X009|
-|XE2|08/26/14|EXR Processor II Cortex-R4F||FF4227|X-Trans CMOS II 16M|LX21|
-|XM1|08/26/14|EXR Processor II Cortex-R4F||FF4227|X-Trans CMOS 16M|LX30A|
-|XQ1|08/26/14|EXR Processor II Cortex-R4F||FF4227|X-Trans CMOS II 2/3"|XR10|
-|XQ2|08/26/14|EXR Processor II Cortex-R4F||FF4227|X-Trans CMOS II 2/3"|XR20|
-|XT10|08/26/14|EXR Processor II Cortex-R4F||FF4227|X-Trans CMOS II|LX32|
-|X100T|09/10/14|EXR Processor II Cortex-R4F||FF4227|X-Trans CMOS II 16M|X102|
-|X20|09/10/14|EXR Processor II Cortex-R4F||FF4227|X-Trans CMOS II 2/3"||
-|XA2|15/01/15|EXR Processor II Cortex-R4F||FF4227|Bayer CMOS 16M|LX31|
-|XE2S|01/15/16|EXR Processor II Cortex-R4F||FF4227|X-Trans CMOS II 16M|LX22|
-|XPRO2|01/15/16|X Processor Pro Cortex-A7|ThreadX SMP|FF4229|X-Trans CMOS III 24M|LX11|
-|XT2|07/07/16|X Processor Pro Cortex-A7|ThreadX SMP|FF4229|X-Trans CMOS III 24M|LX42|
-|GFX50S|09/19/16|X Processor Pro Cortex-A7|ThreadX SMP|FF4229|51.4MP sensor|SPX1|
-|X100F|01/19/17|X Processor Pro Cortex-A7|ThreadX SMP|FF4229|X-Trans CMOS III 24M|X103|
-|XT20|01/19/17|X Processor Pro Cortex-A7|ThreadX SMP|FF4229|X-Trans CMOS III 24M|LX35|
-|XE3|09/07/17|X Processor Pro Cortex-A7|ThreadX SMP|FF4229|X-Trans CMOS III 24M|LX23|
-|XH1|02/15/18|X Processor Pro Cortex-A7|ThreadX SMP|FF4229|X-Trans CMOS III 24M|LX43|
-|XT3|09/06/18|X Processor 4 Cortex-A7|ThreadX SMP|FF4230|X-Trans CMOS 4, 26M|LX44|
-|GFX100|09/25/18|X Processor 4 Cortex-A7|ThreadX SMP|FF4230|102MP 55mm diagonal|SPX2|
-|GFX50R|09/25/18|X Processor 4 Cortex-A7|ThreadX SMP|FF4230|51.4MP 55mm diag|SPX3|
-|XT30|02/14/19|X Processor 4 Cortex-A7|ThreadX SMP|FF4230|X-Trans CMOS 4, 26M|LX39|
-|XPRO3|10/23/19|X Processor 4 Cortex-A7|ThreadX SMP|FF4230|X-Trans CMOS 4, 26M|LX12|
-|XT4|02/25/20|X Processor 4 Cortex-A7|ThreadX SMP|FF4230|X-Trans CMOS 4, 26M|LX45|
-|X100V|04/02/20|X Processor 4 Cortex-A7|ThreadX SMP|FF4230|X-Trans CMOS 4, 26M|X104|
-|XS10|10/15/20|X Processor 4 Cortex-A7|ThreadX SMP|FF4230|X-Trans CMOS 4, 26M|LX60|
-|GFX100S|01/27/21|X Processor 4 Cortex-A7|ThreadX SMP|FF4230|102MP 55mm diagonal|SPX4|
-|XE4|01/27/21|X Processor 4 Cortex-A7|ThreadX SMP|FF4230|X-Trans CMOS 4, 26M|LX24|
-|XT30II|09/02/21|X Processor 4 Cortex-A7|ThreadX SMP|FF4230|X-Trans CMOS 4, 26M|LX53|
-|GFX50SII|09/02/21|X Processor Pro Cortex-A7|ThreadX SMP||51.4MP sensor|SPX5|
-|instax mini Evo|11/17/21|MIPS32_4Kx|ThreadX||||
-|XH2S|05/31/22|X Processor 5 Cortex-A53|ThreadX SMP 64||X-Trans CMOS 5 HS|LX46|
-|XH2|10/09/22|X Processor 5 Cortex-A53|ThreadX SMP 64||X-Trans CMOS 5|LX47|
-|XT5|11/02/22|X Processor 5 Cortex-A53|ThreadX SMP 64||X-Trans CMOS 5|LX48|
-|XS20|05/24/23|X Processor 5 Cortex-A53|ThreadX SMP 64||X-Trans CMOS 4, 26M|LX61|
-|GFX100II|09/12/23|X Processor 5 Cortex-A53|ThreadX SMP 64||102MP 55mm diag|SPX6|
-|X100VI|02/20/24|X Processor 5 Cortex-A53|ThreadX SMP 64||X-Trans CMOS 5|X105|
-|XT50|05/16/24|X Processor 5 Cortex-A53|ThreadX SMP 64||X-Trans CMOS 5|LX54|
-|GFX100SII|05/16/24|X Processor 5 Cortex-A53|ThreadX SMP 64||102MP 55mm diag|SPX7|
-|XM5|10/14/24|X Processor 5 Cortex-A53|ThreadX SMP 64||X-Trans CMOS 4|LX63|
-|GFX100RF|03/25/25|X Processor 5 Cortex-A53|ThreadX SMP 64||102MP 55mm diag|SPX9|
-|XE5|06/12/25|X Processor 5 Cortex-A53|ThreadX SMP 64||X-Trans CMOS 5|LX25|
-|XT30III|10/23/25|X Processor 5 Cortex-A53|ThreadX SMP 64||X-Trans CMOS 4|?|
+|Finepix F30    |05/01/06               |"Real Photo Processor" ARM1136F-S      |Norti(c) MiSPO||1/1.7" Super CCD HR VI 6M|XDAT2||
+|S5PRO|09/25/06|Real Photo Processor Pro Hitachi H8S|HI8-2600 µITRON-specification real-time OS ||Super CCD 12M?|XDAT1|Based on Nikon D200 Body|
+|Finepix F40fd|04/01/07|Real Photo Processor II|Norti(c) MiSPO|FF4206|Super CCD HR VI 8.3M 1/1.6" |XDAT2||
+|Finepix F100FD|01/24/08|Real Photo Processor III|Norti(c) MiSPO|FF4209|Super CCD VIII HR 12M|XDAT3|| 
+|Finepix S1000FD|01/24/08|Zoran COACH 10 (based on Lexra? LX4180 MIPS?)|COACHWARE 10/ThreadX||CCD 1/2.3" 10M 3648 x 2736|?|| 
+|Finepix S100FS|01/24/08|Real Photo Processor III|?|FF4202|Super CCD VIII 2/3" 11.1M|NA|| 
+|Finepix F80EXR|02/01/10|ARM1136F-S|Norti(c) MiSPO|FF4221|1/2" 12M|XDAT3||
+|Z800EXR|07/27/10|?|Norti(c) MiSPO||1/2"12M CCD with PDAF|XDAT3||
+|Finepix REAL 3D W3|08/17/10|Real Photo Processor (?)|Norti(c) MiSPO||Two CCD 1/2.3” 10M|XDAT3||
+|X100|09/19/10|EXR Processor Cortex-R4F||FF4224|EXR CMOS APC 12M|XDAT3|pid:X100|
+|FinePix F500|01/05/11|EXR Processor Cortex-R4F||FF4224|16M EXR CMOS 1/2"|||
+|FinePix HS20EXR|01/05/11|EXR Processor Cortex-R4F||FF4224|16M EXR CMOS 1/2"|XDAT3||
+|X10|09/01/11|EXR Processor Cortex-R4F||FF4224|EXR CMOS 2/3" 12M||pid:X007|
+|XS1|09/24/11|EXR Processor Cortex-R4F||FF4224|EXR CMOS 2/3" 12M||pid:XS30|
+|FinePix F660EXR|11/08/11|EXR Processor Cortex-R4F||FF4224|EXR CMOS 1/2" 16M|XDAT4||
+|FinePix F770EXR|01/05/12|EXR Processor Cortex-R4F||FF4224||||
+|FinePix HS30EXR|01/05/12|EXR Processor Cortex-R4F||FF4224|EXR CMOS 1/2" 16M|XDAT4||
+|FinePix S4200|01/05/12|ARC International||Altek AL8926|EXR CMOS 1/2" 16M|HIR||
+|XPRO1|01/09/12|EXR Pro Cortex-R4F||FF4224, FF4226|X-Trans CMOS 16M|XDAT4||
+|XE1|09/06/12|EXR Pro Cortex-R4F||FF4224, FF4226|X-Trans CMOS 16M||pid:LX20|
+|XF1|09/17/12|EXR Processor Cortex-R4F||FF4224|EXR CMOS 2/3" 12M||pid:XF10|
+|HS50EXR|01/07/13|EXR Processor II Cortex-R4F||FF4227|EXR CMOS 1/2" 16M|||
+|X100S|01/07/13|EXR Processor II Cortex-R4F||FF4227|X-Trans CMOS II 16M||pid:X101|
+|X20|04/29/13|EXR Processor II Cortex-R4F||FF4227|X-Trans CMOS II 12M 2/3"|||
+|XA1|09/17/13|EXR Processor II Cortex-R4F||FF4227|Bayer CMOS 16M||pid:LX30B|
+|XT1|01/28/14|EXR Processor II Cortex-R4F||FF4227|X-Trans CMOS II 16M||pid:LX40|
+|X30|08/26/14|EXR Processor II Cortex-R4F||FF4227|X-Trans CMOS II 2/3||pid:X009|
+|XE2|08/26/14|EXR Processor II Cortex-R4F||FF4227|X-Trans CMOS II 16M||pid:LX21|
+|XM1|08/26/14|EXR Processor II Cortex-R4F||FF4227|X-Trans CMOS 16M||pid:LX30A|
+|XQ1|08/26/14|EXR Processor II Cortex-R4F||FF4227|X-Trans CMOS II 2/3"|X4|pid:XR10|
+|XQ2|08/26/14|EXR Processor II Cortex-R4F||FF4227|X-Trans CMOS II 2/3"||pid:XR20|
+|XT10|08/26/14|EXR Processor II Cortex-R4F||FF4227|X-Trans CMOS II||pid:LX32|
+|X100T|09/10/14|EXR Processor II Cortex-R4F||FF4227|X-Trans CMOS II 16M||pid:X102|
+|X20|09/10/14|EXR Processor II Cortex-R4F||FF4227|X-Trans CMOS II 2/3"|||
+|XA2|15/01/15|EXR Processor II Cortex-R4F||FF4227|Bayer CMOS 16M||pid:LX31|
+|XE2S|01/15/16|EXR Processor II Cortex-R4F||FF4227|X-Trans CMOS II 16M||pid:LX22|
+|XPRO2|01/15/16|X Processor Pro Cortex-A7|ThreadX SMP|FF4229|X-Trans CMOS III 24M||pid:LX11|
+|XT2|07/07/16|X Processor Pro Cortex-A7|ThreadX SMP|FF4229|X-Trans CMOS III 24M||pid:LX42|
+|GFX50S|09/19/16|X Processor Pro Cortex-A7|ThreadX SMP|FF4229|51.4MP sensor||pid:SPX1|
+|X100F|01/19/17|X Processor Pro Cortex-A7|ThreadX SMP|FF4229|X-Trans CMOS III 24M||pid:X103|
+|XT20|01/19/17|X Processor Pro Cortex-A7|ThreadX SMP|FF4229|X-Trans CMOS III 24M||pid:LX35|
+|XE3|09/07/17|X Processor Pro Cortex-A7|ThreadX SMP|FF4229|X-Trans CMOS III 24M||pid:LX23|
+|XH1|02/15/18|X Processor Pro Cortex-A7|ThreadX SMP|FF4229|X-Trans CMOS III 24M||pid:LX43|
+|XT3|09/06/18|X Processor 4 Cortex-A7|ThreadX SMP|FF4230|X-Trans CMOS 4, 26M||pid:LX44|
+|GFX100|09/25/18|X Processor 4 Cortex-A7|ThreadX SMP|FF4230|102MP 55mm diagonal||pid:SPX2|
+|GFX50R|09/25/18|X Processor 4 Cortex-A7|ThreadX SMP|FF4230|51.4MP 55mm diag||pid:SPX3|
+|XT30|02/14/19|X Processor 4 Cortex-A7|ThreadX SMP|FF4230|X-Trans CMOS 4, 26M||pid:LX39|
+|XPRO3|10/23/19|X Processor 4 Cortex-A7|ThreadX SMP|FF4230|X-Trans CMOS 4, 26M||pid:LX12|
+|XT4|02/25/20|X Processor 4 Cortex-A7|ThreadX SMP|FF4230|X-Trans CMOS 4, 26M||pid:LX45|
+|X100V|04/02/20|X Processor 4 Cortex-A7|ThreadX SMP|FF4230|X-Trans CMOS 4, 26M||pid:X104|
+|XS10|10/15/20|X Processor 4 Cortex-A7|ThreadX SMP|FF4230|X-Trans CMOS 4, 26M||pid:LX60|
+|GFX100S|01/27/21|X Processor 4 Cortex-A7|ThreadX SMP|FF4230|102MP 55mm diagonal||pid:SPX4|
+|XE4|01/27/21|X Processor 4 Cortex-A7|ThreadX SMP|FF4230|X-Trans CMOS 4, 26M||pid:LX24|
+|XT30II|09/02/21|X Processor 4 Cortex-A7|ThreadX SMP|FF4230|X-Trans CMOS 4, 26M||pid:LX53|
+|GFX50SII|09/02/21|X Processor Pro Cortex-A7|ThreadX SMP||51.4MP sensor||pid:SPX5|
+|instax mini Evo|11/17/21|MIPS32_4Kx|ThreadX|||||
+|XH2S|05/31/22|X Processor 5 Cortex-A53|ThreadX SMP 64||X-Trans CMOS 5 HS||pid:LX46|
+|XH2|10/09/22|X Processor 5 Cortex-A53|ThreadX SMP 64||X-Trans CMOS 5||pid:LX47|
+|XT5|11/02/22|X Processor 5 Cortex-A53|ThreadX SMP 64||X-Trans CMOS 5||pid:LX48|
+|XS20|05/24/23|X Processor 5 Cortex-A53|ThreadX SMP 64||X-Trans CMOS 4, 26M||pid:LX61|
+|GFX100II|09/12/23|X Processor 5 Cortex-A53|ThreadX SMP 64||102MP 55mm diag||pid:SPX6|
+|X100VI|02/20/24|X Processor 5 Cortex-A53|ThreadX SMP 64||X-Trans CMOS 5||pid:X105|
+|XT50|05/16/24|X Processor 5 Cortex-A53|ThreadX SMP 64||X-Trans CMOS 5||pid:LX54|
+|GFX100SII|05/16/24|X Processor 5 Cortex-A53|ThreadX SMP 64||102MP 55mm diag||pid:SPX7|
+|XM5|10/14/24|X Processor 5 Cortex-A53|ThreadX SMP 64||X-Trans CMOS 4||pid:LX63|
+|GFX100RF|03/25/25|X Processor 5 Cortex-A53|ThreadX SMP 64||102MP 55mm diag||pid:SPX9|
+|XE5|06/12/25|X Processor 5 Cortex-A53|ThreadX SMP 64||X-Trans CMOS 5||pid:LX25|
+|XT30III|10/23/25|X Processor 5 Cortex-A53|ThreadX SMP 64||X-Trans CMOS 4||pid:?|
