@@ -75,7 +75,7 @@
 |XE4|01/27/21|X Processor 4 Cortex-A7|ThreadX SMP|FF4230|X-Trans CMOS 4, 26M|X6|pid:LX24|
 |XT30II|09/02/21|X Processor 4 Cortex-A7|ThreadX SMP|FF4230|X-Trans CMOS 4, 26M|X6|pid:LX53|
 |GFX50SII|09/02/21|X Processor Pro Cortex-A7|ThreadX SMP||51.4MP sensor|X6|pid:SPX5|
-|instax mini Evo|11/17/21|MIPS32_4Kx|ThreadX|||SUNP||
+|INSTAX Mini Evo|11/17/21|MIPS32_4Kx|ThreadX|||SUNP||
 |XH2S|05/31/22|X Processor 5 Cortex-A53|ThreadX SMP 64||X-Trans CMOS 5 HS|X6|pid:LX46|
 |XH2|10/09/22|X Processor 5 Cortex-A53|ThreadX SMP 64||X-Trans CMOS 5|X6|pid:LX47|
 |XT5|11/02/22|X Processor 5 Cortex-A53|ThreadX SMP 64||X-Trans CMOS 5|X6|pid:LX48|
@@ -87,4 +87,5 @@
 |XM5|10/14/24|X Processor 5 Cortex-A53|ThreadX SMP 64||X-Trans CMOS 4|X8|pid:LX63|
 |GFX100RF|03/25/25|X Processor 5 Cortex-A53|ThreadX SMP 64||102MP 55mm diag|x8|pid:SPX9|
 |XE5|06/12/25|X Processor 5 Cortex-A53|ThreadX SMP 64||X-Trans CMOS 5|X8|pid:LX25|
+|XHALF|07/14/25|Cortex-A7|ThreadX|||SUNP||
 |XT30III|10/23/25|X Processor 5 Cortex-A53|ThreadX SMP 64||X-Trans CMOS 4||pid:?|
