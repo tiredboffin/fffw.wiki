@@ -1,21 +1,32 @@
-| **Name**      | **Date** | **Processor** | **Kernel** | **SoC id** | **Image sensor** | **fw fmt** | **Comment**|
+| **Name**      | **Date** | **Processor** | **Kernel** | **SoC id** | **Image sensor** | **Format** | **Comment**|
 | ------------- | ---------| ------------- |----------- | ------ | ---------------- | -------- | ---------- |
 | S2PRO         | 01/30/02 |               |            |FF4127  |                  |   NA     |            |
 | Finepix S7000 | 07/01/03 |MIPS Toshiba TX4927|VxWorks 5.5 Wind River Systems|FF4169| 1/1.7" Super CCD HR, 6.1M 2848x2136 |NA||
 | S3PRO         |02/05/04  |MIPS Toshiba TX49/H2|VxWorks 5.5 Wind River Systems|FF4147|Super CCD SR 6M/12M|X1|Nikon F80 Body|
 |S5200|28/07/05|MIPS Toshiba TX49/H2||||NA||
-|Finepix F30    |05/01/06               |"Real Photo Processor" ARM1136F-S      |Norti(c) MiSPO||1/1.7" Super CCD HR VI 6M|X2||
-|S5PRO|09/25/06|Real Photo Processor Pro Hitachi H8S|HI8-2600 µITRON-specification real-time OS |FF4193,FF4199|Super CCD 12M?|X1|Nikon D200 Body|
-|Finepix S700|02/23/07||||CCD 7.1M|LEN||
+|Finepix F30|05/01/06|"Real Photo Processor" ARM1136F-S|Norti(c) MiSPO||1/1.7" Super CCD HR VI 6M|X2||
+|Finepix Z3|05/30/06|"Real Photo Processor II"|Norti(c) MiSPO||CCD 1/2.5" 5.1M|X2||
+|S5PRO|09/25/06|"Real Photo Processor Pro" Hitachi H8S|HI8-2600 µITRON|FF4193,FF4199|Super CCD 12M?|X1|Nikon D200 Body|
+|Finepix S5700|02/23/07|"Real Photo Processor"||Sanyo EV1MSSA|CCD 7.1M|LEN|=S700|
 |Finepix F40fd|04/01/07|Real Photo Processor II|Norti(c) MiSPO|FF4206|Super CCD HR VI 8.3M 1/1.6" |X2||
+|Finepix S5800|07/26/07|||Sanyo EV1MSSA|CCD 1/2.5" 8M|LEN|=S800|
+|Finepix Z10FD|07/26/07|||Sanyo EV2MV|CCD 1/2.5" 7.2M|LEN||
 |Finepix S100FS|01/24/08|Real Photo Processor III|?|FF4202|Super CCD VIII 2/3" 11.1M|NA|| 
 |Finepix F100FD|01/24/08|Real Photo Processor III|Norti(c) MiSPO|FF4209|Super CCD VIII HR 12M|X3|| 
-|Finepix S1000FD|01/24/08|MIPS Zoran COACH 10 (on Lexra LX4180)|COACHWARE 10/ThreadX||CCD 1/2.3" 10M 3648 x 2736|Unknown|| 
+|Finepix S1000FD|01/24/08|MIPS Zoran COACH 10 (on Lexra LX4180)|COACHWARE 10/ThreadX|ZORAN ZR36483|CCD 1/2.3" 10M 3648 x 2736|Unknown|| 
+|Finepix S20FD|01/24/08|||FF4147|CCD 1/2.3" 10M|NA||
+|Finepix F200EXR|02/04/09||Norti(c) MiSPO|FF4218|Super CCD EXR 1/1.6" 12M|X3||
+|Finepix S2000HD|08/12/08|||Sanyo EV2MV|CCD 1/2.3" 10M||LEN|
+|Finepix Z35|06/22/09||||CCD 1/2.3" 10M|NA||
+|Finepix S200EXR|06/22/09||||Super CCD EXR 1/1.6” 12M|NA||
 |Finepix F80EXR|02/01/10|ARM1136F-S|Norti(c) MiSPO|FF4221|Super CCD 1/2" 12M|X3||
 |Finepix HS10|02/02/10|ARM9E-class MPU Core||Sanyo EV4X1|CMOS BSI 1OM|LEN|CPU variant used in many compact cameras|
-|Z800EXR|07/27/10|?|Norti(c) MiSPO||1/2"12M CCD with PDAF|X3||
-|Finepix REAL 3D W3|08/17/10|Real Photo Processor (?)|Norti(c) MiSPO||Two CCD 1/2.3” 10M|X3||
-|X100|09/19/10|EXR Processor Cortex-R4F|Dual-Kernel µITRON|FF4224|EXR CMOS APC 12M|X3|pid:X100|
+|Finepix F300EXR|07/21/10|?|Norti(c) MiSPO|FF4221|1/2"12MP Super CCD EXR PDAF |X3||
+|Finepix Z800EXR|07/27/10|?|Norti(c) MiSPO||1/2"12M Super CCD EXR PDAF|X3||
+|Finepix REAL3DW3|08/17/10|Real Photo Processor (?)|Norti(c) MiSPO|FF4219|Two CCD 1/2.3” 10M|X3||
+|Finepix X100|09/19/10|EXR Processor Cortex-R4F|Dual-Kernel µITRON|FF4224|EXR CMOS APC 12M|X3|pid:X100|
+|FinePix S2950|01/05/11|ARC International||Altek AL8926|CCD 1/2.3"|NA|=S2990|
+|FinePix S2980|01/05/11|ARC International||Altek AL8926|CCD 1/2.3"|RHIR|=S2995|
 |FinePix F500|01/05/11|EXR Processor Cortex-R4F|Dual-Kernel µITRON|FF4224|16M EXR CMOS 1/2"|X3||
 |FinePix HS20EXR|01/05/11|EXR Processor Cortex-R4F|Dual-Kernel µITRON|FF4224|16M EXR CMOS 1/2"|X3||
 |X10|09/01/11|EXR Processor Cortex-R4F|Dual-Kernel µITRON|FF4224|EXR CMOS 2/3" 12M|X4|pid:X007|
@@ -31,6 +42,7 @@
 |X100S|01/07/13|EXR Processor II Cortex-R4F|Dual-Kernel µITRON|FF4227|X-Trans CMOS II 16M|X4|pid:X101|
 |X20|04/29/13|EXR Processor II Cortex-R4F|Dual-Kernel µITRON|FF4227|X-Trans CMOS II 12M 2/3"|X4||
 |XA1|09/17/13|EXR Processor II Cortex-R4F|Dual-Kernel µITRON|FF4227|Bayer CMOS 16M|X4|pid:LX30B|
+|Finepix S1|01/06/14||||16MP CMOS sensor|LEN||
 |XT1|01/28/14|EXR Processor II Cortex-R4F|Dual-Kernel µITRON|FF4227|X-Trans CMOS II 16M|X4|pid:LX40|
 |X30|08/26/14|EXR Processor II Cortex-R4F|Dual-Kernel µITRON|FF4227|X-Trans CMOS II 2/3|X4|pid:X009|
 |XE2|08/26/14|EXR Processor II Cortex-R4F|Dual-Kernel µITRON|FF4227|X-Trans CMOS II 16M|X4|pid:LX21|
