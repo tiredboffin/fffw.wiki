@@ -21,7 +21,7 @@
 |Finepix Z35|06/22/09||||CCD 1/2.3" 10M|NA||
 |Finepix S200EXR|06/22/09||||Super CCD EXR 1/1.6” 12M|NA||
 |Finepix F80EXR|02/01/10|ARM1136F-S|Norti(c) MiSPO|FF4221|Super CCD 1/2" 12M|X3||
-|Finepix S1600|02/02/10|ARC International||Altek AL8910|CCD 12M IBIS|RHIR|=S17x0, S18x0, S1900, S25x0, S2600, S2700|
+|Finepix S1600|02/02/10|ARC International||Altek AL8910|CCD 12M IBIS|RHIR|fw S17-19 25-27|
 |Finepix HS10|02/02/10|ARM9E-class MPU Core||Sanyo EV4X1|CMOS BSI 1OM|LEN|CPU variant used in many compact cameras|
 |Finepix S2800HD|07/21/10|?|||CCD 1/2.3" 14M|NA||
 |Finepix F300EXR|07/21/10|?|Norti(c) MiSPO|FF4221|1/2"12MP Super CCD EXR PDAF |X3||
