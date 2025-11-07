@@ -3,7 +3,7 @@
 | S2PRO       | 01/30/02 |               |            |FF4127  |                  |   NA   |            |
 | Finepix S7000 | 07/01/03 |MIPS Toshiba TX4927|VxWorks 5.5 Wind River Systems|FF4169| 1/1.7" Super CCD HR, 6.1M 2848x2136 |NA||
 | S3PRO       |02/05/04  |MIPS Toshiba TX49/H2|VxWorks 5.5 Wind River Systems|FF4147|Super CCD SR 6M/12M|X1|Nikon F80 Body|
-|Finepix F10|02/08/05|||||||
+|Finepix F10|02/08/05||Norti(c) MiSPO|FF4195|Super CCD  1/1.7"6.3M|X2||
 |S5200|28/07/05|MIPS Toshiba TX49/H2||||NA||
 |Finepix F30|05/01/06|"Real Photo Processor" ARM1136F-S|Norti(c) MiSPO||1/1.7" Super CCD HR VI 6M|X2||
 |Finepix Z3|05/30/06|"Real Photo Processor II"|Norti(c) MiSPO||CCD 1/2.5" 5.1M|X2||
@@ -21,8 +21,9 @@
 |Finepix Z35|06/22/09||||CCD 1/2.3" 10M|NA||
 |Finepix S200EXR|06/22/09||||Super CCD EXR 1/1.6” 12M|NA||
 |Finepix F80EXR|02/01/10|ARM1136F-S|Norti(c) MiSPO|FF4221|Super CCD 1/2" 12M|X3||
-|Finepix S1600|02/02/10|ARC International||Altek AL8910|CCD 12M IBIS|RHIR|=S1800,S2500HD|
+|Finepix S1600|02/02/10|ARC International||Altek AL8910|CCD 12M IBIS|RHIR|=S17x0, S18x0, S1900, S25x0, S2600, S2700|
 |Finepix HS10|02/02/10|ARM9E-class MPU Core||Sanyo EV4X1|CMOS BSI 1OM|LEN|CPU variant used in many compact cameras|
+|Finepix S2800HD|07/21/10|?|||CCD 1/2.3" 14M|NA||
 |Finepix F300EXR|07/21/10|?|Norti(c) MiSPO|FF4221|1/2"12MP Super CCD EXR PDAF |X3||
 |Finepix Z800EXR|07/27/10|?|Norti(c) MiSPO||1/2"12M Super CCD EXR PDAF|X3||
 |Finepix REAL3DW3|08/17/10|Real Photo Processor (?)|Norti(c) MiSPO|FF4219|Two CCD 1/2.3” 10M|X3||
