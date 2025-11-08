@@ -46,7 +46,7 @@ Cameras equipped with IBIS (X-H1, X-T4, X-S10, GFX100, etc.) use a dedicated Thu
 
 Starting with the X-H1, X-E3 cameras also include a Renesas RL78 (for e.g. R5F10x) chip that is used to control USB charging.
 
-The GFX100 (September, 2018) introduced a new Linux subsystem for its networking stack (and to support 5 GHz Wi-Fi), and this setup became standard in later X-Processor 5 systems.
+The GFX100 (September, 2018) introduced a new Linux subsystem for its networking stack (and to support 5 GHz Wi-Fi), and this setup became standard in later X-Processor 5 systems.  
 
 ## Parallel History
 
@@ -58,18 +58,13 @@ The most interesting and recent “non-Fujifilm” Fujifilm-branded interchangea
 
 ## Modern History (2022-)
 
-The new "X Processor 5" SoC was first introduced in the X-T5 camera. This SoC is based on a quad-core ARM Cortex-A53 and runs the ThreadX SMP ARM64 RTOS, with Linux handling some network-related tasks.
+The new "X Processor 5" SoC was first introduced in the X-T5 camera. This SoC is based on a quad-core ARM Cortex-A53 and runs the ThreadX SMP ARM64 RTOS, with Linux handling network stack and also some network-related tasks (for example,  frameio, ftp transfers etc).
 
-It includes references to the [CEVA XM6 IP](https://www.ceva-ip.com/product/ceva-xm6/), which is likely the engine behind subject auto-detection.
+The firmware includes references to the [CEVA XM6 IP](https://www.ceva-ip.com/product/ceva-xm6/), which is likely the engine behind subject auto-detection.
 
-Reverse engineering the "X Processor 5" is quite similar to working with the "X Processor Pro/4," though it requires adjustments for 64-bit addressing.
+Reverse engineering the "X Processor 5" is quite similar to working with the "X Processor 4" though it requires adjustments for 64-bit addressing and RAM mapping of all devices is different.
 
-To be continued...
-
-
-
-
-
+With recent updates, Fujifilm began signing firmware images with ECDSA -- likely to comply with the EU RED requirements (see [EU Cyber Standard ETSI EN 303 645 v3.1.3](https://www.etsi.org/deliver/etsi_en/303600_303699/303645/03.01.03_60/en_303645v030103p.pdf)), which took effect in 2025 and mandate protection against unauthorized or malicious firmware modifications. As a side effect, this also blocks the only known method of firmware downgrading -- based on header modification -- since the firmware header is now included in the signed data.
 
 
 
