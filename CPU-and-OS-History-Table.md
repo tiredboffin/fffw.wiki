@@ -9,12 +9,12 @@
 |Finepix S7000|07/01/03 |MIPS Toshiba TX4927|VxWorks 5.5 Wind River Systems|FF4169|SuperCCD IV HR 1/1.7" 6.1M 2848x2136 |NA*|pid:SU-570|
 |Finepix S5000|07/28/03|MIPS Toshiba TX49|||SuperCCD IV HR 3.14/6M|NA||
 |Finepix S3PRO|02/05/04|MIPS Toshiba TX49/H2|VxWorks 5.5 Wind River Systems|FF4147|SuperCCD IV SR APC-S 6M/12M|X1|Nikon F80 Body|
-|Finepix S20PRO|02/10/04||||FF4147|SuperCCD IV SR 3M/6M||
+|Finepix S20PRO|02/10/04|MIPS Toshiba TX49/H2|VxWorks 5.5 Wind River Systems|FF4147|SuperCCD IV SR 3M/6M|NA||
 |Finepix S5100|07/28/04|MIPS Toshiba TX49/H2|VxWorks 5.5 Wind River System|FF4147|4M|NA|=S5500|
 |Finepix F10|02/08/05|"Real Photo Processor"|Norti(c) MiSPO|FF4195|SuperCCD HR V 1/1.7" 6.3M|X2||
 |Finepix S5200|07/28/05|"Real Photo Processor" MIPS Toshiba TX49|||SuperCCD 1/2.5" 5.1M|NA|=S5600(EU)|
 |Finepix F30|05/01/06|"Real Photo Processor II" ARM1136F-S|Norti(c) MiSPO||1/1.7" SuperCCD HR VI 6M|X2||
-|Finepix Z3|05/30/06|"Real Photo Processor II"|Norti(c) MiSPO||CCD 1/2.5" 5.1M|X2||
+|Finepix Z3|05/30/06|"Real Photo Processor II"|Norti(c) MiSPO||SuperCCD V HR 1/2.5" 5.1M|X2||
 |Finepix S5PRO|09/25/06|"Real Photo Processor Pro" Hitachi H8S|HI8-2600 µITRON|FF4193, FF4199|SuperCCD VI SRII APC-S 12M|X?|Nikon D200 Body|
 |Finepix S5700|02/23/07|||Sanyo EV1MSSA|CCD 7.1M|LEN|=S700|
 |Finepix F40fd|04/01/07|Real Photo Processor II|Norti(c) MiSPO|FF4206|SuperCCD HR VI 8.3M 1/1.6"|X2||
