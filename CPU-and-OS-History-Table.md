@@ -1,29 +1,28 @@
 | **Name**    | **Date**| **Processor** | **Kernel** | **SoC id** | **Image sensor** | **Format** | **Comment**|
 | ----------- | --------| ------------- |----------- | ------ | ---------------- | ------ | ---------- |
-|Finepix 4700|01/31/01|               |            |FF4125|SuperCCD 1/1.7" 2.4M|NA||
-|Finepix S1PRO|01/31/01|               |            ||SuperCCD APC-S 3M/6M|NA|Nikon Body|
-|Finepix 4900|08/01/01|               |            |        |SuperCCD 1/1.7" 2.4M| NA |            |
-|Finepix 6900|03/26/01|               |            |        |SuperCCD HR, 3.1M/6M| NA |            |
-|Finepix S2PRO|01/30/02|               |            |FF4127 |SuperCCD APC-S 6.1M 4256x2848|NA|Nikon F80 body|
-|Finepix S602|01/30/02||||SuperCCD III, 3.1M/6M 2832x2128 |NA||
-|Finepix S7000|07/01/03 |MIPS Toshiba TX4927|VxWorks 5.5 Wind River Systems|FF4169|SuperCCD HR 1/1.7" 6.1M 2848x2136 |NA*|pid:SU-570|
-|Finepix S5000|07/28/03|MIPS Toshiba TX49|||SuperCCD HR 3.1/6M|NA||
-|Finepix S3PRO|02/05/04|MIPS Toshiba TX49/H2|VxWorks 5.5 Wind River Systems|FF4147|SuperCCD HR APC-S 6M/12M|X1|Nikon F80 Body|
-|Finepix S3100|07/28/04||||4M|NA||
+|Finepix 4700|01/31/01|               |            |FF4125|SuperCCD I 1/1.7" 2.4M/4M|NA||
+|Finepix S1PRO|01/31/01|               |            ||SuperCCD I APC-S 3M/6M|NA|Nikon Body|
+|Finepix 4900|08/01/01|               |            |        |SuperCCD I 1/1.7" 2.4M| NA |            |
+|Finepix 6900|03/26/01|               |            |        |SuperCCD II, 3.3M/6M| NA |            |
+|Finepix S2PRO|01/30/02|               |            |FF4127 |SuperCCD III APC-S 6.1M 4256x2848|NA|Nikon F80 body|
+|Finepix S602|01/30/02||||SuperCCD III, 3.1M/6M|NA||
+|Finepix S7000|07/01/03 |MIPS Toshiba TX4927|VxWorks 5.5 Wind River Systems|FF4169|SuperCCD IV HR 1/1.7" 6.1M 2848x2136 |NA*|pid:SU-570|
+|Finepix S5000|07/28/03|MIPS Toshiba TX49|||SuperCCD IV HR 3.14/6M|NA||
+|Finepix S3PRO|02/05/04|MIPS Toshiba TX49/H2|VxWorks 5.5 Wind River Systems|FF4147|SuperCCD IV SR APC-S 6M/12M|X1|Nikon F80 Body|
+|Finepix S20PRO|02/10/04||||FF4147|SuperCCD IV SR 3M/6M||
 |Finepix S5100|07/28/04|MIPS Toshiba TX49/H2|VxWorks 5.5 Wind River System|FF4147|4M|NA|=S5500|
-|Finepix F10|02/08/05|"Real Photo Processor"|Norti(c) MiSPO|FF4195|SuperCCD HR V 1/1.7"6.3M|X2||
-|Finepix S5200|07/28/05|"Real Photo Processor" MIPS Toshiba TX49||||NA|=S5600(EU)|
+|Finepix F10|02/08/05|"Real Photo Processor"|Norti(c) MiSPO|FF4195|SuperCCD HR V 1/1.7" 6.3M|X2||
+|Finepix S5200|07/28/05|"Real Photo Processor" MIPS Toshiba TX49|||SuperCCD 1/2.5" 5.1M|NA|=S5600(EU)|
 |Finepix F30|05/01/06|"Real Photo Processor II" ARM1136F-S|Norti(c) MiSPO||1/1.7" SuperCCD HR VI 6M|X2||
 |Finepix Z3|05/30/06|"Real Photo Processor II"|Norti(c) MiSPO||CCD 1/2.5" 5.1M|X2||
-|Finepix S5PRO|09/25/06|"Real Photo Processor Pro" Hitachi H8S|HI8-2600 µITRON|FF4193, FF4199|SuperCCD APC-S 12M|X?|Nikon D200 Body|
+|Finepix S5PRO|09/25/06|"Real Photo Processor Pro" Hitachi H8S|HI8-2600 µITRON|FF4193, FF4199|SuperCCD VI SRII APC-S 12M|X?|Nikon D200 Body|
 |Finepix S5700|02/23/07|||Sanyo EV1MSSA|CCD 7.1M|LEN|=S700|
 |Finepix F40fd|04/01/07|Real Photo Processor II|Norti(c) MiSPO|FF4206|SuperCCD HR VI 8.3M 1/1.6"|X2||
 |Finepix S5800|07/26/07|||Sanyo EV1MSSA|CCD 1/2.5" 8M|LEN|=S800|
 |Finepix Z10FD|07/26/07|||Sanyo EV2MV|CCD 1/2.5" 7.2M|LEN||
 |Finepix S100FS|01/24/08|Real Photo Processor III|?|FF4202|SuperCCD VIII 2/3" 11.1M|NA|| 
-|Finepix F100FD|01/24/08|Real Photo Processor III|Norti(c) MiSPO|FF4209|SuperCCD VIII HR 12M|X3|| 
+|Finepix F100FD|01/24/08|Real Photo Processor III|Norti(c) MiSPO|FF4209|SuperCCD VIII 1/1.6" HR 12M|X3|| 
 |Finepix S1000FD|01/24/08|MIPS Zoran COACH 10/Lexra LX4180|COACHWARE 10/ThreadX|ZORAN ZR36483|CCD 1/2.3" 10M 3648 x 2736|ZB|| 
-|Finepix S20FD|01/24/08|||FF4147|CCD 1/2.3" 10M|NA||
 |Finepix F200EXR|02/04/09||Norti(c) MiSPO|FF4218|SuperCCD EXR 1/1.6" 12M|X3||
 |Finepix S2000HD|08/12/08|||Sanyo EV2MV|CCD 1/2.3" 10M|LEN||
 |Finepix Z35|06/22/09||||CCD 1/2.3" 10M|NA||
