@@ -46,6 +46,8 @@ Cameras equipped with IBIS (X-H1, X-T4, X-S10, GFX100, etc.) use a dedicated Thu
 
 Starting with the X-H1, X-E3 cameras also include a Renesas RL78 (for e.g. R5F10x) chip that is used to control USB charging.
 
+The GFX100 (September, 2018) introduced a new Linux subsystem for its networking stack (and to support 5 GHz Wi-Fi), and this setup became standard in later X-Processor 5 systems.
+
 ## Parallel History
 
 Fujifilm has worked with several different ODM vendors over the years, creating a remarkable zoo of camera designs from a reverse-engineering perspective. Many models appear to have been developed -- and likely manufactured -- by Sanyo’s Xacti division, as they use Sanyo’s EV1 and EV2 main SoCs. These models are ARM-based; however, there are also Fujifilm-branded cameras built on Altek and Zoran platforms that feature more exotic CPU architectures.
