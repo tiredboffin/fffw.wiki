@@ -54,7 +54,7 @@ Fujifilm has worked with several different ODM vendors over the years, creating 
 
 These same ODMs supplied designs for other manufacturers too --  Nikon, Kodak, Olympus etc -- particularly for their lower-end compact lines. From a reversing perspective, it these cameras are of any interest, it might make more sense to group reversing efforts by ODM vendor rather than by brand.
 
-The most interesting and recent “non-Fujifilm” Fujifilm-branded interchangeable-lens models seem to be the X-A3+, XA10+ and X-T100+ (released in 2016–2020), all continuing to use the Xacti (now Xacti Ltd., not Sanyo) design. To my knowledge, these cameras have not yet been thoroughly analyzed, and it remains unclear how much -- if anything -- they share with Fujifilm’s true in-house camera designs.
+The most interesting and recent “non-Fujifilm” Fujifilm-branded interchangeable-lens models seem to be the X-A3+, XA10+, XF10 and X-T100+ (released in 2016–2020), all continuing to use the Xacti (now Xacti Corporation, not Sanyo DI Solutions) design. To my knowledge, these cameras have not yet been thoroughly analyzed, and it remains unclear how much -- if anything -- they share with Fujifilm’s true in-house camera designs.
 
 ## Modern History (2022-)
 

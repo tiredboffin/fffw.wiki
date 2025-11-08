@@ -11,7 +11,7 @@
 |Finepix S3PRO|02/05/04|MIPS Toshiba TX49/H2|VxWorks 5.5 Wind River Systems|FF4147|SuperCCD IV SR APC-S 6M/12M|X1|Nikon F80 Body|
 |Finepix S20PRO|02/10/04|MIPS Toshiba TX49/H2|VxWorks 5.5 Wind River Systems|FF4147|SuperCCD IV SR 3M/6M|NA||
 |Finepix S5100|07/28/04|MIPS Toshiba TX49/H2|VxWorks 5.5 Wind River System|FF4147|4M|NA|=S5500|
-|Finepix F10|02/08/05|"Real Photo Processor"|Norti(c) MiSPO|FF4195|SuperCCD HR V 1/1.7" 6.3M|X2||
+|Finepix F10|02/08/05|"Real Photo Processor"|Norti(c) MiSPO|FF4195|SuperCCD HR V 1/1.7" 6.3M|X2|=F11|
 |Finepix S5200|07/28/05|"Real Photo Processor" MIPS Toshiba TX49|||SuperCCD 1/2.5" 5.1M|NA|=S5600(EU)|
 |Finepix F30|05/01/06|"Real Photo Processor II" ARM1136F-S|Norti(c) MiSPO||1/1.7" SuperCCD HR VI 6M|X2||
 |Finepix Z3|05/30/06|"Real Photo Processor II"|Norti(c) MiSPO||SuperCCD V HR 1/2.5" 5.1M|X2||
@@ -79,6 +79,7 @@
 |XA20|01/31/18|ARM926||EV9XES|CMOS APS-C 16.3MP|LEN|pid:LX34? "X-A4"|
 |XH1|02/15/18|X Processor Pro Cortex-A7|ThreadX SMP|FF4229|X-Trans CMOS III 24M|X6|pid:LX43|
 |XT100|05/24/18|ARM926||XZ01A LEO S7VFWOD|CMOS APS-C 24MP PDAF|LEN||
+|XF10|07/19/18||||CMOS APS-C 24MP PDAF|LEN||
 |XT3|09/06/18|X Processor 4 Cortex-A7|ThreadX SMP|FF4230|X-Trans CMOS 4, 26M|X6|pid:LX44|
 |GFX100|09/25/18|X Processor 4 Cortex-A7|ThreadX SMP|FF4230|102MP 55mm diagonal|X6|pid:SPX2|
 |GFX50R|09/25/18|X Processor 4 Cortex-A7|ThreadX SMP|FF4230|51.4MP 55mm diag|X4|pid:SPX3|
