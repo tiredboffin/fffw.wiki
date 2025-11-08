@@ -4,16 +4,16 @@
 |Finepix 6900Z|03/26/01|               |            |        |SuperCCD HR, 3.1M/6M| NA |            |
 |Finepix S2PRO| 01/30/02|               |            |FF4127 |SuperCCD 6.1M 4256x2848|NA|Nikon F80 body|
 |Finepix S602 Z|01/30/02||||SuperCCD III, 3.1M/6M 2832x2128 |NA||
-|Finepix S7000 | 07/01/03 |MIPS Toshiba TX4927|VxWorks 5.5 Wind River Systems|FF4169|SuperCCD HR  1/1.7" , 6.1M/12M 2848x2136 |NA||
+|Finepix S7000 | 07/01/03 |MIPS Toshiba TX4927|VxWorks 5.5 Wind River Systems|FF4169|SuperCCD HR  1/1.7" 6.1M 2848x2136 |NA||
 |Finepix S5000|07/28/03|MIPS Toshiba TX49|||SuperCCD HR 3.1/6M|NA||
 |Finepix S3PRO|02/05/04  |MIPS Toshiba TX49/H2|VxWorks 5.5 Wind River Systems|FF4147|SuperCCD HR 6M/12M|X1|Nikon F80 Body|
-|Finepix S3100|07/28/04||||4M|||
-|Finepix S5100|07/28/04|||FF4147|4M||=S5500|
+|Finepix S3100|07/28/04||||4M|NA||
+|Finepix S5100|07/28/04|||FF4147|4M|NA|=S5500|
 |Finepix F10|02/08/05||Norti(c) MiSPO|FF4195|SuperCCD  1/1.7"6.3M|X2||
-|S5200|28/07/05|MIPS Toshiba TX49||||NA||
+|Finepix S5200|28/07/05|MIPS Toshiba TX49||||NA||
 |Finepix F30|05/01/06|"Real Photo Processor" ARM1136F-S|Norti(c) MiSPO||1/1.7" SuperCCD HR VI 6M|X2||
 |Finepix Z3|05/30/06|"Real Photo Processor II"|Norti(c) MiSPO||CCD 1/2.5" 5.1M|X2||
-|S5PRO|09/25/06|"Real Photo Processor Pro" Hitachi H8S|HI8-2600 µITRON|FF4193, FF4199|SuperCCD 12M?|X1|Nikon D200 Body|
+|Finepix S5PRO|09/25/06|"Real Photo Processor Pro" Hitachi H8S|HI8-2600 µITRON|FF4193, FF4199|SuperCCD 12M?|X1|Nikon D200 Body|
 |Finepix S5700|02/23/07|"Real Photo Processor"||Sanyo EV1MSSA|CCD 7.1M|LEN|=S700|
 |Finepix F40fd|04/01/07|Real Photo Processor II|Norti(c) MiSPO|FF4206|SuperCCD HR VI 8.3M 1/1.6" |X2||
 |Finepix S5800|07/26/07|||Sanyo EV1MSSA|CCD 1/2.5" 8M|LEN|=S800|
