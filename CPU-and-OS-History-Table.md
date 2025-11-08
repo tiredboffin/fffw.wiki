@@ -2,9 +2,9 @@
 | ----------- | --------| ------------- |----------- | ------ | ---------------- | ------ | ---------- |
 |Finepix 4700|01/31/01|               |            |FF4125|SuperCCD I 1/1.7" 2.4M/4M|NA||
 |Finepix S1PRO|01/31/01|               |            |FF4125|SuperCCD I APC-S 3M/6M|NA|Nikon F60 Body|
-|Finepix 4900|08/01/01|               |            |        |SuperCCD I 1/1.7" 2.4M| NA |            |
-|Finepix 6900|03/26/01|               |            |        |SuperCCD II, 3.3M/6M| NA |            |
-|Finepix S2PRO|01/30/02|               |            |FF4127 |SuperCCD III APC-S 6.1M 4256x2848|NA|Nikon F80 body|
+|Finepix 4900|08/01/01|               |            |        |SuperCCD I 1/1.7" 2.4M|NA|            |
+|Finepix 6900|03/26/01|               |            |        |SuperCCD II, 3.3M/6M|NA|            |
+|Finepix S2PRO|01/30/02|               |            |FF4127|SuperCCD III APC-S 6.1M 4256x2848|NA|Nikon F80 body|
 |Finepix S602|01/30/02||||SuperCCD III, 3.1M/6M|NA||
 |Finepix S7000|07/01/03 |MIPS Toshiba TX4927|VxWorks 5.5 Wind River Systems|FF4169|SuperCCD IV HR 1/1.7" 6.1M 2848x2136 |NA*|pid:SU-570|
 |Finepix S5000|07/28/03|MIPS Toshiba TX49|||SuperCCD IV HR 3.14/6M|NA||
@@ -13,7 +13,7 @@
 |Finepix S5100|07/28/04|MIPS Toshiba TX49/H2|VxWorks 5.5 Wind River System|FF4147|4M|NA|=S5500|
 |Finepix F10|02/08/05|"Real Photo Processor"|Norti(c) MiSPO|FF4195|SuperCCD HR V 1/1.7" 6.3M|X2|=F11|
 |Finepix S5200|07/28/05|"Real Photo Processor" MIPS Toshiba TX49|||SuperCCD 1/2.5" 5.1M|NA|=S5600(EU)|
-|Finepix F30|05/01/06|"Real Photo Processor II" ARM1136F-S|Norti(c) MiSPO||1/1.7" SuperCCD HR VI 6M|X2||
+|Finepix F30|05/01/06|"Real Photo Processor II" ARM1136F-S|Norti(c) MiSPO|FF4198|1/1.7" SuperCCD HR VI 6M|X2||
 |Finepix Z3|05/30/06|"Real Photo Processor II"|Norti(c) MiSPO||SuperCCD V HR 1/2.5" 5.1M|X2||
 |Finepix S5PRO|09/25/06|"Real Photo Processor Pro" Hitachi H8S|HI8-2600 µITRON|FF4193, FF4199|SuperCCD VI SRII APC-S 12M|X?|Nikon D200 Body|
 |Finepix S5700|02/23/07|||Sanyo EV1MSSA|CCD 7.1M|LEN|=S700|
