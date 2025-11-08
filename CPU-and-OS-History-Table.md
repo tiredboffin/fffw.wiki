@@ -1,10 +1,10 @@
 | **Name**    | **Date**| **Processor** | **Kernel** | **SoC id** | **Image sensor** | **Format** | **Comment**|
 | ----------- | --------| ------------- |----------- | ------ | ---------------- | ------ | ---------- |
-|Finepix 4700|01/31/01|               |            |FF4125|SuperCCD I 1/1.7" 2.4M/4M|NA||
-|Finepix S1PRO|01/31/01|               |            |FF4125|SuperCCD I APC-S 3M/6M|NA|Nikon F60 Body|
-|Finepix 4900|08/01/01|               |            |        |SuperCCD I 1/1.7" 2.4M|NA|            |
-|Finepix 6900|03/26/01|               |            |        |SuperCCD II, 3.3M/6M|NA|            |
-|Finepix S2PRO|01/30/02|               |            |FF4127|SuperCCD III APC-S 6.1M 4256x2848|NA|Nikon F80 body|
+|Finepix 4700 |01/31/01|||FF4125|SuperCCD I 1/1.7" 2.4M/4M|NA||
+|Finepix S1PRO|01/31/01|||FF4125|SuperCCD I APC-S 3M/6M|NA|Nikon F60 Body|
+|Finepix 4900|08/01/01 ||||SuperCCD I 1/1.7" 2.4M|NA||
+|Finepix 6900|03/26/01||||SuperCCD II, 3.3M/6M|NA||
+|Finepix S2PRO|01/30/02|||FF4127|SuperCCD III APC-S 6.1M 4256x2848|NA|Nikon F80 body|
 |Finepix S602|01/30/02||||SuperCCD III, 3.1M/6M|NA||
 |Finepix S7000|07/01/03 |MIPS Toshiba TX4927|VxWorks 5.5 Wind River Systems|FF4169|SuperCCD IV HR 1/1.7" 6.1M 2848x2136 |NA*|pid:SU-570|
 |Finepix S5000|07/28/03|MIPS Toshiba TX49|||SuperCCD IV HR 3.14/6M|NA||
@@ -15,9 +15,10 @@
 |Finepix S5200|07/28/05|"Real Photo Processor" MIPS Toshiba TX49|||SuperCCD 1/2.5" 5.1M|NA|=S5600(EU)|
 |Finepix F30|05/01/06|"Real Photo Processor II" ARM1136F-S|Norti(c) MiSPO|FF4198|1/1.7" SuperCCD HR VI 6M|X2||
 |Finepix Z3|05/30/06|"Real Photo Processor II"|Norti(c) MiSPO||SuperCCD V HR 1/2.5" 5.1M|X2||
-|Finepix S5PRO|09/25/06|"Real Photo Processor Pro" Hitachi H8S|HI8-2600 µITRON|FF4193, FF4199|SuperCCD VI SRII APC-S 12M|X?|Nikon D200 Body|
+|Finepix S5PRO|09/25/06|"Real Photo Processor Pro"|Norti(c) MiSPO|FF4193, FF4199|SuperCCD VI SRII APC-S 12M|X?|Nikon D200 Body|
 |Finepix S5700|02/23/07|||Sanyo EV1MSSA|CCD 7.1M|LEN|=S700|
 |Finepix F40fd|04/01/07|Real Photo Processor II|Norti(c) MiSPO|FF4206|SuperCCD HR VI 8.3M 1/1.6"|X2||
+|Finepix A610|04/01/07|Real Photo Processor|Norti(c) MiSPO|FF4203|Super CCD HR 1/2.5" 6.3M|X2||
 |Finepix S5800|07/26/07|||Sanyo EV1MSSA|CCD 1/2.5" 8M|LEN|=S800|
 |Finepix Z10FD|07/26/07|||Sanyo EV2MV|CCD 1/2.5" 7.2M|LEN||
 |Finepix S100FS|01/24/08|Real Photo Processor III|?|FF4202|SuperCCD VIII 2/3" 11.1M|NA|| 
