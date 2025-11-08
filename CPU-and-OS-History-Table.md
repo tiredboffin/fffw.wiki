@@ -1,7 +1,7 @@
 | **Name**    | **Date**| **Processor** | **Kernel** | **SoC id** | **Image sensor** | **Format** | **Comment**|
 | ----------- | --------| ------------- |----------- | ------ | ---------------- | ------ | ---------- |
 |Finepix 4700|01/31/01|               |            |FF4125|SuperCCD I 1/1.7" 2.4M/4M|NA||
-|Finepix S1PRO|01/31/01|               |            |FF4125|SuperCCD I APC-S 3M/6M|NA|Nikon Body|
+|Finepix S1PRO|01/31/01|               |            |FF4125|SuperCCD I APC-S 3M/6M|NA|Nikon F60 Body|
 |Finepix 4900|08/01/01|               |            |        |SuperCCD I 1/1.7" 2.4M| NA |            |
 |Finepix 6900|03/26/01|               |            |        |SuperCCD II, 3.3M/6M| NA |            |
 |Finepix S2PRO|01/30/02|               |            |FF4127 |SuperCCD III APC-S 6.1M 4256x2848|NA|Nikon F80 body|
