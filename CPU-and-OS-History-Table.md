@@ -1,4 +1,4 @@
-| **Name**    | **Date**| **Processor** | **Kernel** | **SoC id** | **Image sensor** | **Format** | **Comment**|
+| **Name**    | **Date**| **Processor** | **Ker	nel** | **SoC id** | **Image sensor** | **Format** | **Comment**|
 | ----------- | --------| ------------- |----------- | ------ | ---------------- | ------ | ---------- |
 |Finepix 4700 |01/31/01|||FF4125|SuperCCD I 1/1.7" 2.4M/4M|NA||
 |Finepix S1PRO|01/31/01|||FF4125|SuperCCD I APC-S 3M/6M|NA|Nikon F60 Body|
@@ -8,14 +8,17 @@
 |Finepix S602|01/30/02||||SuperCCD III, 3.1M/6M|NA||
 |Finepix S7000|07/01/03 |MIPS Toshiba TX4927|VxWorks 5.5 Wind River Systems|FF4169|SuperCCD IV HR 1/1.7" 6.1M 2848x2136 |NA*|pid:SU-570|
 |Finepix S5000|07/28/03|MIPS Toshiba TX49|||SuperCCD IV HR 3.14/6M|NA||
-|Finepix S3PRO|02/05/04|MIPS Toshiba TX49/H2|VxWorks 5.5 Wind River Systems|FF4147|SuperCCD IV SR APC-S 6M/12M|X1|Nikon F80 Body|
+|Finepix S3PRO|02/05/04|MIPS Toshiba TX49/H2|VxWorks 5.5 Wind River Systems|FF4147 T8K15BXB|SuperCCD IV SR APC-S 6M/12M|X1|Nikon F80 Body|
 |Finepix S20PRO|02/10/04|MIPS Toshiba TX49/H2|VxWorks 5.5 Wind River Systems|FF4147|SuperCCD IV SR 3M/6M|NA||
+|FinePix S3100|07/28/04|Renesas M32R (?SG)|MR32R µITRON RTOS (?)|8J30004ABG-FF4170 (?)|CCD 1/2.7" 4M|NA|=S3500(EU)|
 |Finepix S5100|07/28/04|MIPS Toshiba TX49/H2|VxWorks 5.5 Wind River System|FF4147|4M|NA|=S5500|
-|Finepix F10|02/08/05|"Real Photo Processor"|Norti(c) MiSPO|FF4195|SuperCCD HR V 1/1.7" 6.3M|X2|=F11|
-|Finepix S5200|07/28/05|"Real Photo Processor" MIPS Toshiba TX49|||SuperCCD 1/2.5" 5.1M|NA|=S5600(EU)|
+|Finepix F10|02/08/05||Norti(c) MiSPO|FF4195|SuperCCD HR V 1/1.7" 6.3M|X2|=F11|
+|Finepix S5200|07/29/05|"Real Photo Processor" MIPS TX49 ?(SG)||FF4193|SuperCCD 1/2.5" 5.1M|NA|=S5600(EU)|
+|Finepix S9000|07/29/05|TX49 ?(SG)||FF4193|SuperCCD 1/1.6" 9M|NA|=S9500(EU)|
 |Finepix F30|05/01/06|"Real Photo Processor II" ARM1136F-S|Norti(c) MiSPO|FF4198|1/1.7" SuperCCD HR VI 6M|X2||
 |Finepix Z3|05/30/06|"Real Photo Processor II"|Norti(c) MiSPO||SuperCCD V HR 1/2.5" 5.1M|X2||
-|Finepix S5PRO|09/25/06|"Real Photo Processor Pro"|Norti(c) MiSPO|FF4193, FF4199|SuperCCD VI SRII APC-S 12M|X?|Nikon D200 Body|
+|Finepix S9100|08/24/06|MIPS TX49 (?SG)||FF4193 (?SG)|SuperCCD 1/1.6" 9M|NA|=S9600(EU)|
+|Finepix S5PRO|09/25/06|"Real Photo Processor" TX49 ?(SG)|Norti(c) MiSPO|FF4193,FF4199|SuperCCD VI SRII APC-S 12M|X?|Nikon D200 Body|
 |Finepix S5700|02/23/07|||Sanyo EV1MSSA|CCD 7.1M|LEN|=S700|
 |Finepix F40fd|04/01/07|Real Photo Processor II|Norti(c) MiSPO|FF4206|SuperCCD HR VI 8.3M 1/1.6"|X2||
 |Finepix A610|04/01/07|Real Photo Processor|Norti(c) MiSPO|FF4203|Super CCD HR 1/2.5" 6.3M|X2||
@@ -23,13 +26,13 @@
 |Finepix Z10FD|07/26/07|||Sanyo EV2MV|CCD 1/2.5" 7.2M|LEN||
 |Finepix S100FS|01/24/08|Real Photo Processor III|?|FF4202|SuperCCD VIII 2/3" 11.1M|NA|| 
 |Finepix F100FD|01/24/08|Real Photo Processor III|Norti(c) MiSPO|FF4209|SuperCCD VIII 1/1.6" HR 12M|X3|| 
-|Finepix S1000FD|01/24/08|MIPS Zoran COACH 10/Lexra LX4180|COACHWARE 10/ThreadX|ZORAN ZR36483|CCD 1/2.3" 10M 3648 x 2736|ZB|| 
+|Finepix S1000FD|01/24/08|MIPS Zoran COACH 10S/Lexra LX4180|COACHWARE 10/ThreadX|ZORAN ZR36483|CCD 1/2.3" 10M 3648 x 2736|ZB|| 
 |Finepix F200EXR|02/04/09||Norti(c) MiSPO|FF4218|SuperCCD EXR 1/1.6" 12M|X3||
 |Finepix S2000HD|08/12/08|||Sanyo EV2MV|CCD 1/2.3" 10M|LEN||
 |Finepix Z35|06/22/09||||CCD 1/2.3" 10M|NA||
 |Finepix S200EXR|06/22/09||||SuperCCD EXR 1/1.6” 12M|NA||
 |Finepix F80EXR|02/01/10|ARM1136F-S|Norti(c) MiSPO|FF4221|SuperCCD 1/2" 12M|X3||
-|Finepix S1600|02/02/10|ARC International||Altek AL8910|CCD 12M IBIS|RHIR|fw S17-19 25-27|
+|Finepix S1600|02/02/10|ARC International||Altek AL8910|CCD 12M IBIS|RHIR|fw S17xx-S19xx S25xx-S27xx|
 |Finepix HS10|02/02/10|ARM9E-class MPU Core||Sanyo EV4X1|CMOS BSI 1OM|LEN|CPU variant used in many compact cameras|
 |Finepix S2800HD|07/21/10|?|||CCD 1/2.3" 14M|NA||
 |Finepix F300EXR|07/21/10|?|Norti(c) MiSPO|FF4221|SuperCCD EXR 1/2"12MP PDAF |X3||
@@ -57,7 +60,7 @@
 |X100S|01/07/13|EXR Processor II Cortex-R4F|Dual-Kernel µITRON|FF4227|X-Trans CMOS II 16M|X4|pid:X101|
 |X20|04/29/13|EXR Processor II Cortex-R4F|Dual-Kernel µITRON|FF4227|X-Trans CMOS II 12M 2/3"|X4||
 |XA1|09/17/13|EXR Processor II Cortex-R4F|Dual-Kernel µITRON|FF4227|Bayer CMOS 16M|X4|pid:LX30B|
-|Finepix S1|01/06/14|ARM|||CMOS 16MP|LEN||
+|Finepix S1|01/06/14|ARM|||CMOS 1/2.3” 16.4MP|LEN||
 |XT1|01/28/14|EXR Processor II Cortex-R4F|Dual-Kernel µITRON|FF4227|X-Trans CMOS II 16M|X4|pid:LX40|
 |X30|08/26/14|EXR Processor II Cortex-R4F|Dual-Kernel µITRON|FF4227|X-Trans CMOS II 2/3|X4|pid:X009|
 |XE2|08/26/14|EXR Processor II Cortex-R4F|Dual-Kernel µITRON|FF4227|X-Trans CMOS II 16M|X4|pid:LX21|
