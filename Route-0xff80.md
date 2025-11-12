@@ -6,21 +6,19 @@ It started with the X-T4 — a camera I liked so much I wanted to void its warra
 
 I didn’t want to risk bricking my beloved X-T4, so I looked for something cheaper and closer to the X-A2 under the hood to experiment on. My idea was to first replicate Fujihack on a similar camera and pick up some skills with the tools along the way. I grabbed a used X-E2, fully expecting it to be a throwaway test mule — but honestly, it turned out to be a really enjoyable camera. With firmware 4.00 and up, the X-E2 basically turned into a whole new camera: updated menus, extra film simulations, and all sorts of other goodies. It’s not nearly as ancient as its release date might make you think -- now almost-forgotten [Kaizen](https://medium.com/@pal2tech/fujifilm-about-these-firmware-updates-86dad71811d0) in action.
 
-The original [Fujihack](https://github.com/fujihack/fujihack) approach was all about exploiting a vulnerability in the USB PTP handler—basically allowing the injection of arbitrary code and dumping the camera’s RAM. That made it possible to disassemble the memory dump and get a much deeper look at the firmware and what was actually going on under the hood. The source code had a bunch of stubs and hints, but it definitely wasn’t a step-by-step guide for porting the exploit to other cameras. Let’s just say it was… left as an exercise for the reader.
+The original [[Fujihack](https://github.com/fujihack/fujihack)](https://github.com/fujihack/fujihack) approach focused on disassembling the (uncompressed) parts of the firmware, patching the firmware to load arbitrary executable code from the SD card, and modifying the USB PTP handler to provide a debug-like interface -- basically letting you inject code and dump the camera's RAM. That made it possible to disassemble code that was compressed in firmware and get a much deeper look at what was actually going on under the hood. The source contained a bunch of stubs and hints, but it wasn't a step-by-step guide for porting Fujihack to other cameras. Let's just say it was left as an exercise for the reader.
 
-And I, as the reader, lacked the required background in exploit development to complete that exercise. The hardware was different enough, the details sparse enough, and my exploit skills weak enough that I hit a dead end.
+And I, as the reader, lacked the required background in exploit development to complete that exercise. The X-E2 firmware 4.x was different enough, the details sparse enough, and my exploit skills weak enough that I hit a dead end.
 
 ---
 
 ### Front Door
 
-Since I couldn’t get the exploit working, I shifted focus to something more tractable: the firmware file itself. It looked compressed but not encrypted, and thanks to Fujihack, I already knew it wasn’t digitally signed (that changed with the 'security' firmware update — the firmware for X-T5, X-T50, X-S20, X-M5 and X100VI is now signed). That made it a much more approachable target.
-
-Most of the file was compressed -- which blocked static analysis -- but if I could decompress it, I’d have access to more code and structure to work with.
+Since I couldn't get Fujihack working, I shifted focus to something more tractable: the firmware file itself. Most of the code in the file was compressed, which blocked static analysis -- but if I could decompress it, I'd gain access to much more code and structure to work with, without risking bricking my camera with modified firmware. Another benefit was the ability to analyse firmware from cameras I don't have and to compare firmware across different versions and models.
 
 I initially expected the decompression algorithm to be recoverable by analyzing the uncompressed sections of the firmware code. After all, the firmware loader must include logic to decompress the data, and that implementation should, in principle, be accessible through reverse engineering. However, the reality proved more complex. Disassembly revealed that decompression is handled entirely by a dedicated hardware IP block integrated into the SoC. The firmware’s role is limited to initializing the source and destination memory pointers and invoking the hardware decompressor, which processes each 16 KB block via DMA. The only software involvement is a straightforward interrupt handler that advances the source pointer and triggers decompression for subsequent 16 KB pages. There is no explicit decompression logic in the firmware itself—only a minimal control loop delegating the process to hardware.
 
-Having previously worked with various compression formats, I was reasonably confident that I could identify the patterns and attempt to infer the underlying algorithm. The presence of ASCII fragments within the compressed regions suggested a relatively simple scheme—likely LZ-based, without any entropy coding such as Huffman or arithmetic coding. This assumption proved correct: the format appeared to belong to the broad family of algorithms originating from the Ziv-Lempel 1977 paper. However, I was unable to match it exactly to any known published variant.
+Having worked with various compression formats before -- and spent time trying to understand RAF lossless and lossy algorithms (that’s a separate story) -- I was reasonably confident I could spot patterns and infer the underlying algorithm. ASCII fragments inside the compressed regions suggested a fairly simple scheme, likely LZ-based and without entropy coding (like Huffman or arithmetic coding). That turned out to be true: the format fits the broad family of algorithms originating from Ziv and Lempel's 1977 paper, but I couldn't match it exactly to any published variant.
 
 The result was **ffun** — a tool that parses Fujifilm DAT firmware files, decompresses the relevant sections, and verifies checksums when possible. It works in two stages: first, `ffun` extracts the individual binary segments and generates a “manifest” file (in JSON) that lists all the extracted files, their RAM addresses, and any other identified metadata to keep track of everything.
 
@@ -32,12 +30,13 @@ The result was **ffun** — a tool that parses Fujifilm DAT firmware files, deco
     
 - **Rebuild a valid DAT file** from modified binary segments, restoring compression and checksums.
     
-
 This enables meaningful static analysis without hardware or code execution access -- though of course, some limitations remain.
 
-Having a RAM dump from the X-A2 helped a lot. It let me compare known-good memory contents against decompressed output and confirm I was on the right track. At one point, I thought I’d broken something -- some of the decompressed text looked completely mangled.
+Having a RAM dump from the X-A2 helped a lot as it let me compare known-good memory contents against my decompressed output and confirm I was on the right track. At one point, I thought I’d broken something -- some of the decompressed text looked completely mangled.
 
 Turned out it was just Japanese. Not a bug. Just me not reading it.
+
+Note: ffun was originally written in Python. The plan is to port it to Go or C before publishing.
 
 ---
 
