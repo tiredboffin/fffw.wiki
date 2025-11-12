@@ -35,6 +35,7 @@ Having a RAM dump from the X-A2 helped a lot as it let me compare known-good mem
 Turned out it was just Japanese. Not a bug. Just me not reading it.
 
 Note: ffun was originally written in Python and is being developed in a private repository to add support for the "LEN" format used by Fujifilm-branded Xacti cameras. The plan is to eventually port it to Go (or C?) and publish it as part of the Fujihack project.
+
 ---
 
 ### For Staff Only
