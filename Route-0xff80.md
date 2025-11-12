@@ -20,24 +20,21 @@ I initially expected the decompression algorithm to be recoverable by analyzing 
 
 Having worked with various compression formats before -- and spent time trying to understand RAF lossless and lossy algorithms (that’s a separate story) -- I was reasonably confident I could spot patterns and infer the underlying algorithm. ASCII fragments inside the compressed regions suggested a fairly simple scheme, likely LZ-based and without entropy coding (like Huffman or arithmetic coding). That turned out to be true: the format fits the broad family of algorithms originating from Ziv and Lempel's 1977 paper, but I couldn't match it exactly to any published variant.
 
-The result was **ffun** — a tool that parses Fujifilm DAT firmware files, decompresses the relevant sections, and verifies checksums when possible. It works in two stages: first, `ffun` extracts the individual binary segments and generates a “manifest” file (in JSON) that lists all the extracted files, their RAM addresses, and any other identified metadata to keep track of everything.
+The result was ffun -- a tool that parses Fujifilm DAT firmware files, decompresses relevant sections, and verifies checksums when possible. It works in two stages. First, ffun extracts individual blobs, unpacks compressed sections of camera body blob, maps executable and data segments to RAM addresses, and generates a manifest file (TXT) that lists all extracted files, their RAM addresses, and some identified structures.
 
-`ffun` can then use this "manifest" to:
+ffun can then use the original firmware file plus this manifest to:
 
-- **Generate an ELF file** that includes memory layout and limited debug information for select functions and structures. The ELF format can be loaded into Ghidra, IDA, or other disassemblers.
-    
-- **Generate a Ghidra script** to load and annotate a raw binary with segment names, labels, and structure definitions -- often more flexible and richer than working with ELF alone.
-    
-- **Rebuild a valid DAT file** from modified binary segments, restoring compression and checksums.
-    
-This enables meaningful static analysis without hardware or code execution access -- though of course, some limitations remain.
+- Generate an ELF file that includes memory layout and limited debug information for selected functions and structures. The ELF can be loaded into Ghidra, IDA, or other disassemblers.
+- Generate a Ghidra script to load and annotate a raw binary with segment names, labels, and structure definitions -- often more flexible and richer than using ELF alone.
+- Rebuild a valid DAT file from modified binary segments, restoring compression and checksums -- allowing modification of compressed firmware code.
+
+This tool enables meaningful static analysis without hardware or code execution access -- provided the firmware file is available, of course.
 
 Having a RAM dump from the X-A2 helped a lot as it let me compare known-good memory contents against my decompressed output and confirm I was on the right track. At one point, I thought I’d broken something -- some of the decompressed text looked completely mangled.
 
 Turned out it was just Japanese. Not a bug. Just me not reading it.
 
-Note: ffun was originally written in Python. The plan is to port it to Go or C before publishing.
-
+Note: ffun was originally written in Python and is being developed in a private repository to add support for the "LEN" format used by Fujifilm-branded Xacti cameras. The plan is to eventually port it to Go (or C?) and publish it as part of the Fujihack project.
 ---
 
 ### For Staff Only
