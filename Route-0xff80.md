@@ -2,7 +2,7 @@
 
 ### Knocking on the Back Door
 
-It started with the X-T4 -- a camera I liked so much I wanted to void its warranty. I got curious about how it actually worked at the lowest level, and stumbled across the Fujihack project on GitHub. That’s where I learned about @petabyt’s [work](https://fujihack.org/) on the X-A2, which included static analysis, USB poking, and even [running Doom](https://www.reddit.com/r/itrunsdoom/comments/12859ew/finally_got_doom_running_on_my_fujifilm_xa2/) on the thing. I was hooked.
+It started with the X-T4 -- a camera I liked so much I wanted to void its warranty. I got curious about how it actually worked at the lowest level, and stumbled across the [Fujihack](https://github.com/fujihack/fujihack) on Github. That’s where I learned about @petabyt’s [work](https://fujihack.org/) on the X-A2, which included static analysis, USB poking, and even [running Doom](https://www.reddit.com/r/itrunsdoom/comments/12859ew/finally_got_doom_running_on_my_fujifilm_xa2/) on the thing. I was hooked.
 
 I didn’t want to risk bricking my beloved X-T4, so I looked for something cheaper and closer to the X-A2 under the hood to experiment on. My idea was to first replicate Fujihack on a similar camera and pick up some skills with the tools along the way. I grabbed a used X-E2, fully expecting it to be a throwaway test mule -- but honestly, it turned out to be a really enjoyable camera. With firmware 4.00 and up, the X-E2 basically turned into a whole new camera: updated menus, extra film simulations, and all sorts of other goodies. It’s not nearly as ancient as its release date might make you think -- now almost-forgotten [Kaizen](https://medium.com/@pal2tech/fujifilm-about-these-firmware-updates-86dad71811d0) in action.
 
