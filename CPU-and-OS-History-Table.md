@@ -36,6 +36,9 @@
 | Finepix Z35 | Jun/09 | NA |  |  |  |  |  |
 | Finepix F80EXR | Feb/10 | X3 | FF4221 |  | ARM1136F-S | Norti(c) MiSPO |  |
 | Finepix HS10 | Feb/10 | LEN | EV4X1 |  | Sanyo ARM9E-class MPU Core |  |  |
+| Finepix JX200 | Feb/10 | RHIR | Altek AL8910 |  |  |  |  |
+| Finepix AV200 | Feb/10 | RHIR | Altek AL8923 |  |  |  |  |
+| Finepix AV100 | Feb/10 | RHIR | Altek AL8800 |  | ARCompact |  |  |
 | Finepix S1600 | Feb/10 | RHIR | Altek AL8910 |  | ARC |  | S1700, S1800, S1850, S1880, S1900, S2500, S2600, S2700 |
 | Finepix Z700EXR | Feb/10 | X3 |  |  | ARM | Norti(c) MiSPO |  |
 | Finepix S2800HD | Jul/10 | NA |  |  |  |  |  |
@@ -43,6 +46,7 @@
 | Finepix Z800EXR | Jul/10 | X3 |  |  | ARM | Norti(c) MiSPO |  |
 | Finepix REAL3DW3 | Aug/10 | X3 | FF4219 |  | RP Processor 3D HD, ARM | Norti(c) MiSPO |  |
 | Finepix X100 | Sep/10 | X3 | FF4224 | ELF | EXR Processor Cortex-R4F | Dual-Kernel µITRON |  |
+| Finepix AV200 | Jan/11 | RHIR | Altek AL8926 |  |  |  |  |
 | FinePix F500EXR | Jan/11 | X3 | FF4224 | ELF | EXR Processor Cortex-R4F | Dual-Kernel µITRON |  |
 | FinePix S2950 | Jan/11 | NA | Altek AL8926 |  | Altek ARC  |  | S2990 |
 | FinePix F550EXR | Jan/11 | X3 |  | ELF |  |  |  |
