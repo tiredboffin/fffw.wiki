@@ -1,4 +1,4 @@
-| **ID** | **Name   ** | **Date** | **Format ** | **SoC ID ** | **FFUN Status** | **Processor/Plaform** | **Kernel/OS** | **syslog** | **auto_act.scr** | **IOP** | **PID** | **Identical Firmware** | **Image Sensor ** | **Notes** |
+| **ID** | **Name** | **Date** | **Format** | **SoC ID** | **FFUN Status** | **Processor/Plaform** | **Kernel/OS** | **syslog** | **auto_act.scr** | **IOP** | **PID** | **Identical Firmware** | **Image Sensor ** | **Notes** |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 4700  | Finepix 4700  | Jan/01 | NA | FF4125 |  |  |  |  |  |  |  |  | SuperCCD I 1/1.7" 2.4M/4M |  |
 | S1PRO | Finepix S1PRO | Jan/01 | NA | FF4125 |  |  |  |  |  |  |  |  | SuperCCD I APC-S 3M/6M | Nikon F60 Body |
