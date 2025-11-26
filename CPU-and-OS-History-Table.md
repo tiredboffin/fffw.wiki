@@ -1,114 +1,157 @@
-| **Name**    | **Date**| **Processor** | **Ker	nel** | **SoC id** | **Image sensor** | **Format** | **Comment**|
-| ----------- | --------| ------------- |----------- | ------ | ---------------- | ------ | ---------- |
-|Finepix 4700 |01/31/01|||FF4125|SuperCCD I 1/1.7" 2.4M/4M|NA||
-|Finepix S1PRO|01/31/01|||FF4125|SuperCCD I APC-S 3M/6M|NA|Nikon F60 Body|
-|Finepix 4900|08/01/01 ||||SuperCCD I 1/1.7" 2.4M|NA||
-|Finepix 6900|03/26/01||||SuperCCD II, 3.3M/6M|NA||
-|Finepix S2PRO|01/30/02|||FF4127|SuperCCD III APC-S 6.1M 4256x2848|NA|Nikon F80 body|
-|Finepix S602|01/30/02||||SuperCCD III, 3.1M/6M|NA||
-|Finepix S7000|07/01/03 |MIPS Toshiba TX4927|VxWorks 5.5 Wind River Systems|FF4169|SuperCCD IV HR 1/1.7" 6.1M 2848x2136 |NA*|pid:SU-570|
-|Finepix S5000|07/28/03|MIPS Toshiba TX49|||SuperCCD IV HR 3.14/6M|NA||
-|Finepix S3PRO|02/05/04|MIPS Toshiba TX49/H2|VxWorks 5.5 Wind River Systems|FF4147 T8K15BXB|SuperCCD IV SR APC-S 6M/12M|X1|Nikon F80 Body|
-|Finepix S20PRO|02/10/04|MIPS Toshiba TX49/H2|VxWorks 5.5 Wind River Systems|FF4147|SuperCCD IV SR 3M/6M|NA||
-|FinePix S3100|07/28/04|Renesas M32R (?SG)|MR32R µITRON RTOS (?)|8J30004ABG-FF4170 (?)|CCD 1/2.7" 4M|NA|=S3500(EU)|
-|Finepix S5100|07/28/04|MIPS Toshiba TX49/H2|VxWorks 5.5 Wind River System|FF4147|4M|NA|=S5500|
-|Finepix F10|02/08/05||Norti(c) MiSPO|FF4195|SuperCCD HR V 1/1.7" 6.3M|X2|=F11|
-|Finepix S5200|07/29/05|"Real Photo Processor" MIPS TX49 ?(SG)||FF4193|SuperCCD 1/2.5" 5.1M|NA|=S5600(EU)|
-|Finepix S9000|07/29/05|TX49 ?(SG)||FF4193|SuperCCD 1/1.6" 9M|NA|=S9500(EU)|
-|Finepix F30|05/01/06|"Real Photo Processor II" ARM1136F-S|Norti(c) MiSPO|FF4198|1/1.7" SuperCCD HR VI 6M|X2||
-|Finepix Z3|05/30/06|"Real Photo Processor II"|Norti(c) MiSPO||SuperCCD V HR 1/2.5" 5.1M|X2||
-|Finepix S9100|08/24/06|MIPS TX49 (?SG)||FF4193 (?SG)|SuperCCD 1/1.6" 9M|NA|=S9600(EU)|
-|Finepix S5PRO|09/25/06|"Real Photo Processor" TX49 ?(SG)|Norti(c) MiSPO|FF4193,FF4199|SuperCCD VI SRII APC-S 12M|X?|Nikon D200 Body|
-|Finepix S5700|02/23/07|||Sanyo EV1MSSA|CCD 7.1M|LEN|=S700|
-|Finepix F40fd|04/01/07|Real Photo Processor II|Norti(c) MiSPO|FF4206|SuperCCD HR VI 8.3M 1/1.6"|X2||
-|Finepix A610|04/01/07|Real Photo Processor|Norti(c) MiSPO|FF4203|Super CCD HR 1/2.5" 6.3M|X2||
-|Finepix S5800|07/26/07|||Sanyo EV1MSSA|CCD 1/2.5" 8M|LEN|=S800|
-|Finepix Z10FD|07/26/07|||Sanyo EV2MV|CCD 1/2.5" 7.2M|LEN||
-|Finepix S100FS|01/24/08|Real Photo Processor III|?|FF4202|SuperCCD VIII 2/3" 11.1M|NA|| 
-|Finepix F100FD|01/24/08|Real Photo Processor III|Norti(c) MiSPO|FF4209|SuperCCD VIII 1/1.6" HR 12M|X3|| 
-|Finepix S1000FD|01/24/08|MIPS Zoran COACH 10S/Lexra LX4180|COACHWARE 10/ThreadX|ZORAN ZR36483|CCD 1/2.3" 10M 3648 x 2736|ZB|| 
-|Finepix F200EXR|02/04/09||Norti(c) MiSPO|FF4218|SuperCCD EXR 1/1.6" 12M|X3||
-|Finepix S2000HD|08/12/08|||Sanyo EV2MV|CCD 1/2.3" 10M|LEN||
-|Finepix Z35|06/22/09||||CCD 1/2.3" 10M|NA||
-|Finepix S200EXR|06/22/09||||SuperCCD EXR 1/1.6” 12M|NA||
-|Finepix F80EXR|02/01/10|ARM1136F-S|Norti(c) MiSPO|FF4221|SuperCCD 1/2" 12M|X3||
-|Finepix S1600|02/02/10|ARC International||Altek AL8910|CCD 12M IBIS|RHIR|fw S17xx-S19xx S25xx-S27xx|
-|Finepix HS10|02/02/10|ARM9E-class MPU Core||Sanyo EV4X1|CMOS BSI 1OM|LEN|CPU variant used in many compact cameras|
-|Finepix S2800HD|07/21/10|?|||CCD 1/2.3" 14M|NA||
-|Finepix F300EXR|07/21/10|?|Norti(c) MiSPO|FF4221|SuperCCD EXR 1/2"12MP PDAF |X3||
-|Finepix Z800EXR|07/27/10|?|Norti(c) MiSPO||SuperCCD EXR 1/2"12M PDAF|X3||
-|Finepix REAL3DW3|08/17/10|"Real Photo Processor 3D HD"|Norti(c) MiSPO|FF4219|CCD (x2) 1/2.3”10M|X3||
-|Finepix X100|09/19/10|EXR Processor Cortex-R4F|Dual-Kernel µITRON|FF4224|EXR CMOS APC 12M|X3|pid:X100|
-|FinePix Z90|01/05/11|MIPS Zoran COACH 10|COACHWARE 10/ThreadX|ZR364264|CCD 1/2.3" 14M|ZB||
-|FinePix S2950|01/05/11|ARC International||Altek AL8926|CCD 1/2.3"|NA|=S2990|
-|FinePix S2980|01/05/11|ARC International||Altek AL8926|CCD 1/2.3"|RHIR|=S2995|
-|FinePix F500|01/05/11|EXR Processor Cortex-R4F|Dual-Kernel µITRON|FF4224|EXR CMOS 16M 1/2"|X3||
-|FinePix HS20EXR|01/05/11|EXR Processor Cortex-R4F|Dual-Kernel µITRON|FF4224|EXR CMOS 16M 1/2"|X3||
-|X10|09/01/11|EXR Processor Cortex-R4F|Dual-Kernel µITRON|FF4224|EXR CMOS 2/3" 12M|X4|pid:X007|
-|XS1|09/24/11|EXR Processor Cortex-R4F|Dual-Kernel µITRON|FF4224|EXR CMOS 2/3" 12M|X4|pid:XS30|
-|FinePix F660EXR|11/08/11|EXR Processor Cortex-R4F|Dual-Kernel µITRON|FF4224|EXR CMOS 1/2" 16M|X4||
-|Finepix XP50|01/05/12|MIPS Zoran COACH 10|COACHWARE 10/ThreadX|ZR364247|CMOS 14M|ZB||
-|FinePix F770EXR|01/05/12|EXR Processor Cortex-R4F|Dual-Kernel µITRON|FF4224|EXR CMOS 1/2" 16M|X4||
-|FinePix HS30EXR|01/05/12|EXR Processor Cortex-R4F|Dual-Kernel µITRON|FF4224|EXR CMOS 1/2" 16M|X4||
-|FinePix S4200|01/05/12|ARC International||Altek AL8926|EXR CMOS 1/2" 16M|RHIR||
-|XPRO1|01/09/12|EXR Pro Cortex-R4F|Dual-Kernel µITRON|FF4224, FF4226|X-Trans CMOS 16M|X4||
-|XE1|09/06/12|EXR Pro Cortex-R4F|Dual-Kernel µITRON|FF4224, FF4226|X-Trans CMOS 16M|X4|pid:LX20|
-|XF1|09/17/12|EXR Processor Cortex-R4F|Dual-Kernel µITRON|FF4224|EXR CMOS 2/3" 12M|X4|pid:XF10|
-|Finepix S4800|01/30/13|||Altek AL893x|CMOS 1/2.3" 16M|NA||
-|Finepix S6800|01/30/13|||Altek ALD10P|CMOS BSI 1/2.3" 16M|NA||
-|HS50EXR|01/07/13|EXR Processor II Cortex-R4F|Dual-Kernel µITRON|FF4227|EXR CMOS 1/2" 16M|X4||
-|X100S|01/07/13|EXR Processor II Cortex-R4F|Dual-Kernel µITRON|FF4227|X-Trans CMOS II 16M|X4|pid:X101|
-|X20|04/29/13|EXR Processor II Cortex-R4F|Dual-Kernel µITRON|FF4227|X-Trans CMOS II 12M 2/3"|X4||
-|XA1|09/17/13|EXR Processor II Cortex-R4F|Dual-Kernel µITRON|FF4227|Bayer CMOS 16M|X4|pid:LX30B|
-|Finepix S1|01/06/14|ARM|||CMOS 1/2.3” 16.4MP|LEN||
-|XT1|01/28/14|EXR Processor II Cortex-R4F|Dual-Kernel µITRON|FF4227|X-Trans CMOS II 16M|X4|pid:LX40|
-|X30|08/26/14|EXR Processor II Cortex-R4F|Dual-Kernel µITRON|FF4227|X-Trans CMOS II 2/3|X4|pid:X009|
-|XE2|08/26/14|EXR Processor II Cortex-R4F|Dual-Kernel µITRON|FF4227|X-Trans CMOS II 16M|X4|pid:LX21|
-|XM1|08/26/14|EXR Processor II Cortex-R4F|Dual-Kernel µITRON|FF4227|X-Trans CMOS 16M|X4|pid:LX30A|
-|XQ1|08/26/14|EXR Processor II Cortex-R4F|Dual-Kernel µITRON|FF4227|X-Trans CMOS II 2/3"|X4|pid:XR10|
-|XQ2|08/26/14|EXR Processor II Cortex-R4F|Dual-Kernel µITRON|FF4227|X-Trans CMOS II 2/3"|X4|pid:XR20|
-|XT10|08/26/14|EXR Processor II Cortex-R4F|Dual-Kernel µITRON|FF4227|X-Trans CMOS II|X4|pid:LX32|
-|X100T|09/10/14|EXR Processor II Cortex-R4F|Dual-Kernel µITRON|FF4227|X-Trans CMOS II 16M|X4|pid:X102|
-|XA2|15/01/15|EXR Processor II Cortex-R4F|Dual-Kernel µITRON|FF4227|Bayer CMOS 16M|X4|pid:LX31|
-|XE2S|01/15/16|EXR Processor II Cortex-R4F|Dual-Kernel µITRON|FF4227|X-Trans CMOS II 16M|X4|pid:LX22|
-|XPRO2|01/15/16|X Processor Pro Cortex-A7|ThreadX SMP|FF4229|X-Trans CMOS III 24M|X4|pid:LX11|
-|XT2|07/07/16|X Processor Pro Cortex-A7|ThreadX SMP|FF4229|X-Trans CMOS III 24M|X4|pid:LX42|
-|XA3|08/25/16|ARM926||EV9XES|CMOS APS-C 24MP|LEN|pid:LX33|
-|GFX50S|09/19/16|X Processor Pro Cortex-A7|ThreadX SMP|FF4229|51.4MP sensor|X4|pid:SPX1|
-|XA10|01/12/16|ARM926||EV9XES|CMOS APS-C 16.3MP|LEN|pid:LX34? "X-A4"|
-|X100F|01/19/17|X Processor Pro Cortex-A7|ThreadX SMP|FF4229|X-Trans CMOS III 24M|X4|pid:X103|
-|XT20|01/19/17|X Processor Pro Cortex-A7|ThreadX SMP|FF4229|X-Trans CMOS III 24M|X4|pid:LX35|
-|XE3|09/07/17|X Processor Pro Cortex-A7|ThreadX SMP|FF4229|X-Trans CMOS III 24M|X5|pid:LX23|
-|XA5|01/31/18|ARM926||XZ01|CMOS APS-C 24MP PDAF|LEN|pid:LX37|
-|XA20|01/31/18|ARM926||EV9XES|CMOS APS-C 16.3MP|LEN|pid:LX34? "X-A4"|
-|XH1|02/15/18|X Processor Pro Cortex-A7|ThreadX SMP|FF4229|X-Trans CMOS III 24M|X6|pid:LX43|
-|XT100|05/24/18|ARM926||XZ01A LEO S7VFWOD|CMOS APS-C 24MP PDAF|LEN||
-|XF10|07/19/18||||CMOS APS-C 24MP PDAF|LEN||
-|XT3|09/06/18|X Processor 4 Cortex-A7|ThreadX SMP|FF4230|X-Trans CMOS 4, 26M|X6|pid:LX44|
-|GFX100|09/25/18|X Processor 4 Cortex-A7|ThreadX SMP|FF4230|102MP 55mm diagonal|X6|pid:SPX2|
-|GFX50R|09/25/18|X Processor 4 Cortex-A7|ThreadX SMP|FF4230|51.4MP 55mm diag|X4|pid:SPX3|
-|XT30|02/14/19|X Processor 4 Cortex-A7|ThreadX SMP|FF4230|X-Trans CMOS 4, 26M|X6|pid:LX39|
-|XA7|09/12/19|ARM926||XZ01|CMOS APS-C 24MP PDAF|LEN|pid:LX52|
-|XPRO3|10/23/19|X Processor 4 Cortex-A7|ThreadX SMP|FF4230|X-Trans CMOS 4, 26M|X6|pid:LX12|
-|XT200|01/23/20||||CMOS APS-C 24MP PDAF|LEN||
-|XT4|02/25/20|X Processor 4 Cortex-A7|ThreadX SMP|FF4230|X-Trans CMOS 4, 26M|X6|pid:LX45|
-|X100V|04/02/20|X Processor 4 Cortex-A7|ThreadX SMP|FF4230|X-Trans CMOS 4, 26M|X6|pid:X104|
-|XS10|10/15/20|X Processor 4 Cortex-A7|ThreadX SMP|FF4230|X-Trans CMOS 4, 26M|X6|pid:LX60|
-|GFX100S|01/27/21|X Processor 4 Cortex-A7|ThreadX SMP|FF4230|102MP 55mm diagonal|X6|pid:SPX4|
-|XE4|01/27/21|X Processor 4 Cortex-A7|ThreadX SMP|FF4230|X-Trans CMOS 4, 26M|X6|pid:LX24|
-|XT30II|09/02/21|X Processor 4 Cortex-A7|ThreadX SMP|FF4230|X-Trans CMOS 4, 26M|X6|pid:LX53|
-|GFX50SII|09/02/21|X Processor Pro Cortex-A7|ThreadX SMP||51.4MP sensor|X6|pid:SPX5|
-|INSTAX Mini Evo|11/17/21|MIPS32_4Kx|ThreadX|||SUNP||
-|XH2S|05/31/22|X Processor 5 Cortex-A53|ThreadX SMP 64||X-Trans CMOS 5 HS|X6|pid:LX46|
-|XH2|10/09/22|X Processor 5 Cortex-A53|ThreadX SMP 64||X-Trans CMOS 5|X6|pid:LX47|
-|XT5|11/02/22|X Processor 5 Cortex-A53|ThreadX SMP 64||X-Trans CMOS 5|X6|pid:LX48|
-|XS20|05/24/23|X Processor 5 Cortex-A53|ThreadX SMP 64||X-Trans CMOS 4, 26M|X6|pid:LX61|
-|GFX100II|09/12/23|X Processor 5 Cortex-A53|ThreadX SMP 64||102MP 55mm diag|X7|pid:SPX6|
-|X100VI|02/20/24|X Processor 5 Cortex-A53|ThreadX SMP 64||X-Trans CMOS 5|X8|pid:X105|
-|XT50|05/16/24|X Processor 5 Cortex-A53|ThreadX SMP 64||X-Trans CMOS 5|X8|pid:LX54|
-|GFX100SII|05/16/24|X Processor 5 Cortex-A53|ThreadX SMP 64||102MP 55mm diag|X6|pid:SPX7|
-|XM5|10/14/24|X Processor 5 Cortex-A53|ThreadX SMP 64||X-Trans CMOS 4|X8|pid:LX63|
-|GFX100RF|03/25/25|X Processor 5 Cortex-A53|ThreadX SMP 64||102MP 55mm diag|x8|pid:SPX9|
-|XE5|06/12/25|X Processor 5 Cortex-A53|ThreadX SMP 64||X-Trans CMOS 5|X8|pid:LX25|
-|XHALF|07/14/25|Cortex-A7|ThreadX|||SUNP||
-|XT30III|10/23/25|X Processor 5 Cortex-A53|ThreadX SMP 64||X-Trans CMOS 4||pid:?|
+| **ID** | **Name   ** | **Date** | **Format ** | **SoC ID ** | **FFUN Status** | **Processor/Plaform** | **Kernel/OS** | **syslog** | **auto_act.scr** | **IOP** | **PID** | **Identical Firmware** | **Image Sensor ** | **Notes** |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 4700  | Finepix 4700  | Jan/01 | NA | FF4125 |  |  |  |  |  |  |  |  | SuperCCD I 1/1.7" 2.4M/4M |  |
+| S1PRO | Finepix S1PRO | Jan/01 | NA | FF4125 |  |  |  |  |  |  |  |  | SuperCCD I APC-S 3M/6M | Nikon F60 Body |
+| 6900 | Finepix 6900 | Mar/01 | NA |  |  |  |  |  |  |  |  |  | SuperCCD II, 3.3M/6M |  |
+| 4900 | Finepix 4900 | Aug/01 | NA |  |  |  |  |  |  |  |  |  | SuperCCD I 1/1.7" 2.4M |  |
+| S2PRO | Finepix S2PRO | Jan/02 | NA | FF4127 |  |  |  |  |  |  |  |  | SuperCCD III APC-S 6.1M 4256x2848 | Nikon F80 body |
+| S602 | Finepix S602 | Jan/02 | NA |  |  |  |  |  |  |  |  |  | SuperCCD III, 3.1M/6M |  |
+| S7000 | Finepix S7000 | Jul/03 | X0 | FF4169 |  | MIPS Toshiba TX4927 | VxWorks 5.5 Wind River Systems |  | Y |  | SU-570 |  | SuperCCD IV HR 1/1.7" 6.1M 2848x2136  |  |
+| S5000 | Finepix S5000 | Jul/03 | NA |  |  | MIPS Toshiba TX49 |  |  |  |  |  |  | SuperCCD IV HR 3.14/6M |  |
+| S3PRO | Finepix S3PRO | Feb/04 | X1 | FF4147 |  | MIPS Toshiba TX49/H2  T8K15BXB | VxWorks 5.5 Wind River Systems |  | Y | FF392002 |  |  | SuperCCD IV SR APC-S 6M/12M | Nikon F80 Body |
+| S20PRO | Finepix S20PRO | Feb/04 | NA | FF4147 |  | MIPS Toshiba TX49/H2 | VxWorks 5.5 Wind River Systems |  |  |  |  |  | SuperCCD IV SR 3M/6M |  |
+| S3100 | FinePix S3100 | Jul/04 | NA | 8J30004ABG-FF4170 |  | Renesas M32R (?SG) | MR32R µITRON RTOS (?) |  |  |  |  | S3500(EU) | CCD 1/2.7" 4M |  |
+| S5100 | Finepix S5100 | Jul/04 | NA | FF4147 |  | MIPS Toshiba TX49/H2 | VxWorks 5.5 Wind River System |  |  |  |  | S5500 | 4M |  |
+| F10 | Finepix F10 | Feb/05 | X2 | FF4195 |  | MIPS | Norti(c) MiSPO | syslog Ver 1.2  | Y |  |  | F11 | SuperCCD HR V 1/1.7" 6.3M |  |
+| S5200 | Finepix S5200 | Jul/05 | NA | FF4193 |  | MIPS TX49 ?(SG) |  |  |  |  |  | S5600(EU) | SuperCCD 1/2.5" 5.1M |  |
+| S9000 | Finepix S9000 | Jul/05 | NA | FF4193 |  | TX49 ?(SG) |  |  |  |  |  | S9500(EU) | SuperCCD 1/1.6" 9M | =S9500(EU) |
+| F30 | Finepix F30 | May/06 | X2 | FF4198 |  | ARM1136F-S | Norti(c) MiSPO | syslog Ver 2.0  | Y | FF148801 | SU-1810 |  | 1/1.7" SuperCCD HR VI 6M |  |
+| Z3 | Finepix Z3 | May/06 | X2 |  |  | ARM | Norti(c) MiSPO | syslog Ver 2.0  |  |  |  |  | SuperCCD V HR 1/2.5" 5.1M |  |
+| S9100 | Finepix S9100 | Aug/06 | NA | FF4193 (?SG) |  | MIPS TX49 (?SG) |  |  |  |  |  | S9600(EU) | SuperCCD 1/1.6" 9M | =S9600(EU) |
+| S5PRO | Finepix S5PRO | Sep/06 | X2+ | FF4193,FF4199 |  | MIPS TX49 ?(SG) | Norti(c) MiSPO | syslog Ver 1.2  |  | FF392003 |  |  | SuperCCD VI SRII APC-S 12M | Nikon D200 Body, two SoC-s, mentions HI8-2000 Hitachi |
+| S5700 | Finepix S5700 | Feb/07 | LEN | EV1MSSA |  | Sanyo |  |  |  |  | SG1A4 | S700 | CCD 7.1M |  |
+| A610 | Finepix A610 | Apr/07 | X2 | FF4203 |  | ARM | Norti(c) MiSPO | syslog Ver 2.0  |  |  |  |  | Super CCD HR 1/2.5" 6.3M |  |
+| F40FD | Finepix F40FD | Apr/07 | X2 | FF4206 |  | ARM | Norti(c) MiSPO | syslog Ver 2.0  |  | FF389701 |  |  | SuperCCD HR VI 8.3M 1/1.6" |  |
+| F480 | FinePix F480 | Jul/07 | NT |  |  |  |  |  |  |  |  |  | 8M | Novatek? |
+| S5800 | Finepix S5800 | Jul/07 | LEN | EV1MSSA |  | Sanyo |  |  |  |  | SG1A6 | S800 | CCD 1/2.5" 8M |  |
+| S8000FD | Finepix S8000FD | Jul/07 | LEN | EV2MV |  | Sanyo |  |  |  |  | SG2A2 |  | 8M |  |
+| Z10FD | Finepix Z10FD | Jul/07 | LEN | EV2MV |  | Sanyo  |  |  |  |  | SG2A4 |  | CCD 1/2.5" 7.2M |  |
+| Z100FD | Finepix Z100FD | Jul/07 | LEN |  |  |  |  |  |  |  | SG2A3 |  |  |  |
+| F100FD | Finepix F100FD | Jan/08 | X3 | FF4209 |  | ARM | Norti(c) MiSPO | syslog Ver 2.0  |  | FF392602 |  |  | SuperCCD VIII 1/1.6" HR 12M |  |
+| S100FS | Finepix S100FS | Jan/08 | NA | FF4202 |  |  |  |  |  |  |  |  | SuperCCD VIII 2/3" 11.1M |  |
+| S1000FD | Finepix S1000FD | Jan/08 | ZB | ZR36483 |  | MIPS ZORAN Lexra LX4180 | ThreadX LX4180/Green Hills |  |  |  |  |  | CCD 1/2.3" 10M 3648 x 2736 |  |
+| S2000HD | Finepix S2000HD | Aug/08 | LEN | EV2MV |  | Sanyo  |  |  |  |  | SG2AA |  | CCD 1/2.3" 10M |  |
+| F200EXR | Finepix F200EXR | Feb/09 | X3 | FF4218 |  |  | Norti(c) MiSPO | syslog Ver 2.0  |  | FF392602 |  |  | SuperCCD EXR 1/1.6" 12M |  |
+| S200EXR | Finepix S200EXR | Jun/09 | NA |  |  |  |  |  |  |  |  |  | SuperCCD EXR 1/1.6вЂќ 12M |  |
+| Z35 | Finepix Z35 | Jun/09 | NA |  |  |  |  |  |  |  |  |  | CCD 1/2.3" 10M |  |
+| F80EXR | Finepix F80EXR | Feb/10 | X3 | FF4221 |  | ARM1136F-S | Norti(c) MiSPO | syslog Ver 2.0  |  | FF392602 |  |  | SuperCCD 1/2" 12M |  |
+| HS10 | Finepix HS10 | Feb/10 | LEN | EV4X1 |  | Sanyo ARM9E-class MPU Core |  |  |  | FF535901 | SG4A1 |  | CMOS BSI 1OM | CPU variant used in many compact cameras |
+| S1600 | Finepix S1600 | Feb/10 | RHIR | Altek AL8910 |  | ARC |  |  |  |  |  | S1700, S1800, S1850, S1880, S1900, S2500, S2600, S2700 | CCD 12M IBIS |  |
+| Z700EXR | Finepix Z700EXR | Feb/10 | X3 |  |  | ARM | Norti(c) MiSPO | syslog Ver 2.0  |  | FF8EW421 |  |  |  |  |
+| S2800HD | Finepix S2800HD | Jul/10 | NA |  |  |  |  |  |  |  |  |  | CCD 1/2.3" 14M |  |
+| F300EXR | Finepix F300EXR | Jul/10 | X3 | FF4221 |  | ARM | Norti(c) MiSPO | syslog Ver 2.0  |  | FF392602 |  | F305EXR | SuperCCD EXR 1/2"12MP PDAF  |  |
+| Z800EXR | Finepix Z800EXR | Jul/10 | X3 |  |  | ARM | Norti(c) MiSPO | syslog Ver 2.0  |  | FF392602 |  |  | SuperCCD EXR 1/2"12M PDAF |  |
+| REAL3DW3 | Finepix REAL3DW3 | Aug/10 | X3 | FF4219 |  | RP Processor 3D HD, ARM | Norti(c) MiSPO | syslog Ver 2.0  |  |  |  |  | CCD (x2) 1/2.3" 10M |  |
+| X100 | Finepix X100 | Sep/10 | X3 | FF4224 | ELF | EXR Processor Cortex-R4F | Dual-Kernel µITRON | syslog Ver 2.3 |  | FF103801 | X100 |  | EXR CMOS APC 12M |  |
+| F500EXR | FinePix F500EXR | Jan/11 | X3 | FF4224 | ELF | EXR Processor Cortex-R4F | Dual-Kernel µITRON | syslog Ver 2.3 |  | FF8EW403 |  |  | EXR CMOS 16M 1/2" | RAW- |
+| S2950 | FinePix S2950 | Jan/11 | NA | Altek AL8926 |  | Altek ARC  |  |  |  |  |  | S2990 | CCD 1/2.3" |  |
+| F550EXR | FinePix F550EXR | Jan/11 | X3 |  | ELF |  |  | syslog Ver 2.3 |  | FF8EW403 |  |  | EXR CMOS 1/2" 16M BSI | GPS+ |
+| HS20EXR | FinePix HS20EXR | Jan/11 | X3 | FF4224 | ELF | EXR Processor Cortex-R4F | Dual-Kernel µITRON | syslog Ver 2.3 |  | FF8EW406 |  | HS22 | EXR CMOS 16M 1/2" |  |
+| S2980 | FinePix S2980 | Jan/11 | RHIR | AL8926 |  | Altek ARC |  |  |  |  |  | S2995 | CCD 1/2.3" |  |
+| XP20 | Finepix XP20 | Jan/11 | ZB |  |  | MIPS Zoran Lexra LX4180 | ThreadX LX4180/Green Hills |  |  |  |  |  |  |  |
+| XP30 | Finepix XP30 | Jan/11 | ZB | ZR364264 |  | MIPS Zoran Lexra LX4180 | ThreadX LX4180/Green Hills |  |  |  |  |  |  |  |
+| Z90 | FinePix Z90 | Jan/11 | ZB | ZR364264 |  | MIPS Zoran Lexra LX4180 | ThreadX LX4180/Green Hills |  |  |  |  |  | CCD 1/2.3" 14M |  |
+| Z900EXR | Finepix Z900EXR | Apr/11 | X3 |  | ELF |  |  | syslog Ver 2.3 |  | FF392602 |  | Z909EXR |  |  |
+| F600EXR | Finepix F600EXR | Aug/11 | X4 |  | ELF |  |  | syslog Ver 2.3 |  | FF8EW409 |  |  | EXR CMOS 1/2" 16M BSI | GPS+ IBIS? |
+| X10 | X10 | Sep/11 | X4 | FF4224 | ELF | EXR Processor Cortex-R4F | Dual-Kernel µITRON | syslog Ver 2.3 |  | FF8LY903 | X007 |  | EXR CMOS 2/3" 12M  T8LY9 |  |
+| Z950EXR | Finepix Z950EXR | Sep/11 | X3 |  | ELF | ARM |  | syslog Ver 2.3 |  | FF392602 |  |  |  |  |
+| XS1 | XS1 | Sep/11 | X4 | FF4224 | ELF | EXR Processor Cortex-R4F | Dual-Kernel µITRON | syslog Ver 2.3 |  | FF8LY906 | XS30 |  | EXR CMOS 2/3" 12M |  |
+| F660EXR | FinePix F660EXR | Nov/11 | X4 | FF4224 | ELF | EXR Processor Cortex-R4F | Dual-Kernel µITRON | syslog Ver 2.3 |  | FF8EW409 |  |  | EXR CMOS 1/2" 16M T8EW4 (Areus) |  |
+| F750EXR | Finepix F750EXR | Jan/12 | X4 |  | ELF |  |  | syslog Ver 2.3 |  | FF8EW412 |  |  | EXR CMOS 1/2" 16M BSI | RAW+ GPS+ OIS? |
+| F770EXR | FinePix F770EXR | Jan/12 | X4 | FF4224 | ELF | EXR Processor Cortex-R4F | Dual-Kernel µITRON | syslog Ver 2.3 |  | FF8EW412 |  | F775EXR | EXR CMOS 1/2" 16M |  |
+| HS25EXR | FinePix HS25EXR | Jan/12 | X4 | FF4224 | ELF |  | Dual-Kernel µITRON | syslog Ver 2.3 |  | FF8EW415 |  |  | CMOS EXR 1/2" 16M |  |
+| HS30EXR | FinePix HS30EXR | Jan/12 | X4 | FF4224 | ELF | EXR Processor Cortex-R4F | Dual-Kernel µITRON | syslog Ver 2.3 |  | FF8EW415 |  | HS33 | CMOS EXR 1/2" 16M |  |
+| S4200 | FinePix S4200 | Jan/12 | RHIR | AL8926 |  | Altek ARC |  |  |  |  |  | S4300, S4400, S4500 | EXR CMOS 1/2" 16M |  |
+| SL240 | Finepix SL240 | Jan/12 | RHIR | AL8936 |  | Altek ARC |  |  |  |   |  | SL260, SL280, SL300 |  |  |
+| XP100 | Finepix XP100 | Jan/12 | ZB |  |  | MIPS Zoran Lexra LX4180 | ThreadX LX4180/Green Hills |  |  |  |  |  |  |  |
+| XP150 | Finepix XP150 | Jan/12 | ZB |  |  | MIPS Zoran Lexra LX4180 | ThreadX LX4180/Green Hills |  |  |  |  |  |  |  |
+| XP50 | Finepix XP50 | Jan/12 | ZB | ZR364247 |  | MIPS Zoran Lexra LX4180 | ThreadX LX4180/Green Hills |  |  |  |  |  | CMOS 14M |  |
+| XP55 | Finepix XP55 | Jan/12 | ZB |  |  | MIPS Zoran Lexra LX4180 | ThreadX LX4180/Green Hills |  |  |  |  |  |  |  |
+| Z1000EXR | Finepix Z1000EXR | Jan/12 | X4 |  | ELF |  |  | syslog Ver 2.3 |  | FF8EW415 |  | Z1010EXR | CMOS EXR 1/2" 16M | WIFI+ |
+| Z110 | Finepix Z110 | Jan/12 | SUNP |  |  | MIPS Sunplus  MIPS32_4Kx | ThreadX |  |  |  |  | Z115 |  |  |
+| Z1100EXR | Finepix Z1100EXR | Jan/12 | X4 |  | ELF |  |  | syslog Ver 2.3 |  |  |  |  |  |  |
+| Z2000EXR | Finepix Z2000EXR | Jan/12 | X4 |  | ELF |  |  | syslog Ver 2.3 |  | FF8LY909 |  |  |  | WIFI+ |
+| SL260 | Finepix SL260 | Jan/12 | RHIR |  |  |  |  |  |  |  |  |  |  |  |
+| SL280 | Finepix SL280 | Jan/12 | RHIR |  |  |  |  |  |  |  |  |  |  |  |
+| SL300 | Finepix SL300 | Jan/12 | RHIR |  |  |  |  |  |  |  |  |  |  | RAW- WIFI+ |
+| XPRO1 | XPRO1 | Jan/12 | X4 | FF4224, FF4226 | ELF | EXR Processor Pro Cortex-R4F | Dual-Kernel µITRON | syslog Ver 2.3 | Y | FF116501 |  |  | X-Trans CMOS 16M |  |
+| XP170 | Finepix XP170 | May/12 | ZB |  |  | MIPS Zoran Lexra LX4180 | ThreadX LX4180/Green Hills |  |  |  |  |  |  |  |
+| F800EXR | Finepix F800EXR | Jul/12 | X4 |  | ELF |  | Dual-Kernel µITRON | syslog Ver 2.3 |  | FF8EW412 |  |  | EXR CMOS 1/2" 16M BSI | RAW+ GPS- WIFI+ |
+| XE1 | XE1 | Sep/12 | X4 | FF4224, FF4226 | ELF | EXR Processor Pro Cortex-R4F | Dual-Kernel µITRON | syslog Ver 2.3 |  | FF116502 | LX20 |  | X-Trans CMOS 16M |  |
+| XF1 | XF1 | Sep/12 | X4 | FF4224 | ELF | EXR Processor Cortex-R4F | Dual-Kernel µITRON | syslog Ver 2.3 |  | FF8LY909 | XF10 |  | EXR CMOS 2/3" 12M |  |
+| HS33EXR | FinePix HS33EXR | Jan/13 | X4 |  | ELF |  |  | syslog Ver 2.3 |  |  |  |  |  |  |
+| HS35EXR | Finepix HS35EXR | Jan/13 | X4 |  | ELF |  |  | syslog Ver 2.3 |  | FF8EW421 |  |  |  |  |
+| HS50EXR | Finepix HS50EXR | Jan/13 | X4 | FF4227 | ELF | EXR Processor II Cortex-R4F | Dual-Kernel µITRON | syslog Ver 2.3 |  | FF4K2009 |  |  | EXR CMOS 1/2" 16M |  |
+| S8200 | Finepix S8200 | Jan/13 | RHIR | ALD10P |  | Altek  |  |  |  |  |  | S8300, S8500, S8400 | CMOS 1/2.3" 16M BSI | RAW- |
+| SL1000 | Finepix SL1000 | Jan/13 | LEN |  |  |  |  |  |  |  | SG7A1 |  |  |  |
+| X100S | X100S | Jan/13 | X4 | FF4227 | ELF | EXR Processor II Cortex-R4F | Dual-Kernel µITRON | syslog Ver 2.3 |  | FF119501 | X101 |  | X-Trans CMOS II 16M |  |
+| XP60 | Finepix XP60 | Jan/13 | ZB |  |  | MIPS Zoran Lexra LX4180 | ThreadX LX4180/Green Hills |  |  |  |  |  |  |  |
+| S4800 | Finepix S4800 | Jan/13 | NA | AL893x |  | Altek  |  |  |  |  |  |  | CMOS 1/2.3" 16M |  |
+| S6800 | Finepix S6800 | Jan/13 | NA | ALD10P |  | Altek  |  |  |  |  |  |  | CMOS BSI 1/2.3" 16M |  |
+| F850EXR | Finepix F850EXR | Jan/13 | X4 |  | ELF |  |  | syslog Ver 2.3 |  | FF4K2003 |  |  | EXR II CMOS 1/2" 16M BSI | RAW- WIFI- |
+| F900EXR | Finepix F900EXR | Jan/13 | X4 |  | ELF |  |  | syslog Ver 2.3 |  | FF4K2003 |  |  | EXR II CMOS 1/2" 16M BSI | RAW+ WIFI+ |
+| S8400W | Finepix S8400W | Mar/13 | RHIR |  |  |  |  |  |  |  |  |  | CMOS 1/2.3" 16M BSI | RAW- WIFI+ |
+| XP200 | Finepix XP200 | Mar/13 | LEN |  |  |  |  |  |  |  | SG7A2 |  |  |  |
+| X20 | X20 | Apr/13 | X4 | FF4227 | ELF | EXR Processor II Cortex-R4F | Dual-Kernel µITRON | syslog Ver 2.3 |  | FF4K2101 |  |  | X-Trans CMOS II 12M 2/3" |  |
+| XA1 | XA1 | Sep/13 | X4 | FF4227 | ELF | EXR Processor II Cortex-R4F | Dual-Kernel µITRON | syslog Ver 2.3 |  | FF109501 | LX30B |  | Bayer CMOS 16M |  |
+| S1 | Finepix S1 | Jan/14 | LEN |  | Ghidra MAP | ARM |  |  |  |  | SG8A3 |  | CMOS 1/2.3" 16.4MP |  |
+| S8600 | Finepix S8600 | Jan/14 | RHIR |  |  |  |  |  |  |  |  |  | CCD 1/2.3" 16M | RAW- WIFI+ |
+| XP70 | Finepix XP70 | Jan/14 | ZB |  |  | MIPS Zoran Lexra LX4180 | ThreadX LX4180/Green Hills |  |  |  |  |  |  | WIFI+ |
+| F1000EXR | Finepix F1000EXR | Jan/14 | X4 |  |  |  |  | syslog Ver 2.3 |  | FF4K2003 |  |  |  | RAW- |
+| XT1 | XT1 | Jan/14 | X4 | FF4227 | ELF | EXR Processor II Cortex-R4F | Dual-Kernel µITRON | syslog Ver 2.3 | Y | FF119503 | LX40 |  | X-Trans CMOS II 16M |  |
+| X30 | X30 | Aug/14 | X4 | FF4227 | ELF | EXR Processor II Cortex-R4F | Dual-Kernel µITRON |  |  | FF4K2103 | X009 |  | X-Trans CMOS II 2/3" |  |
+| XE2 | XE2 | Aug/14 | X4 | FF4227 | ELF | EXR Processor II Cortex-R4F | Dual-Kernel µITRON | syslog Ver 2.3 | Y | FF119502 | LX21 |  | X-Trans CMOS II 16M |  |
+| XM1 | XM1 | Aug/14 | X4 | FF4227 | ELF | EXR Processor II Cortex-R4F | Dual-Kernel µITRON |  |  | FF116503 | LX30A |  | X-Trans CMOS 16M |  |
+| XQ1 | XQ1 | Aug/14 | X4 | FF4227 | ELF | EXR Processor II Cortex-R4F | Dual-Kernel µITRON |  |  | FF4K2002 | XR10 |  | X-Trans CMOS II 2/3" |  |
+| XQ2 | XQ2 | Aug/14 | X4 | FF4227 | ELF | EXR Processor II Cortex-R4F | Dual-Kernel µITRON |  |  | FF4K2004 | XR20 |  | X-Trans CMOS II 2/3" |  |
+| XT10 | XT10 | Aug/14 | X4 | FF4227 | ELF | EXR Processor II Cortex-R4F | Dual-Kernel µITRON |  |  | FF119505 | LX32 |  | X-Trans CMOS II |  |
+| X100T | X100T | Sep/14 | X4 | FF4227 | ELF | EXR Processor II Cortex-R4F | Dual-Kernel µITRON | syslog Ver 2.3 |  | FF119504 | X102 |  | X-Trans CMOS II 16M |  |
+| XA2 | XA2 | Jan/15 | X4 | FF4227 | ELF | EXR Processor II Cortex-R4F | Dual-Kernel µITRON | syslog Ver 2.3 | Y | FF109502 | LX31 |  | Bayer CMOS 16M |  |
+| XP80 | Finepix XP80 | Jan/15 | SUNP |  |  | MIPS Sunplus  MIPS32_4Kx | ThreadX |  |  |  |  |  |  |  |
+| XA10 | XA10 | Jan/16 | LEN | EV9XES | Ghidra MAP | Main ARM946ES/Sub ARM926 |  |  |  | FF109503 | C5932 LX34? "X-A4" |  | CMOS APS-C 16.3MP |  |
+| X70 | Finepix X70 | Jan/16 | X4 |  |  |  |  | syslog Ver 2.3 | Y | FF119506 |  |  | X-Trans CMOS II APC-S 16.3M |  |
+| XE2S | XE2S | Jan/16 | X4 | FF4227 | ELF | EXR Processor II Cortex-R4F | Dual-Kernel µITRON | syslog Ver 2.3 | Y | FF119507 | LX22 |  | X-Trans CMOS II 16M |  |
+| XP90 | Finepix XP90 | Jan/16 | SUNP |  |  | MIPS Sunplus  MIPS32_4Kx | ThreadX |  |  |  |  |  |  |  |
+| XPRO2 | XPRO2 | Jan/16 | X4 | FF4229 | ELF | X Processor Pro Cortex-A7 Dual Core | ThreadX SMP | syslog Ver 2.3 | Y | FF129501 | LX11 |  | X-Trans CMOS III 24M |  |
+| XT2 | XT2 | Jul/16 | X4 | FF4229 | ELF | X Processor Pro Cortex-A7 Dual Core | ThreadX SMP | syslog Ver 2.3 | Y | FF129502 | LX42 |  | X-Trans CMOS III 24M |  |
+| XA3 | XA3 | Aug/16 | LEN | EV9XES | Ghidra MAP | Main ARM946E-S/Sub ARM926 | µITRON/µITRON |  |  | FF119301 | C5931 LX33 |  | CMOS APS-C 24MP |  |
+| GFX50S | GFX50S | Sep/16 | X4 | FF4229 |  | X Processor Pro Cortex-A7 Dual Core | ThreadX SMP | syslog Ver 2.3 | Y | FF136101 | SPX1 |  | 51.4MP sensor |  |
+| XP120 | Finepix XP120 | Jan/17 | SUNP |  |  | MIPS Sunplus  MIPS32_4Kx | ThreadX |  |  |  |  |  |  |  |
+| X100F | X100F | Jan/17 | X4 | FF4229 | ELF | X Processor Pro Cortex-A7 Dual Core | ThreadX SMP | syslog Ver 2.3 | Y | FF129504 | X103 |  | X-Trans CMOS III 24M |  |
+| XT20 | XT20 | Jan/17 | X4 | FF4229 | ELF | X Processor Pro Cortex-A7 Dual Core | ThreadX SMP | syslog Ver 2.3 | Y | FF129503 | LX35 |  | X-Trans CMOS III 24M |  |
+| XE3 | XE3 | Sep/17 | X5 | FF4229 | ELF | X Processor Pro Cortex-A7 Dual Core | ThreadX SMP | syslog Ver 2.3 | Y | FF129505 | LX23 |  | X-Trans CMOS III 24M |  |
+| XP130 | Finepix XP130 | Jan/18 | SUNP |  |  | MIPS Sunplus  MIPS32_4Kx | ThreadX |  |  |  |  |  |  |  |
+| XA20 | XA20 | Jan/18 | LEN | EV9XES | Ghidra MAP | Main ARM946E-S/Sub ARM926 |  |  |  | FF109504 | C793A LX34? "X-A4" |  | CMOS APS-C 16.3MP |  |
+| XA5 | XA5 | Jan/18 | LEN | XZ01 |  | Main Cortex-A7/Sub Cortex-A7? | µITRON/µITRON |  |  | FF129301 | C713A LX37 |  | CMOS APS-C 24MP PDAF |  |
+| XH1 | XH1 | Feb/18 | X6 | FF4229 |  | X Processor Pro Cortex-A7 Dual Core | ThreadX SMP | syslog Ver 2.3 | Y | FF129506 | LX43 |  | X-Trans CMOS III 24M |  |
+| XT100 | XT100 | May/18 | LEN | XZ01A LEO S7VFWOD |  | Main Cortex-A7/Sub Cortex-A7? | µITRON/µITRON |  |  | FF129302 | C713C |  | CMOS APS-C 24MP PDAF |  |
+| XF10 | XF10 | Jul/18 | LEN |  |  |  |  |  |  | FF129303 | C713B |  | CMOS APS-C 24MP PDAF |  |
+| XT3 | XT3 | Sep/18 | X6 | FF4230 | ELF | X Processor 4 Cortex-A7 4 Cores | ThreadX SMP | syslog Ver 2.3 | Y | FF159501 | LX44 |  | X-Trans CMOS 4, 26M |  |
+| GFX100 | GFX100 | Sep/18 | X6 | FF4230 | ELF | X Processor 4 Cortex-A7 4 Cores | ThreadX SMP/Linux | syslog Ver 2.3 | Y | FF149501 | SPX2 |  | 102MP 55mm diagonal |  |
+| GFX50R | GFX50R | Sep/18 | X4 | FF4230 | ELF | X Processor 4 Cortex-A7 4 Cores | ThreadX SMP | syslog Ver 2.3 | Y | FF136102 | SPX3 |  | 51.4MP 55mm diag |  |
+| XP140 | Finepix XP140 | Feb/19 | LEN |  |  | ARM926 |  |  |  |  | C893A |  |  |  |
+| XT30 | XT30 | Feb/19 | X6 | FF4230 | ELF | X Processor 4 Cortex-A7 4 Cores | ThreadX SMP | syslog Ver 2.3 | Y | FF159502 | LX39 |  | X-Trans CMOS 4, 26M |  |
+| XA7 | XA7 | Sep/19 | LEN | XZ01 |  | Main Cortex-A7/Sub Cortex-A7? |  |  |  | FF139301 | C8131 LX52 |  | CMOS APS-C 24MP PDAF |  |
+| XPRO3 | XPRO3 | Oct/19 | X6 | FF4230 |  | X Processor 4 Cortex-A7 4 Cores | ThreadX SMP | syslog Ver 2.3 | Y | FF159503 | LX12 |  | X-Trans CMOS 4, 26M |  |
+| XT200 | XT200 | Jan/20 | LEN |  |  |  |  |  |  | FF139302 | C8132 |  | CMOS APS-C 24MP PDAF |  |
+| XT4 | XT4 | Feb/20 | X6 | FF4230 | ELF | X Processor 4 Cortex-A7 4 Cores | ThreadX SMP | syslog Ver 2.3 | Y | FF159505 | LX45 |  | X-Trans CMOS 4, 26M |  |
+| X100V | X100V | Apr/20 | X6 | FF4230 | ELF | X Processor 4 Cortex-A7 4 Cores | ThreadX SMP | syslog Ver 2.3 | Y | FF159504 | X104 |  | X-Trans CMOS 4, 26M |  |
+| XS10 | XS10 | Oct/20 | X6 | FF4230 | ELF | X Processor 4 Cortex-A7 4 Cores | ThreadX SMP | syslog Ver 2.3 | Y | FF159506 | LX60 |  | X-Trans CMOS 4, 26M |  |
+| GFX100S | GFX100S | Jan/21 | X6 | FF4230 | ELF | X Processor 4 Cortex-A7 4 Cores | ThreadX SMP | syslog Ver 2.3 | Y | FF149502 | SPX4 |  | 102MP 55mm diagonal |  |
+| XE4 | XE4 | Jan/21 | X6 | FF4230 | ELF | X Processor 4 Cortex-A7 4 Cores | ThreadX SMP | syslog Ver 2.3 | Y | FF159505 | LX24 |  | X-Trans CMOS 4, 26M |  |
+| GFX50SII | GFX50SII | Sep/21 | X6 | FF4230 | ELF | X Processor 4 Cortex-A7 4 Cores | ThreadX SMP | syslog Ver 2.3 | Y | FF136103 | SPX5 |  | 51.4MP sensor |  |
+| XT30II | XT30II | Sep/21 | X6 | FF4230 | ELF | X Processor 4 Cortex-A7 4 Cores | ThreadX SMP | syslog Ver 2.3 | Y | FF159508 | LX53 |  | X-Trans CMOS 4, 26M |  |
+| INSTAX Mini Evo | INSTAX Mini Evo | Nov/21 | SUNP |  |  | Sunplus/iCatch MIPS32_4Kx | ThreadX |  |  |  |  |  |  |  |
+| XH2S | XH2S | May/22 | X6 |  | ELF | X Processor 5 Cortex-A53 | ThreadX SMP 64/Linux | syslog Ver 2.3 | Y | FF169501 | LX46 |  | X-Trans CMOS 5 HS |  |
+| XH2 | XH2 | Oct/22 | X6 |  | ELF | X Processor 5 Cortex-A53 | ThreadX SMP 64/Linux | syslog Ver 2.3 | Y | FF179501 | LX47 |  | X-Trans CMOS 5 |  |
+| XT5 | XT5 | Nov/22 | X6 |  | ELF | X Processor 5 Cortex-A53 | ThreadX SMP 64/Linux | syslog Ver 2.3 | Y | FF179502 | LX48 |  | X-Trans CMOS 5 |  |
+| XS20 | XS20 | May/23 | X6 |  | ELF | X Processor 5 Cortex-A53 | ThreadX SMP 64/Linux | syslog Ver 2.3 | Y | FF159509 | LX61 |  | X-Trans CMOS 4, 26M |  |
+| GFX100II | GFX100II | Sep/23 | X7 |  | ELF | X Processor 5 Cortex-A53 | ThreadX SMP 64/Linux | syslog Ver 3.0 | Y | FF189501 | SPX6 |  | 102MP 55mm diag |  |
+| X100VI | X100VI | Feb/24 | X8 |  | ELF | X Processor 5 Cortex-A53 | ThreadX SMP 64/Linux | syslog Ver 3.0 | Y | FF179503 | X105 |  | X-Trans CMOS 5 |  |
+| GFX100SII | GFX100SII | May/24 | X6 |  | ELF | X Processor 5 Cortex-A53 | ThreadX SMP 64/Linux | syslog Ver 3.0 | Y | FF189502 | SPX7 |  | 102MP 55mm diag |  |
+| XT50 | XT50 | May/24 | X8 |  | ELF | X Processor 5 Cortex-A53 | ThreadX SMP 64/Linux | syslog Ver 3.0 | Y | FF189504 | LX54 |  | X-Trans CMOS 5 |  |
+| XM5 | XM5 | Oct/24 | X8 |  | ELF | X Processor 5 Cortex-A53 | ThreadX SMP 64/Linux | syslog Ver 3.0 | Y | FF159510 | LX63 |  | X-Trans CMOS 4 |  |
+| GFX100RF | GFX100RF | Mar/25 | x8 |  | ELF | X Processor 5 Cortex-A53 | ThreadX SMP 64/Linux | syslog Ver 3.0 | Y |  | SPX9 |  | 102MP 55mm diag |  |
+| XE5 | XE5 | Jun/25 | X8 |  | ELF | X Processor 5 Cortex-A53 | ThreadX SMP 64/Linux | syslog Ver 3.0 | Y | FF179504 | LX25 |  | X-Trans CMOS 5 |  |
+| XHALF | XHALF | Jul/25 | SUNP |  |  | Sunplus/iCatch Cortex-A7 | ThreadX/Linux |  |  |  |  |  |  |  |
+| XT30III | XT30III | Oct/25 |  |  |  | X Processor 5 Cortex-A53 | ThreadX SMP 64/Linux |  |  | FF159511 |  |  | X-Trans CMOS 4 |  |
