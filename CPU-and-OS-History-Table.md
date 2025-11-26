@@ -1,4 +1,4 @@
-| **Name   ** | **Date** | **Format ** | **SoC ID ** | **FFUN Status** | **Processor/Plaform** | **Kernel/OS** | **Identical Firmware** |
+| **Name** | **Date** | **Format** | **SoC ID** | **FFUN Status** | **Processor/Plaform** | **Kernel/OS** | **Identical Firmware** |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Finepix 4700  | Jan/01 | NA | FF4125 |  |  |  |  |
 | Finepix S1PRO | Jan/01 | NA | FF4125 |  |  |  |  |
