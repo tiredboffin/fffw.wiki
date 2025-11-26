@@ -2,11 +2,11 @@
 
 ### Knocking on the Back Door
 
-It started with the X-T4 — a camera I liked so much I wanted to void its warranty. I got curious about how it actually worked at the lowest level, and stumbled across the Fujihack project on GitHub. That’s where I learned about @petabyt’s [work](https://fujihack.org/) on the X-A2, which included static analysis, USB poking, and even [running Doom](https://www.reddit.com/r/itrunsdoom/comments/12859ew/finally_got_doom_running_on_my_fujifilm_xa2/) on the thing. I was hooked.
+It started with the X-T4 -- a camera I liked so much I wanted to void its warranty. I got curious about how it actually worked at the lowest level, and stumbled across the [Fujihack](https://github.com/fujihack/fujihack) on Github. That’s where I learned about @petabyt’s [work](https://fujihack.org/) on the X-A2, which included static analysis, USB poking, and even [running Doom](https://www.reddit.com/r/itrunsdoom/comments/12859ew/finally_got_doom_running_on_my_fujifilm_xa2/) on the thing. I was hooked.
 
-I didn’t want to risk bricking my beloved X-T4, so I looked for something cheaper and closer to the X-A2 under the hood to experiment on. My idea was to first replicate Fujihack on a similar camera and pick up some skills with the tools along the way. I grabbed a used X-E2, fully expecting it to be a throwaway test mule — but honestly, it turned out to be a really enjoyable camera. With firmware 4.00 and up, the X-E2 basically turned into a whole new camera: updated menus, extra film simulations, and all sorts of other goodies. It’s not nearly as ancient as its release date might make you think -- now almost-forgotten [Kaizen](https://medium.com/@pal2tech/fujifilm-about-these-firmware-updates-86dad71811d0) in action.
+I didn’t want to risk bricking my beloved X-T4, so I looked for something cheaper and closer to the X-A2 under the hood to experiment on. My idea was to first replicate Fujihack on a similar camera and pick up some skills with the tools along the way. I grabbed a used X-E2, fully expecting it to be a throwaway test mule -- but honestly, it turned out to be a really enjoyable camera. With firmware 4.00 and up, the X-E2 basically turned into a whole new camera: updated menus, extra film simulations, and all sorts of other goodies. It’s not nearly as ancient as its release date might make you think -- now almost-forgotten [Kaizen](https://medium.com/@pal2tech/fujifilm-about-these-firmware-updates-86dad71811d0) in action.
 
-The original [[Fujihack](https://github.com/fujihack/fujihack)](https://github.com/fujihack/fujihack) approach focused on disassembling the (uncompressed) parts of the firmware, patching the firmware to load arbitrary executable code from the SD card, and modifying the USB PTP handler to provide a debug-like interface -- basically letting you inject code and dump the camera's RAM. That made it possible to disassemble code that was compressed in firmware and get a much deeper look at what was actually going on under the hood. The source contained a bunch of stubs and hints, but it wasn't a step-by-step guide for porting Fujihack to other cameras. Let's just say it was left as an exercise for the reader.
+The original [Fujihack](https://github.com/fujihack/fujihack) approach focused on disassembling the (uncompressed) parts of the firmware, patching the firmware to load arbitrary executable code from the SD card, and modifying the USB PTP handler to provide a debug-like interface -- basically letting you inject code and dump the camera's RAM. That RAM dump contained uncompressed sections of the code, making it possible to disassemble the entire program -- including parts that were compressed in the firmware -- and gain a much deeper insight into what was really happening under the hood. The Fujihack source code contained a bunch of stubs and hints for X-A2 and X-F1 to get the initial RAM dump, but it wasn't a step-by-step guide for porting Fujihack to other cameras. Let's just say it was left as an exercise for the reader.
 
 And I, as the reader, lacked the required background in exploit development to complete that exercise. The X-E2 firmware 4.x was different enough, the details sparse enough, and my exploit skills weak enough that I hit a dead end.
 
@@ -14,29 +14,29 @@ And I, as the reader, lacked the required background in exploit development to c
 
 ### Front Door
 
-Since I couldn't get Fujihack working, I shifted focus to something more tractable: the firmware file itself. Most of the code in the file was compressed, which blocked static analysis -- but if I could decompress it, I'd gain access to much more code and structure to work with, without risking bricking my camera with modified firmware. Another benefit was the ability to analyse firmware from cameras I don't have and to compare firmware across different versions and models.
+Since I couldn’t get Fujihack running or obtain a RAM dump from my camera, I shifted my focus to something I actually had access to -- the firmware file itself. Most of the code in the file was compressed, which blocked static analysis -- but if I could decompress it, I'd gain access to much more code and structure to work with, without risking bricking my camera with modified firmware. Another benefit was the ability to analyse firmware from cameras I don't have and to compare firmware across different versions and models.
+
+A quick Google search turned up only one successful [decompression approach](https://github.com/protyposis/yi-mirrorless-firmware-tools) for Fujifilm firmware, but it targeted a different format -- the “LEN” format used in many OFD cameras -- while my X-E2 used Fujifilm’s native “X” format, shared by many [other models](https://github.com/tiredboffin/fffw/wiki/CPU-and-OS-History-Table) and unfortunately still not reversed.
 
 I initially expected the decompression algorithm to be recoverable by analyzing the uncompressed sections of the firmware code. After all, the firmware loader must include logic to decompress the data, and that implementation should, in principle, be accessible through reverse engineering. However, the reality proved more complex. Disassembly revealed that decompression is handled entirely by a dedicated hardware IP block integrated into the SoC. The firmware’s role is limited to initializing the source and destination memory pointers and invoking the hardware decompressor, which processes each 16 KB block via DMA. The only software involvement is a straightforward interrupt handler that advances the source pointer and triggers decompression for subsequent 16 KB pages. There is no explicit decompression logic in the firmware itself—only a minimal control loop delegating the process to hardware.
 
 Having worked with various compression formats before -- and spent time trying to understand RAF lossless and lossy algorithms (that’s a separate story) -- I was reasonably confident I could spot patterns and infer the underlying algorithm. ASCII fragments inside the compressed regions suggested a fairly simple scheme, likely LZ-based and without entropy coding (like Huffman or arithmetic coding). That turned out to be true: the format fits the broad family of algorithms originating from Ziv and Lempel's 1977 paper, but I couldn't match it exactly to any published variant.
 
-The result was **ffun** — a tool that parses Fujifilm DAT firmware files, decompresses the relevant sections, and verifies checksums when possible. It works in two stages: first, `ffun` extracts the individual binary segments and generates a “manifest” file (in JSON) that lists all the extracted files, their RAM addresses, and any other identified metadata to keep track of everything.
+The result was ffun -- a tool that parses Fujifilm DAT firmware files, decompresses relevant sections, and verifies checksums when possible. It works in two stages. First, ffun extracts individual blobs, unpacks compressed sections of camera body blob, maps executable and data segments to RAM addresses, and generates a manifest file (TXT) that lists all extracted files, their RAM addresses, and some identified structures.
 
-`ffun` can then use this "manifest" to:
+ffun can then use the original firmware file plus this manifest to:
 
-- **Generate an ELF file** that includes memory layout and limited debug information for select functions and structures. The ELF format can be loaded into Ghidra, IDA, or other disassemblers.
-    
-- **Generate a Ghidra script** to load and annotate a raw binary with segment names, labels, and structure definitions -- often more flexible and richer than working with ELF alone.
-    
-- **Rebuild a valid DAT file** from modified binary segments, restoring compression and checksums.
-    
-This enables meaningful static analysis without hardware or code execution access -- though of course, some limitations remain.
+- Generate an ELF file that includes memory layout and limited debug information for selected functions and structures. The ELF can be loaded into Ghidra, IDA, or other disassemblers.
+- Generate a Ghidra script to load and annotate a raw binary with segment names, labels, and structure definitions -- often more flexible and richer than using ELF alone.
+- Rebuild a valid DAT file from modified binary segments, restoring compression and checksums -- allowing modification of compressed firmware code.
+
+This tool enables meaningful static analysis without hardware or code execution access -- provided the firmware file is available, of course.
 
 Having a RAM dump from the X-A2 helped a lot as it let me compare known-good memory contents against my decompressed output and confirm I was on the right track. At one point, I thought I’d broken something -- some of the decompressed text looked completely mangled.
 
 Turned out it was just Japanese. Not a bug. Just me not reading it.
 
-Note: ffun was originally written in Python. The plan is to port it to Go or C before publishing.
+Note: ffun was originally written in Python and is being developed in a private repository to add support for the "LEN" format used by Fujifilm-branded Xacti cameras. The plan is to eventually port it to Go (or C?) and publish it as part of the Fujihack project.
 
 ---
 
@@ -58,6 +58,8 @@ Once I had the low-level protocol mapped out, the next step was hunting down its
 
 With that figured out, I started building my own host-side tool to talk to the camera over the protocol. I called it **ff80**, after the USB ID used in service mode. It started out pretty basic—just enough to ping the camera and get some responses—but it quickly grew as I added support for more commands and tweaked the framing logic. It felt like I was building client software for something never meant to be public -- internal tools left behind, undocumented but functional.
 
+It turned out there was no need to use a backdoor to patch the firmware to make RAM dumps -- Fujifilm had simply left the “staff only” door unlocked.
+
 With `ff80` in hand and the protocol mapped out, it was time to explore.
 
 ---
@@ -68,11 +70,19 @@ With `ff80` in hand and the protocol mapped out, it was time to explore.
 
 `ff80 ram read -o output.bin 0x0`
 
-reads as much as possible starting from address 0x0 — effectively replicating RAM dump that was achieved on the X-A2 via exploit, but now applicable to more cameras without needing code injection. However, it has some limitations:  some pre EXR-II cameras implement access restrictions in software, but those can be bypassed with minimal effort. On newer cameras  (from X Processor Pro) MMU protects some memory regions — for e.g. safeguard to catch stack corruption. All normal memory remains readable, though executable memory is not writable. (for more on CPU in Fujifilm read for example [wiki](https://github.com/tiredboffin/fffw/wiki/Fujifilm-Camera-History-%E2%80%90-RE-perspective))
+reads as much data as possible starting from address 0x0 -- effectively replicating the RAM dump achieved on the X-A2 by Fujihack, but now applicable to many more cameras without the need for risky firmware modifications.
 
-Using `ff80 ram read/write` commands, I could inspect, dump and modify different regions of memory in a live system — a huge help for verifying my assumptions during static analysis. Being able to match code and data found in the DAT file against their live in-memory representations helped me pin down function boundaries, confirm segment base addresses, and better understand system layout.
+Using `ff80 ram read/write` commands, I could inspect, dump and modify different regions of memory in a live system and to match code and data found in the DAT file against their live in-memory representations to better understand firmware file layout.
 
 On [EXR* cameras](https://github.com/tiredboffin/fffw/wiki/Fujifilm-Camera-History-%E2%80%90-RE-perspective#classical-antiquity-2010-2016), since executable memory is writable, it’s trivial to inject your own code. That makes it easy to poke around, try out different paths, and quickly experiment or reverse-engineer the camera’s logic.
+
+
+However, this method also has some limitations: 
+
+- some pre–EXR II cameras implement software-based access restrictions. These can be bypassed with minimal effort by using ff80 to patch the restriction checks (replacing them with NOPs) directly in RAM. 
+- On newer cameras  (from X Processor Pro) MMU protects some memory regions. All normal memory remains readable, though executable memory is not writable. (for more on CPU in Fujifilm read for example [wiki](https://github.com/tiredboffin/fffw/wiki/Fujifilm-Camera-History-%E2%80%90-RE-perspective))
+
+
 
 ---
 
@@ -124,4 +134,4 @@ But it’s a valuable research tool if used with caution. For example, mapping G
 
 ---
 
-to be contiuned
+To be continued -- I’m still crawling down route 0xff80.
