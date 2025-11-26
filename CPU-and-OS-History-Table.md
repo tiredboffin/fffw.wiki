@@ -1,7 +1,7 @@
 | **Name** | **Date** | **Format** | **SoC ID** | **FFUN Status** | **Processor/Plaform** | **Kernel/OS** | **Identical Firmware** |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Finepix 4700  | Jan/01 | NA | FF4125 |  |  |  |  |
-| Finepix S1PRO | Jan/01 | NA | FF4125 |  |  |  |  |
+| Finepix 4700  | Jan/00 | NA | FF4125 |  |  |  |  |
+| Finepix S1PRO | Jan/00 | NA | FF4125 |  |  |  |  |
 | Finepix 6900 | Mar/01 | NA |  |  |  |  |  |
 | Finepix 4900 | Aug/01 | NA |  |  |  |  |  |
 | Finepix S2PRO | Jan/02 | NA | FF4127 |  |  |  |  |
@@ -15,7 +15,7 @@
 | Finepix F10 | Feb/05 | X2 | FF4195 |  | MIPS | Norti(c) MiSPO | F11 |
 | Finepix S5200 | Jul/05 | NA | FF4193 |  | MIPS TX49 ?(SG) |  | S5600(EU) |
 | Finepix S9000 | Jul/05 | NA | FF4193 |  | TX49 ?(SG) |  | S9500(EU) |
-| Finepix F30 | May/06 | X2 | FF4198 |  | ARM1136F-S | Norti(c) MiSPO |  |
+| Finepix F30 | Feb/06 | X2 | FF4198 |  | ARM1136F-S | Norti(c) MiSPO |  |
 | Finepix Z3 | May/06 | X2 |  |  | ARM | Norti(c) MiSPO |  |
 | Finepix S9100 | Aug/06 | NA | FF4193 (?SG) |  | MIPS TX49 (?SG) |  | S9600(EU) |
 | Finepix S5PRO | Sep/06 | X2+ | FF4193,FF4199 |  | MIPS TX49 ?(SG) | Norti(c) MiSPO |  |
@@ -63,7 +63,7 @@
 | FinePix F660EXR | Nov/11 | X4 | FF4224 | ELF | EXR Processor Cortex-R4F | Dual-Kernel µITRON |  |
 | Finepix F750EXR | Jan/12 | X4 |  | ELF |  |  |  |
 | FinePix F770EXR | Jan/12 | X4 | FF4224 | ELF | EXR Processor Cortex-R4F | Dual-Kernel µITRON | F775EXR |
-| FinePix HS25EXR | Jan/12 | X4 | FF4224 | ELF |  | Dual-Kernel µITRON |  |
+| FinePix HS25EXR | Jan/12 | X4 | FF4224 | ELF | EXR Processor Cortex-R4F | Dual-Kernel µITRON |  |
 | FinePix HS30EXR | Jan/12 | X4 | FF4224 | ELF | EXR Processor Cortex-R4F | Dual-Kernel µITRON | HS33 |
 | FinePix S4200 | Jan/12 | RHIR | AL8926 |  | Altek ARC |  | S4300, S4400, S4500 |
 | Finepix SL240 | Jan/12 | RHIR | AL8936 |  | Altek ARC |  | SL260, SL280, SL300 |
