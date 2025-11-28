@@ -2,7 +2,7 @@ Based on [[CPU-and-OS-History-Table]]
 
 ## Prehistory
 
-The Fujifilm Fujix DS-1P camera, released in 1988, is considered the first "truly digital" camera. DPReview tracks [Fujifilm timeline](https://www.dpreview.com/products/timeline?year=all&brand=Fujifilm&category=cameras) starting with the 1998 camera Fujifilm DS-300. However, these eraly cameras are likely not very feasible to reverse-engineer today, as finding both the necessary software and compatible hardware is extremely difficult, if not impossible.
+The Fujifilm Fujix DS-1P camera, released in 1988, is considered the first "truly digital" camera. DPReview tracks [Fujifilm timeline](https://www.dpreview.com/products/timeline?year=all&brand=Fujifilm&category=cameras) starting with the 1998 camera Fujifilm DS-300. However, these early cameras are likely not very feasible to reverse-engineer today, as finding both the necessary software and compatible hardware is extremely difficult, if not impossible.
 
 In January 2000, Fujifilm introduced the FinePix-branded cameras, including the FinePix S1 Pro -- a Nikon F-mount film(!) SLR body fitted with an APS-C(!) digital sensor. These first Finepix cameras used Fujifilm’s first-generation SuperCCD sensor design. There is no clear evidence of the CPU architecture used in these early FinePix models, as firmware updates were handled mainly through Fujifilm service centres rather than released publicly, making them unavailable for reverse engineering. However interestingly, Fujix DS-1P camera was developed in collaboration with Toshiba, so it may not be a coincidence that several Fujifilm digital cameras utilized Toshiba MIPS CPUs until at least 2003–2004.
 
