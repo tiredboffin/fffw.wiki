@@ -12,13 +12,11 @@ The oldest Fujifilm firmware available for analysis comes from the FinePix S7000
 
 Fujifilm started to use [Norti MiSPO RTOS](http://www.mispo.co.jp/document/no4guide.pdf) in 2005 (Finepix F10) and a bit later began using ARM (Finepix F30, Feb 2006). The early ARM cameras ran on a single-core [ARM 1136F-S CPU](https://en.wikipedia.org/wiki/ARM11).
 
-From a reverse-engineering perspective, Norti MiSPO RTOS–based cameras appear to share far more code with later Fujifilm models than the earlier VxWorks RTOS–based generation. However, I'm not aware of any true reverse-engineering efforts on these cameras -- most existing “analysis” seems to be based primarily on extracted text strings.
+From a reverse-engineering perspective, Norti MiSPO RTOS–based cameras appear to share far more code with later Fujifilm models than the earlier VxWorks RTOS–based generation. The camera’s system software abstracts the underlying µITRON API through a higher-level “FF RTOS” API that sits above the µITRON layer. This FF RTOS API presents a unified system interface and effectively serves as the camera’s kernel-level API. It is suspected that this same FF RTOS was present on VxWorks RTOS however I failed to find convincing analyses.
 
 ##  Classical Antiquity (2010-2016)
 
-With the launch of the X100 in September 2010, Fujifilm transitioned to a new, more capable “EXR Processor” SoC built around a dual-core ARM Cortex-R4F CPU running an unidentified dual-kernel µITRON-like real-time operating system.
-
-The camera’s system software abstracts the underlying µITRON API through a higher-level “FF RTOS” API that sits above the µITRON layer. This FF RTOS API presents a unified system interface and effectively serves as the camera’s kernel-level API. It is suspected that this same FF RTOS was present on the Norti MiSPO and VxWorks RTOS however I failed to find convincing analyses.
+With the launch of the X100 in September 2010, Fujifilm introduced a new, more capable "EXR Processor" SoC built around a dual-core ARM Cortex-R4F and an unidentified dual-kernel µITRON-like real-time operating system. The FF RTOS API was ported to this new dual-processor RTOS while keeping the same API.
 
 _Note_: Dual-processor µITRON and Cortex-R4 systems are not standard, and the SoC has other unique characteristics. For more details, see [EXR Processor](https://github.com/tiredboffin/fffw/wiki/EXR-Processor-Family)
 
