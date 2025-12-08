@@ -18,7 +18,7 @@ From a reverse-engineering perspective, Norti MiSPO RTOS–based cameras appear 
 
 With the launch of the X100 in September 2010, Fujifilm introduced a new, more capable "EXR Processor" SoC built around a dual-core ARM Cortex-R4F and an unidentified dual-kernel µITRON-like real-time operating system. The FF RTOS API was ported to this new dual-processor RTOS while keeping the same API.
 
-_Note_: Dual-processor µITRON and Cortex-R4 systems are not standard, and the SoC has other unique characteristics. For more details, see [EXR Processor](https://github.com/tiredboffin/fffw/wiki/EXR-Processor-Family)
+_Note_: Dual-processor µITRON and shared memory Cortex-R4 systems are not standard, and the SoC has other unique characteristics. For more details, see [EXR Processor](https://github.com/tiredboffin/fffw/wiki/EXR-Processor-Family)
 
 The ARMv7-R-based CPU lacks an MMU, instead implementing the simpler, potentially faster [ARM Protected Memory System Architecture](https://developer.arm.com/documentation/den0042/a/The-Memory-Protection-Unit). This architecture makes "EXR Processor" cameras somewhat more accessible for reverse engineering due to the absence of address translation, also making them easier to exploit.
 
@@ -26,7 +26,7 @@ In 2012, the original "EXR Processor" SoC was upgraded to the "EXR Pro Processor
 
 A new "EXR II Processor" SoC was introduced in 2013, integrating the image co-processor and EXR Processor into a single module. The X100S was the first X-series camera based on this new SoC. Fujifilm continued using the "EXR II Processor" SoC until 2016 X-E2s.
 
-In total, there are over 20 cameras based on the "EXR", "EXR Pro" and "EXR II" processors. While they vary in hardware -- sensor size, resolution, EEPROM chips, and DRAM -- they share many key many elements, for e.g. the boot ROM, kernel loader, RTOS, and significant portions of low-level application code. From a reverse-engineering standpoint, they are quite similar, allowing most techniques and tools to be applied across all "EXR*" cameras with minimal modifications.
+In total, there are over 20 cameras based on the "EXR", "EXR Pro" and "EXR II" processors. While they vary in hardware -- sensor size, resolution, EEPROM chips, and DRAM -- they share many key many elements, for e.g. the boot ROM, kernel loader, RTOS, and significant portions of application code. From a reverse-engineering standpoint, they are quite similar, allowing most techniques and tools to be applied across all "EXR*" cameras with minimal modifications (for e.g. to support compressed segments).
 
 ## Middle ages (2016-2021)
 
