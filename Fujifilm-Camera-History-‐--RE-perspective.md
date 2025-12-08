@@ -46,13 +46,13 @@ Firmware for cameras equipped with IBIS (X-H1, X-T4, X-S10, GFX100, etc.) includ
 
 The GFX100 (September 2018) introduced a new Linux subsystem for the networking stack (including support for 5 GHz Wi-Fi), and this setup later became standard in X-Processor 5–based systems. This Linux subsystem is bundled into a single firmware file alongside the “normal” firmware. Linux is booted on one of the four ARM cores by an FF RTOS task.
 
-## Parallel History
+## Parallel History (2007-2020)
 
 Fujifilm has worked with several different ODM vendors over the years, creating a remarkable zoo of camera designs from a reverse-engineering perspective. Many models appear to have been developed -- and likely manufactured -- by Sanyo’s Xacti division, as they use Sanyo’s EV1 and EV2 main SoCs. These models are ARM-based; however, there are also Fujifilm-branded cameras built on Altek, Zoran and other platforms that feature ARCompact, MIPS and more exotic CPU architectures.
 
 These same ODMs supplied designs for other manufacturers too --  Nikon, Kodak, Olympus, Panasonic etc -- particularly for their lower-end compact lines. From a reversing perspective, it these cameras are of any interest, it might make more sense to group reversing efforts by ODM vendor rather than by brand. For example, this [hack](https://chdk.setepontos.com/index.php?topic=6484.msg87768#msg87768) equally applies to  many Altek based cameras (for e.g. Finepix AV200, Nikon Coolpix L23 etc).
 
-I think the most interesting and recent “non-Fujifilm” Fujifilm-branded interchangeable-lens models seem to be the X-A3+, XA10+, XF10 and X-T100+ (released in 2016–2020), all continuing to use the Xacti (now Xacti Corporation, not Sanyo DI Solutions) design. To my knowledge, these cameras have not yet been thoroughly analyzed, and it remains unclear how much -- if anything -- they share with Fujifilm’s true in-house camera designs.
+I think the most interesting and recent “non-Fujifilm” Fujifilm-branded interchangeable-lens models seem to be the X-A3+, XA10+, XF10 and X-T100+ (released in 2016–2020), all continuing to use the [Xacti design](https://www.fujirumors.com/fujifilm-outsourced-development-x-line-rd-needed-fujifilm-gfx/) (now Xacti Corporation, not Sanyo DI Solutions). To my knowledge, these cameras have not yet been thoroughly analyzed, and it remains unclear how much -- if anything -- they share with Fujifilm’s true in-house camera designs.
 
 ## Modern History (2022-2025)
 
