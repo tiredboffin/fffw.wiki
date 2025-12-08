@@ -8,11 +8,11 @@ In January 2000, Fujifilm introduced the FinePix-branded cameras, including the 
 
 ## Ancient History (2003-2010)
 
-The oldest Fujifilm firmware available for analysis comes from the FinePix S7000, released in July 2003. Early examination suggests that the camera ran on a MIPS-based Toshiba TX49 processor paired with the VxWorks 5.5 real-time operating system from Wind River Systems. Several successors -- including the FinePix S3 Pro and S5100 -- have followed the same design path, relying on the Toshiba TX49 CPU family and the same VxWorks RTOS. To date, I believe this remains the earliest verifiable evidence of the CPU architecture used inside Fujifilm’s digital cameras.
+The oldest Fujifilm firmware available for archaeological analysis comes from the FinePix S7000, released in July 2003. A strings inspection suggests that the camera ran on a MIPS-based Toshiba TX49 processor paired with the VxWorks 5.5 real-time operating system from Wind River Systems. Several successors -- including the FinePix S3 Pro and S5100 -- have followed the same design path, relying on the Toshiba TX49 CPU family and the same VxWorks RTOS. To date, I believe this remains the earliest verifiable evidence of the CPU architecture used inside Fujifilm’s digital cameras.
 
 Fujifilm started to use [Norti MiSPO RTOS](http://www.mispo.co.jp/document/no4guide.pdf) in 2005 (Finepix F10) first on MIPS and a bit later began using ARM (Finepix F30, Feb 2006). The early ARM cameras ran on a single-core [ARM 1136F-S CPU](https://en.wikipedia.org/wiki/ARM11).
 
-From a reverse-engineering perspective, Norti MiSPO RTOS–based cameras appear to share far more code with later Fujifilm models than the earlier VxWorks RTOS–based generation. The camera’s system software abstracts the underlying µITRON API through a higher-level “FF RTOS” API that sits above the µITRON layer. This FF RTOS API presents a unified system interface and effectively serves as the camera’s kernel-level API. It is suspected that this same FF RTOS was present on VxWorks RTOS however I failed to find convincing analyses.
+From a reverse-engineering perspective, Norti MiSPO RTOS–based cameras appear to share far more code with later Fujifilm models than the earlier VxWorks-based generation. The system software abstracts the underlying Norti µITRON API through a higher-level "FF RTOS" API that sits above the µITRON layer. This FF RTOS API provides a unified system interface and effectively serves as the camera’s kernel-level API. It is possible that the same FF RTOS layer also existed on the VxWorks-based models, but I have not yet analyzed any VxWorks firmware to confirm this.
 
 ##  Classical Antiquity (2010-2016)
 
