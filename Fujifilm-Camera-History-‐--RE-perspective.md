@@ -8,11 +8,17 @@ In January 2000, Fujifilm introduced the FinePix-branded cameras, including the 
 
 ## Ancient History (2003-2010)
 
-The oldest Fujifilm firmware available for archaeological analysis comes from the FinePix S7000, released in July 2003. A strings inspection suggests that the camera ran on a MIPS-based Toshiba TX49 processor paired with the VxWorks 5.5 real-time operating system from Wind River Systems. Several successors -- including the FinePix S3 Pro and S5100 -- have followed the same design path, relying on the Toshiba TX49 CPU family and the same VxWorks RTOS. To date, I believe this remains the earliest verifiable evidence of the CPU architecture used inside Fujifilm’s digital cameras.
+The oldest Fujifilm firmware available for archaeological analysis comes from the FinePix S7000, released in July 2003. A strings inspection suggests that the camera ran on a MIPS64-based Toshiba TX49 processor paired with the VxWorks 5.5 real-time operating system from Wind River Systems. Several successors -- including the FinePix S3 Pro and S5100 -- have followed the same design path, relying on the Toshiba TX49 CPU family and the same VxWorks 5.5 RTOS. To date, I believe this remains the earliest verifiable evidence of the CPU architecture used inside Fujifilm’s digital cameras.
 
-Fujifilm started to use [Norti MiSPO RTOS](http://www.mispo.co.jp/document/no4guide.pdf) in 2005 (Finepix F10) first on MIPS and a bit later began using ARM (Finepix F30, Feb 2006). The early ARM cameras ran on a single-core [ARM 1136F-S CPU](https://en.wikipedia.org/wiki/ARM11).
+A more detailed Ghidra analysis shows that the system software mostly hides the underlying [VxWorks 5.5 API](https://prex.jlab.org/wiki/images/8/86/Vxworks_programmers_guide5.5.pdf) behind a higher-level “FF RTOS” interface, which presents a unified system API and functions as the camera’s kernel-level RTOS layer.
 
-From a reverse-engineering perspective, Norti MiSPO RTOS–based cameras appear to share far more code with later Fujifilm models than the earlier VxWorks-based generation. The system software abstracts the underlying Norti µITRON API through a higher-level "FF RTOS" API that sits above the µITRON layer. This FF RTOS API provides a unified system interface and effectively serves as the camera’s kernel-level API. It is possible that the same FF RTOS layer also existed on the VxWorks-based models, but I have not yet analyzed any VxWorks firmware to confirm this.
+Around 2005 Fujifilm ported the FF RTOS API to run on top of the µITRON 4.0, when the company adopted the [Norti MiSPO RTOS](http://www.mispo.co.jp/document/no4guide.pdf) first on MIPS64 (for e.g. FinePix F10, February 2005) and later on a single-core [ARM1136F-S](https://en.wikipedia.org/wiki/ARM11) (FinePix F30, February 2006).
+
+Fujifilm's _in-house_ camera platform continued to use single-core ARM systems running the Norti RTOS kernel, wrapped in the FF RTOS API, up until 2010. 
+
+From a reverse-engineering perspective, VxWorks 5.5 based cameras I think are a somewhat exotic target. Although VxWorks 5.5 is well documented and MIPS64 is well supported, only 3 Fujifilm models (S7000, S3 Pro and S710) have publicly available firmware for analysis. At the time, many cameras received updates only through service centers if at all.
+
+Firmware for more modern cameras running Norti RTOS is more widely available. Three models use Norti on MIPS64, more than ten models run Norti RTOS on ARM, and one model, the F440, uses M32R (though I cannot say much about that one yet).
 
 ##  Classical Antiquity (2010-2016)
 
@@ -20,13 +26,13 @@ With the launch of the X100 in September 2010, Fujifilm introduced a new, more c
 
 _Note_: Dual-processor µITRON and shared memory Cortex-R4 systems are not standard, and the SoC has other unique characteristics. For more details, see [EXR Processor](https://github.com/tiredboffin/fffw/wiki/EXR-Processor-Family)
 
-The ARMv7-R-based CPU lacks an MMU, instead implementing the simpler, potentially faster [ARM Protected Memory System Architecture](https://developer.arm.com/documentation/den0042/a/The-Memory-Protection-Unit). This architecture makes "EXR Processor" cameras somewhat more accessible for reverse engineering due to the absence of address translation, also making them easier to exploit.
+The ARMv7-R-based CPU lacks an MMU (of ARM1136), instead implementing the simpler, potentially faster [ARM Protected Memory System Architecture](https://developer.arm.com/documentation/den0042/a/The-Memory-Protection-Unit). This architecture makes "EXR Processor" cameras somewhat more accessible for reverse engineering due to the absence of address translation, also making them easier to exploit.
 
 In 2012, the original "EXR Processor" SoC was upgraded to the "EXR Pro Processor" design, first seen in the X-E1 and X-Pro1 models. This update added an image processing co-processor as a standalone module while retaining the original "EXR Processor" as the primary SoC.
 
 A new "EXR II Processor" SoC was introduced in 2013, integrating the image co-processor and EXR Processor into a single module. The X100S was the first X-series camera based on this new SoC. Fujifilm continued using the "EXR II Processor" SoC until 2016 X-E2s.
 
-In total, there are over 20 cameras based on the "EXR", "EXR Pro" and "EXR II" processors. While they vary in hardware -- sensor size, resolution, EEPROM chips, and DRAM -- they share many key many elements, for e.g. the boot ROM, kernel loader, RTOS, and significant portions of application code. From a reverse-engineering standpoint, they are quite similar, allowing most techniques and tools to be applied across all "EXR*" cameras with minimal modifications (for e.g. to support compressed segments).
+In total, there are over 20 cameras based on the "EXR", "EXR Pro" and "EXR II" processors. While they vary in hardware -- sensor size, resolution, EEPROM chips, and DRAM -- they share most key many elements, for e.g. the boot ROM, kernel loader, RTOS, and significant portions of application code. From a reverse-engineering standpoint, they are quite similar, allowing most techniques and tools to be applied across all "EXR*" cameras with minimal modifications (for e.g. to support compressed segments).
 
 ## Middle ages (2016-2021)
 
