@@ -2,20 +2,18 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Finepix 4700 Zoom | Jan/00 | NA | FF4125 |  |  |  |  |
 | Finepix S1PRO | Jan/00 | NA | FF4125 |  |  |  |  |
-| Finepix 6900 Zoom | Mar/01 | NA |  |  |  |  |  |
-| Finepix 4900 Zoom | Aug/01 | NA |  |  |  |  |  |
 | Finepix S2PRO | Jan/02 | NA | FF4127 |  |  |  |  |
-| Finepix S602Z Pro | Jan/02 | NA |  |  |  |  |  |
 | Finepix S7000 Zoom | Jul/03 | X0 | FF4169 |  | MIPS Toshiba TX4927 | VxWorks 5.5 Wind River Systems |  |
 | Finepix S5000 Zoom | Jul/03 | NA |  |  | MIPS Toshiba TX49 (?SG) |  |  |
 | Finepix S3PRO | Feb/04 | X1 | FF4147 |  | MIPS Toshiba TX49/H2  T8K15BXB | VxWorks 5.5 Wind River Systems |  |
 | Finepix S20PRO Zoom | Feb/04 | NA | FF4147 |  | MIPS Toshiba TX49/H2 | VxWorks 5.5 Wind River Systems |  |
+| Finepix F710 | Feb/04 | X1 |  |  | MIPS Toshiba TX4927 | VxWorks 5.5 Wind River Systems |  |
 | Finepix F440 Zoom | Jul/04 | X1 |  |  | Renesas M32R | Norti(c) MiSPO |  |
 | FinePix S3500 Zoom | Jul/04 | NA | 8J30004ABG-FF4170 |  | Renesas M32R (?SG) |  | S3100 |
 | Finepix S5100 Zoom | Jul/04 | NA | FF4147 |  | MIPS Toshiba TX49/H2 | VxWorks 5.5 Wind River System | S5500 |
 | Finepix F10 Zoom | Feb/05 | X2 | FF4195 |  | MIPS | Norti(c) MiSPO | F11 |
-| Finepix S5200 Zoom | Jul/05 | NA | FF4193 |  | MIPS TX49 (?SG) |  | S5600(EU) |
-| Finepix S9000 Zoom | Jul/05 | NA | FF4193 |  | TX49 (?SG) |  | S9500(EU) |
+| Finepix S5200 Zoom | Jul/05 | NA | FF4193 |  | MIPS (TX49 SG?) |  | S5600(EU) |
+| Finepix S9000 Zoom | Jul/05 | X2 | FF4193 |  | MIPS (TX49 SG?) | Norti(c) MiSPO | S9500(EU) |
 | Finepix F30 Zoom | Feb/06 | X2 | FF4198 |  | ARM1136F-S | Norti(c) MiSPO |  |
 | Finepix Z3 | May/06 | X2 |  |  | ARM | Norti(c) MiSPO |  |
 | Finepix S9600 | Aug/06 | NA | FF4193 (?SG) |  | MIPS TX49 (?SG) |  | S9100 |
@@ -34,7 +32,6 @@
 | Finepix S2000HD | Aug/08 | LEN | EV2MV |  | Sanyo  |  |  |
 | Finepix F200EXR | Feb/09 | X3 | FF4218 |  |  | Norti(c) MiSPO |  |
 | Finepix S200EXR | Jun/09 | X3 |  |  |  | Norti(c) MiSPO |  |
-| Finepix Z35 | Jun/09 | NA |  |  |  |  |  |
 | Finepix F80EXR | Feb/10 | X3 | FF4221 |  | ARM1136F-S | Norti(c) MiSPO |  |
 | Finepix HS10 | Feb/10 | LEN | EV4X1 |  | Sanyo ARM9E-class MPU Core |  | HS11 |
 | Finepix JX200 | Feb/10 | RHIR | Altek AL8910 |  |  |  |  |
@@ -42,7 +39,6 @@
 | Finepix AV100 | Feb/10 | RHIR | Altek AL8800 |  | ARCompact |  |  |
 | Finepix S1600 | Feb/10 | RHIR | Altek AL8910 |  | ARC |  | S1700, S1800, S1850, S1880, S1900, S2500, S2600, S2700 |
 | Finepix Z700EXR | Feb/10 | X3 |  |  | ARM | Norti(c) MiSPO |  |
-| Finepix S2800HD | Jul/10 | NA |  |  |  |  |  |
 | Finepix F300EXR | Jul/10 | X3 | FF4221 |  | ARM | Norti(c) MiSPO | F305EXR |
 | Finepix Z800EXR | Jul/10 | X3 |  |  | ARM | Norti(c) MiSPO |  |
 | Finepix REAL3DW3 | Aug/10 | X3 | FF4219 |  | RP Processor 3D HD, ARM | Norti(c) MiSPO |  |
