@@ -2,9 +2,13 @@ Based on [[CPU-and-OS-History-Table]]
 
 ## Prehistory
 
-The Fujifilm Fujix DS-1P camera, developed in collaboration with Toshiba, released in 1988, is considered the first "truly digital" camera. DPReview tracks [Fujifilm timeline](https://www.dpreview.com/products/timeline?year=all&brand=Fujifilm&category=cameras) starting with the 1998 camera Fujifilm DS-300. However, these early cameras are likely not very feasible to reverse-engineer today, as finding both the firmware and hardware that still works is extremely difficult, if not impossible.
+The Fujifilm Fujix DS-1P, developed in collaboration with Toshiba and released in 1988, is often considered the first “truly digital” camera.
 
-In January 2000, Fujifilm introduced the FinePix-branded cameras, including the FinePix S1 Pro -- a Nikon F-mount film(!) SLR body fitted with an APS-C(!) digital sensor. These first Finepix cameras used Fujifilm’s first-generation SuperCCD sensor design. There is no clear evidence of the CPU architecture used in these early FinePix models, as firmware updates were handled mainly through Fujifilm service centres rather than released publicly, making them unavailable for reverse engineering.
+Another interesting early line is the Nikon-co-branded Fujix DS-5xx series, developed between 1994 and 1998 (see the [[Nikon E2/E2N](https://camera-wiki.org/wiki/Nikon_E2/E3)](https://camera-wiki.org/wiki/Nikon_E2/E3)). In these models, Fujifilm appears to have provided the digital “brains” integrated into what was essentially a film-era Nikon SLR body.
+
+These early cameras are not very practical reverse-engineering targets today --locating both the firmware and hardware that still functions is extremely difficult, if not impossible. Even DPReview’s [[Fujifilm timeline](https://www.dpreview.com/products/timeline?year=all&brand=Fujifilm&category=cameras)](https://www.dpreview.com/products/timeline?year=all&brand=Fujifilm&category=cameras) starts only with the 1998 Fujifilm DS-300.
+
+In January 2000, Fujifilm introduced the FinePix brand, including the FinePix S1 Pro—still based on a Nikon F-mount film SLR body, but fitted with an APS-C (!) first-generation SuperCCD sensor design. There is no clear evidence of the CPU architecture used in these early FinePix models -- firmware updates were typically handled through Fujifilm service centres rather than released publicly, leaving little material available for reverse engineering.
 
 ## Ancient History (2003-2010)
 
