@@ -22,7 +22,7 @@ Around 2005 Fujifilm ported the FF RTOS API to run on top of the µITRON 4.0, wh
 
 Fujifilm's _in-house_ camera platform continued to use single-core ARM systems running the Norti RTOS kernel, wrapped in the FF RTOS API, up until 2010. 
 
-From a reverse-engineering perspective, VxWorks 5.5 based cameras I think are a somewhat exotic target. Although VxWorks 5.5 is well documented and MIPS64 is well supported, only 3 Fujifilm models (S7000, S3 Pro and S710) have publicly available firmware for analysis. At the time, many cameras received updates only through service centers if at all.
+From a reverse-engineering perspective, VxWorks 5.5 based cameras I think are a somewhat exotic target. Although VxWorks 5.5 is [well documented](https://edelivery.windriver.com/release/vxworks/vxworks-5.5.1/source/GCC2.9.6_VxWorks5.5.1.zip) and MIPS64 is well supported by GHidra, only 3 Fujifilm models (S7000, S3 Pro and S710) have publicly available firmware for analysis. At the time, many cameras received updates only through service centers if at all.
 
 Firmware for more modern cameras running Norti RTOS is more widely available. Three models use Norti on MIPS64, more than ten models run Norti RTOS on ARM, and one model, the F440, uses M32R (though I cannot say much about that one yet).
 
