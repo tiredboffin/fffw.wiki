@@ -4,7 +4,7 @@ Based on [[CPU-and-OS-History-Table]]
 
 The Fujifilm Fujix DS-1P, developed in collaboration with Toshiba and released in 1988, is often considered the first “truly digital” camera.
 
-Another interesting early line is the Nikon-co-branded Fujix DS-5xx series, developed between 1994 and 1998 (see the [[Nikon E2/E2N](https://camera-wiki.org/wiki/Nikon_E2/E3). In these models, Fujifilm appears to have provided the digital “brains” integrated into what was essentially a film-era Nikon SLR body.
+Another interesting early line is the Nikon-co-branded Fujix DS-5xx series, developed between 1994 and 1998 (see the [Nikon E2/E2N](https://camera-wiki.org/wiki/Nikon_E2/E3). In these models, Fujifilm appears to have provided the digital “brains” integrated into what was essentially a film-era Nikon SLR body.
 
 These early cameras are not very practical reverse-engineering targets today --locating both the firmware and hardware that still functions is extremely difficult, if not impossible. Even DPReview’s [Fujifilm timeline](https://www.dpreview.com/products/timeline?year=all&brand=Fujifilm&category=cameras) starts only with the 1998 Fujifilm DS-300.
 
