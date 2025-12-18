@@ -20,7 +20,7 @@ Another firmware leak comes from the FinePix S7000, announced in July 2003. Stri
 
 More detailed Ghidra analysis of the S7000 firmware shows that most of the system software hides the underlying [VxWorks 5.5 API](https://prex.jlab.org/wiki/images/8/86/Vxworks_programmers_guide5.5.pdf) behind a higher-level “FF RTOS” interface. This layer presents a unified system API and effectively acts as the camera’s kernel-level RTOS abstraction. Some form of this “FF API” persists even in much later generations, up to the X-Processor 5 cameras.
 
-This FF RTOS layer does not appear in the pSOS+ based S602Z/S2Pro firmware.
+The pSOS+-based S602Z/S2 Pro firmware does not contain this FF RTOS layer, suggesting it was added during the move to VxWorks 5.5.
 
 Around 2005 Fujifilm ported the FF RTOS API to run on top of the µITRON 4.0, when the company adopted the [Norti MiSPO RTOS](http://www.mispo.co.jp/document/no4guide.pdf) first on MIPS64 (for e.g. FinePix F10, February 2005) and later on a single-core [ARM1136F-S](https://en.wikipedia.org/wiki/ARM11) (FinePix F30, February 2006).
 
