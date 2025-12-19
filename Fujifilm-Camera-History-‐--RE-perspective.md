@@ -58,7 +58,7 @@ The GFX100 (September 2018) introduced a new Linux subsystem for the networking 
 
 ## Parallel History (2007-2020)
 
-Fujifilm has worked with several different ODM vendors over the years, creating a remarkable zoo of camera designs from a reverse-engineering perspective. Many models appear to have been developed -- and likely manufactured -- by Sanyo’s Xacti division, as they use Sanyo’s EV1 and EV2 main SoCs. These models are ARM-based; however, there are also Fujifilm-branded cameras built on Altek, Zoran and other platforms that feature ARCompact, MIPS and more exotic CPU architectures.
+Fujifilm has worked with several different ODM vendors over the years, creating a remarkable zoo of camera designs from a reverse-engineering perspective. Many models appear to have been developed -- and likely manufactured -- by Sanyo’s Xacti division, as they use Sanyo’s EV1 and EV2 main SoCs. These models are ARM-based; however, there are also Fujifilm-branded cameras built on Altek, Zoran, Ability and perhaps other platforms that feature ARCompact, MIPS and more exotic CPU architectures.
 
 These same ODMs supplied designs for other manufacturers too --  Nikon, Kodak, Olympus, Panasonic etc -- particularly for their lower-end compact lines. From a reversing perspective, it these cameras are of any interest, it might make more sense to group reversing efforts by ODM vendor rather than by brand. For example, this [hack](https://chdk.setepontos.com/index.php?topic=6484.msg87768#msg87768) equally applies to  many Altek based cameras (for e.g. Finepix AV200, Nikon Coolpix L23 etc).
 
