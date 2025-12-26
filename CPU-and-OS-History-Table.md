@@ -7,23 +7,26 @@
 | Finepix 50i | May/01 | NA | FF4125 (SG) |  | Mitsubishi M32Rx (SG) |  |  |
 | Finepix A101 | Aug/01 | NA | FF4128 (SG) |  | Mitsubishi M32Rx (SG) |  |  |
 | Finepix 30i | Oct/01 | NA | FF4128 (SG) |  | Mitsubishi M32Rx (SG) |  |  |
-| Finepix F601 Zoom | Jan/02 | NA | FF4127 |  | Mitsubishi M32RX (or R2?) | pSOS+ |  |
+| Finepix F601 Zoom | Jan/02 | S3* | FF4127 |  | Mitsubishi M32RX (or R2?) | pSOS+ |  |
 | Finepix S2PRO | Jan/02 | S3* | FF4127 | Ghidra XML | Mitsubishi M32RX (or R2?) | pSOS+ |  |
 | Finepix S602 Zoom | Jan/02 | S3* | FF4127 |  | Mitsubishi M32RX (or R2?) | pSOS+ |  |
 | FinePix F700 | Feb/03 | NA | FF4147 |  | MIPS Toshiba TX49/H2 | VxWorks 5.5 Wind River Systems |  |
 | Finepix S7000 Zoom | Jul/03 | X0* | FF4169 | Ghidra XML | MIPS Toshiba TX4927 | VxWorks 5.5 Wind River Systems |  |
 | Finepix S5000 Zoom | Jul/03 | NA | FF4147 |  | MIPS Toshiba TX49 (?SG) | VxWorks 5.5 Wind River Systems |  |
 | Finepix S3PRO | Feb/04 | X1 | FF4147 |  | MIPS Toshiba TX49/H2  T8K15BXB | VxWorks 5.5 Wind River Systems |  |
-| Finepix S20PRO Zoom | Feb/04 | NA | FF4147 |  | MIPS Toshiba TX49/H2 | VxWorks 5.5 Wind River Systems |  |
-| Finepix F710 | Feb/04 | X1 |  |  | MIPS Toshiba TX4927 | VxWorks 5.5 Wind River Systems |  |
+| Finepix S20PRO Zoom | Feb/04 | X0* | FF4147 |  | MIPS Toshiba TX4927 | VxWorks 5.5 Wind River Systems |  |
+| Finepix F710 | Feb/04 | X1 | FF4147 (SG) |  | MIPS Toshiba TX4927 | VxWorks 5.5 Wind River Systems |  |
 | Finepix F440 Zoom | Jul/04 | X1 | FF4170 (SG) |  | Renesas M32R | Norti(c) MiSPO |  |
-| FinePix S3500 Zoom | Jul/04 | X3* | 8J30004ABG-FF4170 |  | Renesas M32R | Norti(c) MiSPO | S3100 |
-| Finepix S5100 Zoom | Jul/04 | NA | FF4147 |  | MIPS Toshiba TX49/H2 | VxWorks 5.5 Wind River Systems | S5500 |
+| FinePix S3500 Zoom | Jul/04 | X0* | 8J30004ABG-FF4170 |  | Renesas M32R | Norti(c) MiSPO | S3100 |
+| Finepix S5100 Zoom | Jul/04 | NA | FF4147 |  | MIPS Toshiba TX49 | VxWorks 5.5 Wind River Systems | S5500 |
 | Finepix F10 Zoom | Feb/05 | X2 | FF4195 = T8K29BAMBG (SG) |  | MIPS Toshiba TX49 | Norti(c) MiSPO | F11 |
-| Finepix S5200 Zoom | Jul/05 | X3* | FF4193 = T8K.. |  | MIPS (Toshiba TX49 SG?) | Norti(c) MiSPO | S5600(EU) |
+| Finepix Z1 | Feb/05 | X0* |  |  | MIPS Toshiba TX49 | Norti(c) MiSPO |  |
+| Finepix S5200 Zoom | Jul/05 | X0* | FF4193 = T8K.. |  | MIPS (Toshiba TX49 SG?) | Norti(c) MiSPO | S5600(EU) |
 | Finepix S9000 Zoom | Jul/05 | X2 | FF4193 |  | MIPS (Toshiba TX49 SG?) | Norti(c) MiSPO | S9500(EU) |
+| Finepix F455 Zoom | Sep/05 | X0* | FF4170 (SG) |  | Renesas M32R | Norti(c) MiSPO |  |
+| Finepix Z2 | Oct/05 | X0* | FF4195 (SG) |  | MIPS Toshiba TX49 | Norti(c) MiSPO |  |
 | Finepix F30 Zoom | Feb/06 | X2 | FF4198 |  | ARM1136F-S | Norti(c) MiSPO |  |
-| Finepix Z3 | May/06 | X2 |  |  | ARM | Norti(c) MiSPO |  |
+| Finepix Z3 | May/06 | X2 | FF4198 (SG) |  | ARM1136F-S | Norti(c) MiSPO |  |
 | Finpix S6000fd | Jul/06 | NA | FF4198,FF4199 |  | ARM1136F-S | Norti(c) MiSPO | S6500FD |
 | Finepix S9600 | Aug/06 | NA | FF4193 (?SG) = T8K29AAAMBG? |  | MIPS Toshiba TX49 (SG?) |  | S9100 |
 | Finepix S5PRO | Sep/06 | X2+ | FF4193,FF4199 |  | MIPS (Toshiba TX49 SG?) | Norti(c) MiSPO |  |
