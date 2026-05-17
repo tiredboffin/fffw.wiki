@@ -6,15 +6,25 @@ The Fujifilm Fujix DS-1P, developed in collaboration with Toshiba and released i
 
 Another interesting early line is the Nikon-co-branded [Fujix DS-5xx series](https://camera-wiki.org/wiki/Nikon_E2/E3), developed between 1994 and 1998. In these models, Fujifilm provided the digital “brains” integrated into what was essentially a film-era Nikon SLR body.
 
-These early Fujix cameras are not very practical reverse-engineering targets today --locating both the firmware and hardware that still functions is extremely difficult, if not impossible. Even DPReview’s [Fujifilm timeline](https://www.dpreview.com/products/timeline?year=all&brand=Fujifilm&category=cameras) starts only with the 1998 Fujifilm DS-300.
+Clip-it DS (or DX) was another brand used for Fujifilm digital cameras in 1996-1997, Clip-it DS-7 was also rebaged as Apple Quicktake 200.
 
-In January 2000, Fujifilm introduced the FinePix brand, including the FinePix S1 Pro -- still based on a Nikon F-mount film SLR body, but fitted with an APS-C (!) first-generation SuperCCD sensor design. There is no clear evidence of the CPU architecture used in these early FinePix models -- firmware updates were typically handled through Fujifilm service centres rather than released publicly, leaving little material available for reverse engineering. However, leaked service manuals for this generation often include detailed schematics that reference a main chip labeled FF4125, reportedly running an Mitsubishi Electric M32Rx core.
+Little known about hardware and firmware of these early cameras and they are not very practical reverse-engineering targets today --locating both the firmware and working hardware that still functions is extremely difficult, if not impossible. Even DPReview’s [Fujifilm timeline](https://www.dpreview.com/products/timeline?year=all&brand=Fujifilm&category=cameras) starts only with the 1998 Fujifilm DS-300.
+
+To my knowledge, the first camera that mentioned the CPU model and was marketed as having a new "RISC CPU" was the MX-2700, announced in February 1999. It was quickly followed by the "Dual RISC CPU" MX-2900 in May of the same year.
+
+These cameras used an M32R core based SoC -- and the MX-2900 even had two of them -- an off the shelf Mitsubishi 32-bit "microcomputer", the M32000D4BFP-80 chip, with a 16-bit data bus and 2 MB of fast internal DRAM.
+
+In January 2000, Fujifilm introduced the FinePix brand, including the FinePix S1 Pro. It was still based on a Nikon F-mount film SLR body, but fitted with an APS-C (!) first-generation SuperCCD sensor design.
+
+Leaked service manuals for this generation of FinePix cameras, including the S1 Pro, 4900Z, 6800Z, 6900Z, and others, often include detailed schematics that reference a main chip labeled FF4125. It reportedly runs a Mitsubishi Electric M32Rx core, which is an extension of the M32R used in the previous MX models, with more instructions and a wider 32-bit data path.
+
+There is no direct evidence of the OS used in these early models. Firmware updates were typically handled through Fujifilm service centers rather than released publicly, leaving little material available for reverse engineering. It is also likely that the firmware was in ROM and  was not even updatable.
 
 ## Ancient History (2003-2010)
 
-The oldest Fujifilm firmware currently known to exist for “archaeological” analysis comes from the FinePix S2 Pro and FinePix S602Z, both announced in January 2002. The firmware, distributed in [S-record format](https://en.wikipedia.org/wiki/Motorola_S-record), was reportedly leaked by a Fujifilm support employee [long ago](https://www.dpreview.com/forums/threads/s602-new-firmware.430068/). Based on embedded strings, both cameras run on a Mitsubishi Electric M32R processor paired with the pSOS+ real-time operating system from Integrated Systems Inc. 
+The oldest Fujifilm firmware currently known to exist for “archaeological” analysis comes from the FinePix S2 Pro, FinePix S601Z and Finepix S602Z, all announced in January 2002. The firmware, distributed in [S-record format](https://en.wikipedia.org/wiki/Motorola_S-record), was reportedly leaked by a Fujifilm support employee [long ago](https://www.dpreview.com/forums/threads/s602-new-firmware.430068/). Based on embedded strings, both cameras run on a Mitsubishi Electric M32RX processor paired with the pSOS+ real-time operating system from Integrated Systems Inc. 
 
-As far as I know, this remains the earliest directly verifiable evidence of the CPU architecture and Operation System used in Fujifilm digital cameras.
+As far as I know, this remains the earliest directly verifiable evidence of the Operating System used in Fujifilm digital cameras.
 
 Another firmware leak comes from the FinePix S7000, announced in July 2003. String analysis indicates that it runs on a MIPS64-based Toshiba TX49 processor together with the VxWorks 5.5 RTOS from Wind River. Several later models, including the FinePix S3 Pro and S5100, appear to follow the same design path, using the TX49 family and the same VxWorks 5.5 RTOS.
 
