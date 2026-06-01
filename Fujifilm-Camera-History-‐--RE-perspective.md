@@ -14,7 +14,7 @@ To my knowledge, the first camera that mentioned the CPU model and was marketed 
 
 These cameras used an M32R core based SoC -- and the MX-2900 even had two of them -- an off the shelf Mitsubishi 32-bit "microcomputer", the M32000D4BFP-80 chip, with a 16-bit data bus and 2 MB of fast internal DRAM.
 
-In January 2000, Fujifilm introduced the FinePix brand, including the FinePix S1 Pro. It was still based on a Nikon F-mount film SLR body, but fitted with an APS-C (!) first-generation SuperCCD sensor design.
+In January 2000, Fujifilm introduced the FinePix brand, including the FinePix S1 Pro. It was based on a Nikon F-mount film SLR body, but fitted with an APS-C (!) first-generation SuperCCD sensor design.
 
 Leaked service manuals for this generation of FinePix cameras, including the S1 Pro, 4900Z, 6800Z, 6900Z, and others, often include detailed schematics that reference a main chip labeled FF4125. It reportedly runs a Mitsubishi Electric M32Rx core, which is an extension of the M32R used in the previous MX models, with more instructions and a wider 32-bit data path.
 
