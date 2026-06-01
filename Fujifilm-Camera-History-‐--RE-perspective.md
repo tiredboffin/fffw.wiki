@@ -10,7 +10,7 @@ Clip-it DS (or DX) was another brand used for Fujifilm digital cameras in 1996-1
 
 Little known about hardware and firmware of these early cameras and they are not very practical reverse-engineering targets today --locating both the firmware and working hardware that still functions is extremely difficult, if not impossible. Even DPReview’s [Fujifilm timeline](https://www.dpreview.com/products/timeline?year=all&brand=Fujifilm&category=cameras) starts only with the 1998 Fujifilm DS-300.
 
-To my knowledge, the first camera that mentioned the CPU model and was marketed as having a new "RISC CPU" was the MX-2700, announced in February 1999. It was quickly followed by the "Dual RISC CPU" MX-2900 in May of the same year.
+To my knowledge, the first camera that mentioned the CPU model and was marketed as having a new "RISC CPU" was the MX-2700, announced in February 1999. It was quickly followed by MX-1500 and the "Dual RISC CPU" MX-2900 in May of the same year.
 
 These cameras used an M32R core based SoC -- and the MX-2900 even had two of them -- an off the shelf Mitsubishi 32-bit "microcomputer", the M32000D4BFP-80 chip, with a 16-bit data bus and 2 MB of fast internal DRAM.
 
@@ -25,6 +25,8 @@ There is no direct evidence of the OS used in these early models. Firmware updat
 The oldest Fujifilm firmware currently known to exist for “archaeological” analysis comes from the FinePix S2 Pro, FinePix S601Z and Finepix S602Z, all announced in January 2002. The firmware, distributed in [S-record format](https://en.wikipedia.org/wiki/Motorola_S-record), was reportedly leaked by a Fujifilm support employee [long ago](https://www.dpreview.com/forums/threads/s602-new-firmware.430068/). Based on embedded strings, both cameras run on a Mitsubishi Electric M32RX processor paired with the pSOS+ real-time operating system from Integrated Systems Inc. 
 
 As far as I know, this remains the earliest directly verifiable evidence of the Operating System used in Fujifilm digital cameras.
+
+The ultra-compact line of the time -- the FinePix F401 from 2002 and the F410 early 2003 both based on Fuji MD2315 SoC -- based on the recent NOR flash dumps also ran the pSOS+ RTOS but on an NEC/Renesas V850E processor.
 
 Another firmware leak comes from the FinePix S7000, announced in July 2003. String analysis indicates that it runs on a MIPS64-based Toshiba TX49 processor together with the VxWorks 5.5 RTOS from Wind River. Several later models, including the FinePix S3 Pro and S5100, appear to follow the same design path, using the TX49 family and the same VxWorks 5.5 RTOS.
 
