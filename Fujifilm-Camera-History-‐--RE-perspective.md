@@ -2,15 +2,17 @@ Based on [[CPU-and-OS-History-Table]]
 
 ## Prehistory
 
-The Fujifilm Fujix DS-1P, developed in collaboration with Toshiba and released in 1988, is often considered the first “truly digital” camera. According to [digitalkamera museum](https://www.digitalkameramuseum.de/en/cameras/item/fujix-ds-1p-3) the camera used SRAM (i.e. battery powered) card. Simialrly, the follow up Fujix DS-X (1989) and Fujix DS-100 (1991) also used battery powered memory card.I think Fujix DS-100 is teh earliest camera available for reversing however on practice it is too rare and the earliest camera on ebay is perhaps DS-200f (1993).
+The Fujifilm Fujix DS-1P, developed in collaboration with Toshiba and released in 1988, is often considered the first “truly digital” camera. According to the [Digitalkamera Museum](https://www.digitalkameramuseum.de/en/cameras/item/fujix-ds-1p-3), it used an SRAM battery-powered card. Similarly, the follow-up Fujix DS-X, released in 1989, and Fujix DS-100, released in 1991, also used battery-powered memory cards.
 
-Another interesting early line is the Nikon-co-branded [Fujix DS-5xx series](https://camera-wiki.org/wiki/Nikon_E2/E3), developed between 1994 and 1998. In these models, Fujifilm provided the digital “brains” integrated into what was essentially a film-era Nikon SLR body.
+I think the Fujix DS-100 is probably the earliest camera that is realistically interesting for reverse engineering. In practice, however, it is too rare and the earliest Fujifilm digital camera that can still occasionally be found on eBay is perhaps the DS-200F from 1993.
 
-The eraliets camera I got for is Clip-it DS-7 (1996) Clip-it DS-10 (1997) -- Clip-It was another brand used for Fujifilm digital cameras in 1996-1997, Clip-it DS-8 was also rebaged as Apple Quicktake 200.
+Another interesting early line is the Nikon-co-branded [[Fujix DS-5xx series](https://camera-wiki.org/wiki/Nikon_E2/E3)](https://camera-wiki.org/wiki/Nikon_E2/E3), developed between 1994 and 1998. In these cameras, Fujifilm supplied the digital “brains,” integrating them into what was essentially a film-era Nikon SLR body.
+The earliest camera I got for is Clip-it DS-7 (1996) Clip-it DS-10 (1997) -- Clip-It was another brand used for Fujifilm digital cameras in 1996-1997, Clip-it DS-8 was also rebaged as Apple Quicktake 200. Hwver I had nto had time yet to analyse the cameras and don't knwo yet what CPU and RTOS they used.
 
-Little known about hardware and firmware of these early cameras and they are not very practical reverse-engineering targets today --locating both the firmware and working hardware that still functions is extremely difficult, if not impossible. Even DPReview’s [Fujifilm timeline](https://www.dpreview.com/products/timeline?year=all&brand=Fujifilm&category=cameras) starts only with the 1998 Fujifilm DS-300.
 
-To my knowledge, the first camera that mentioned the CPU model and was marketed as having a new "RISC CPU" was the MX-2700, announced in February 1999. It was quickly followed by MX-1500 and the "Dual RISC CPU" MX-2900 in May of the same year.
+Generally, little known about hardware and firmware of these early cameras and they are not very practical reverse-engineering targets today --locating both the firmware and working hardware that still functions is extremely difficult, if not impossible. Even DPReview’s [Fujifilm timeline](https://www.dpreview.com/products/timeline?year=all&brand=Fujifilm&category=cameras) starts only with the 1998 Fujifilm DS-300.
+
+To my knowledge, the first camera that mentioned the CPU model and was marketed as having a new "RISC CPU" was the Clip-it 50 (DX-8), announced in May 1998. It was quickly followed by NX-500, MX-600 Zoom, MX-2700, MX-1500 and the "Dual RISC CPU" MX-2900 in May of 1999.
 
 These cameras used an M32R core based SoC -- and the MX-2900 even had two of them -- an off the shelf Mitsubishi 32-bit "microcomputer", the M32000D4BFP-80 chip, with a 16-bit data bus and 2 MB of fast internal DRAM.
 
