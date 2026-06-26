@@ -2,11 +2,11 @@ Based on [[CPU-and-OS-History-Table]]
 
 ## Prehistory
 
-The Fujifilm Fujix DS-1P, developed in collaboration with Toshiba and released in 1988, is often considered the first “truly digital” camera.
+The Fujifilm Fujix DS-1P, developed in collaboration with Toshiba and released in 1988, is often considered the first “truly digital” camera. According to [digitalkamera museum](https://www.digitalkameramuseum.de/en/cameras/item/fujix-ds-1p-3) the camera used SRAM (i.e. battery powered) card. Simialrly, the follow up Fujix DS-X (1989) and Fujix DS-100 (1991) also used battery powered memory card.I think Fujix DS-100 is teh earliest camera available for reversing however on practice it is too rare and the earliest camera on ebay is perhaps DS-200f (1993).
 
 Another interesting early line is the Nikon-co-branded [Fujix DS-5xx series](https://camera-wiki.org/wiki/Nikon_E2/E3), developed between 1994 and 1998. In these models, Fujifilm provided the digital “brains” integrated into what was essentially a film-era Nikon SLR body.
 
-Clip-it DS (or DX) was another brand used for Fujifilm digital cameras in 1996-1997, Clip-it DS-7 was also rebaged as Apple Quicktake 200.
+The eraliets camera I got for is Clip-it DS-7 (1996) Clip-it DS-10 (1997) -- Clip-It was another brand used for Fujifilm digital cameras in 1996-1997, Clip-it DS-8 was also rebaged as Apple Quicktake 200.
 
 Little known about hardware and firmware of these early cameras and they are not very practical reverse-engineering targets today --locating both the firmware and working hardware that still functions is extremely difficult, if not impossible. Even DPReview’s [Fujifilm timeline](https://www.dpreview.com/products/timeline?year=all&brand=Fujifilm&category=cameras) starts only with the 1998 Fujifilm DS-300.
 
