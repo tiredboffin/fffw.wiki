@@ -6,21 +6,21 @@ The Fujifilm Fujix DS-1P, developed in collaboration with Toshiba and released i
 
 I think the Fujix DS-100 is probably the earliest camera that is realistically interesting for reverse engineering. In practice, however, it is too rare and the earliest Fujifilm digital camera that can still occasionally be found on eBay is perhaps the DS-200F from 1993.
 
-Another interesting early line is the Nikon-co-branded [[Fujix DS-5xx series](https://camera-wiki.org/wiki/Nikon_E2/E3)](https://camera-wiki.org/wiki/Nikon_E2/E3), developed between 1994 and 1998. In these cameras, Fujifilm supplied the digital “brains,” integrating them into what was essentially a film-era Nikon SLR body.
-The earliest camera I got for is Clip-it DS-7 (1996) Clip-it DS-10 (1997) -- Clip-It was another brand used for Fujifilm digital cameras in 1996-1997, Clip-it DS-8 was also rebaged as Apple Quicktake 200. Hwver I had nto had time yet to analyse the cameras and don't knwo yet what CPU and RTOS they used.
+Another interesting early line is the Nikon-co-branded [Fujix DS-5xx series](https://camera-wiki.org/wiki/Nikon_E2/E3), developed between 1994 and 1998. In these cameras, Fujifilm supplied the digital “brains,” integrating them into what was essentially a film-era Nikon SLR body.
 
+The earliest cameras I have obtained so far are the Clip-it DS-7 from 1996 and the Clip-it DS-10 from 1997. Clip-it was another brand used for Fujifilm digital cameras in 1996–1998,  the Clip-it DS-8 was also rebadged as the Apple QuickTake 200. However, I have not yet had time to analyze these cameras so I do not yet know what CPU or RTOS they used.
 
-Generally, little known about hardware and firmware of these early cameras and they are not very practical reverse-engineering targets today --locating both the firmware and working hardware that still functions is extremely difficult, if not impossible. Even DPReview’s [Fujifilm timeline](https://www.dpreview.com/products/timeline?year=all&brand=Fujifilm&category=cameras) starts only with the 1998 Fujifilm DS-300.
+In general, very little is known about the hardware and firmware of these early cameras and they are not very practical reverse-engineering targets today. Locating both the firmware and working hardware that still functions is extremely difficult, if not impossible. Even DPReview’s [Fujifilm timeline](https://www.dpreview.com/products/timeline?year=all&brand=Fujifilm&category=cameras) starts only with the 1998 Fujifilm DS-300.
 
-To my knowledge, the first camera that mentioned the CPU model and was marketed as having a new "RISC CPU" was the Clip-it 50 (DX-8), announced in May 1998. It was quickly followed by NX-500, MX-600 Zoom, MX-2700, MX-1500 and the "Dual RISC CPU" MX-2900 in May of 1999.
+To my knowledge, the first Fujifilm camera to mention the CPU model and be marketed as using a new "RISC CPU" was the Clip-it 50, also known as the DX-8, announced in May 1998. It was soon followed by the NX-500, MX-600 Zoom, MX-2700, MX-1500 and, in May 1999, the “Dual RISC CPU” MX-2900.
 
-These cameras used an M32R core based SoC -- and the MX-2900 even had two of them -- an off the shelf Mitsubishi 32-bit "microcomputer", the M32000D4BFP-80 chip, with a 16-bit data bus and 2 MB of fast internal DRAM.
+These cameras used an M32R core based SoC -- and the MX-2900 even had two of them -- an off the shelf Mitsubishi 32-bit "microcomputer", the M32000D4BFP-80 chip, with a 16-bit data bus and 2 or 4 MB of fast internal DRAM.
 
 In January 2000, Fujifilm introduced the FinePix brand, including the FinePix S1 Pro. It was based on a Nikon F-mount film SLR body, but fitted with an APS-C (!) first-generation SuperCCD sensor design.
 
 Leaked service manuals for this generation of FinePix cameras, including the S1 Pro, 4900Z, 6800Z, 6900Z, and others, often include detailed schematics that reference a main chip labeled FF4125. It reportedly runs a Mitsubishi Electric M32Rx core, which is an extension of the M32R used in the previous MX models, with more instructions and a wider 32-bit data path.
 
-There is no direct evidence of the OS used in these early models. Firmware updates were typically handled through Fujifilm service centers rather than released publicly, leaving little material available for reverse engineering. It is also likely that the firmware was in ROM and  was not even updatable.
+There is no direct evidence (yet) of the OS used in these early models. Firmware updates were typically handled through Fujifilm service centers rather than released publicly, leaving little material available for reverse engineering. It is also likely that the firmware was in ROM and  was not even updatable.
 
 ## Ancient History (2003-2010)
 
