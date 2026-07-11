@@ -4,43 +4,41 @@ Based on [[CPU-and-OS-History-Table]]
 
 The Fujifilm Fujix DS-1P, developed in collaboration with Toshiba and released in 1988, is often considered the first “truly digital” camera. According to the [Digitalkamera Museum](https://www.digitalkameramuseum.de/en/cameras/item/fujix-ds-1p-3), it used an SRAM battery-powered card. Similarly, the follow-up Fujix DS-X, released in 1989, and Fujix DS-100, released in 1991, also used battery-powered memory cards.
 
-I think the Fujix DS-100 is probably the earliest camera that is realistically interesting for reverse engineering. In practice, however, it is too rare and the earliest Fujifilm digital camera that can still occasionally be found on eBay is perhaps the DS-200F from 1993.
+I think the Fujix DS-100 is probably the earliest camera that is realistically available for reverse engineering. In practice, however, it is too rare and the earliest Fujifilm digital camera that can still occasionally be found on eBay is perhaps the Fujix DS-200F from 1993.
 
 Another interesting early line is the Nikon-co-branded [Fujix DS-5xx series](https://camera-wiki.org/wiki/Nikon_E2/E3), developed between 1994 and 1998. In these cameras, Fujifilm supplied the digital “brains,” integrating them into what was essentially a film-era Nikon SLR body.
 
-The earliest cameras I have obtained so far are the Clip-it DS-7 from 1996 and the Clip-it DS-10 from 1997. Clip-it was another brand used for Fujifilm digital cameras in 1996–1998,  the Clip-it DS-8 was also rebadged as the Apple QuickTake 200. However, I have not yet had time to analyze these cameras so I do not yet know what CPU or RTOS they used.
+Clip-it was another brand used for Fujifilm digital pocket cameras in 1996–1998,  the Clip-it DS-8 was also rebadged as the Apple QuickTake 200.
 
-In general, very little is known about the hardware and firmware of these early cameras and they are not very practical reverse-engineering targets today. Locating both the firmware and working hardware that still functions is extremely difficult, if not impossible. Even DPReview’s [Fujifilm timeline](https://www.dpreview.com/products/timeline?year=all&brand=Fujifilm&category=cameras) starts only with the 1998 Fujifilm DS-300.
+In general, very little is known about the hardware and firmware of these early cameras and they are not very practical reverse-engineering targets today. Locating both the firmware and working hardware that still functions is extremely difficult, if not impossible. Even DPReview’s [Fujifilm timeline](https://www.dpreview.com/products/timeline?year=all&brand=Fujifilm&category=cameras) starts only with the 1998 Fujix DS-300.
+
+The earliest cameras I have managed to obtain so far are the Clip-it DS-7 from 1996 and the Clip-it DS-10 (also known as DX10) from 1997. However, I have not yet had time to analyze these cameras so I do not yet know what CPU or RTOS they used.
 
 To my knowledge, the first Fujifilm camera to mention the CPU model and be marketed as using a new "RISC CPU" was the Clip-it 50, also known as the DX-8, announced in May 1998. It was soon followed by the NX-500, MX-600 Zoom, MX-2700, MX-1500 and, in May 1999, the “Dual RISC CPU” MX-2900.
 
-These cameras used an M32R core based SoC -- and the MX-2900 even had two of them -- an off the shelf Mitsubishi 32-bit "microcomputer", the M32000D4BFP-80 chip, with a 16-bit data bus and 2 or 4 MB of fast internal DRAM.
+These cameras used Fujifilm Image Processor SoC and a _separate_ M32R/D core based SoC -- and the MX-2900 even had two of them -- an off the shelf Mitsubishi 32-bit "microcomputer", the M32000D4BFP-80 chip, with a 16-bit data bus and 2 or 4 MB of fast internal DRAM.
+
+## Ancient History (2000-2010)
 
 In January 2000, Fujifilm introduced the FinePix brand, including the FinePix S1 Pro. It was based on a Nikon F-mount film SLR body, but fitted with an APS-C (!) first-generation SuperCCD sensor design.
 
-Leaked service manuals for this generation of FinePix cameras, including the S1 Pro, 4900Z, 6800Z, 6900Z, and others, often include detailed schematics that reference a main chip labeled FF4125. It reportedly runs a Mitsubishi Electric M32Rx core, which is an extension of the M32R used in the previous MX models, with more instructions and a wider 32-bit data path.
+Leaked service manuals for this generation of FinePix cameras, including the S1 Pro, 4900Z, 6800Z, 6900Z, and others, often include detailed schematics that reference a main chip labeled FF4125. 
 
-There is no direct evidence (yet) of the OS used in these early models. Firmware updates were typically handled through Fujifilm service centers rather than released publicly, leaving little material available for reverse engineering. It is also likely that the firmware was in ROM and  was not even updatable.
+Firmware updates for these cameras were typically performed through Fujifilm service centers rather than released publicly, leaving little material available for reverse engineering. However, NOR flash dumps that I obtained from several early FF4125-based cameras contain embedded strings indicating that they used a Mitsubishi Electric M32Rx processor -- an enhanced derivative of the M32R/D used in the earlier MX-series models, with additional instructions and a full 32-bit data path -- and ran the pSOS+ real-time operating system from Integrated Systems, Inc. FF4125 also appears to have been Fujifilm’s first chip to integrate the image processor and CPU core into a single device. As far as I know, this is the earliest directly verifiable evidence of the CPU and the operating system used in Fujifilm digital cameras.
 
-## Ancient History (2003-2010)
+For the later generation of cameras  -- FinePix S2 Pro, FinePix S601Z and Finepix S602Z, all announced in January 2002 -- the firmware, was reportedly leaked by a Fujifilm support employee [long ago](https://www.dpreview.com/forums/threads/s602-new-firmware.430068/) and it was distributed in [S-record format](https://en.wikipedia.org/wiki/Motorola_S-record) to service centers. 
 
-The oldest Fujifilm firmware currently known to exist for “archaeological” analysis comes from the FinePix S2 Pro, FinePix S601Z and Finepix S602Z, all announced in January 2002. The firmware, distributed in [S-record format](https://en.wikipedia.org/wiki/Motorola_S-record), was reportedly leaked by a Fujifilm support employee [long ago](https://www.dpreview.com/forums/threads/s602-new-firmware.430068/). Based on embedded strings, both cameras run on a Mitsubishi Electric M32RX processor paired with the pSOS+ real-time operating system from Integrated Systems Inc. 
-
-As far as I know, this remains the earliest directly verifiable evidence of the Operating System used in Fujifilm digital cameras.
-
-The ultra-compact line of the time -- the FinePix F401 from 2002 and the F410 early 2003 both based on Fuji MD2315 SoC -- based on the recent NOR flash dumps also ran the pSOS+ RTOS but on an NEC/Renesas V850E processor.
+The ultra-compact line of the time -- the FinePix F401 from 2002 and the F410 early 2003 both based on Fuji MD2315 SoC (Fujifilm Micro Devices?) -- based on the recent NOR flash dumps also ran the (slightly different version of) pSOS+ RTOS but and included NEC/Renesas V850E core.
 
 Another firmware leak comes from the FinePix S7000, announced in July 2003. String analysis indicates that it runs on a MIPS64-based Toshiba TX49 processor together with the VxWorks 5.5 RTOS from Wind River. Several later models, including the FinePix S3 Pro and S5100, appear to follow the same design path, using the TX49 family and the same VxWorks 5.5 RTOS.
 
 More detailed Ghidra analysis of the S7000 firmware shows that most of the system software hides the underlying [VxWorks 5.5 API](https://prex.jlab.org/wiki/images/8/86/Vxworks_programmers_guide5.5.pdf) behind a higher-level “FF RTOS” interface. This layer presents a unified system API and effectively acts as the camera’s kernel-level RTOS abstraction. Some form of this “FF API” persists even in much later generations, up to the X-Processor 5 cameras.
 
-The pSOS+-based S602Z/S2 Pro firmware does not contain this FF RTOS layer, suggesting it was added during the move to VxWorks 5.5.
-
-Around 2005 Fujifilm ported the FF RTOS API to run on top of the µITRON 4.0, when the company adopted the [Norti MiSPO RTOS](http://www.mispo.co.jp/document/no4guide.pdf) first on MIPS64 (for e.g. FinePix F10, February 2005) and later on a single-core [ARM1136F-S](https://en.wikipedia.org/wiki/ARM11) (FinePix F30, February 2006).
+The pSOS+-based S602Z/S2 Pro firmware does not contain this FF RTOS abstraction layer, suggesting that the layer was introduced during the transition to VxWorks 5.5. One possible explanation is that Wind River's acquisition of Integrated Systems and subsequent discontinuation of pSOS+ prompted Fujifilm to add the layer to ease migration to different RTOS - first to WindRiver's own VxWorks and later around 2005 Fujifilm ported the FF RTOS API to run on top of the µITRON 4.0, when the company adopted the [Norti MiSPO RTOS](http://www.mispo.co.jp/document/no4guide.pdf) first on MIPS64 (for e.g. FinePix F10, February 2005) and later on a single-core [ARM1136F-S](https://en.wikipedia.org/wiki/ARM11) (FinePix F30, February 2006).
 
 Fujifilm's _in-house_ camera platform continued to use single-core ARM systems running the Norti RTOS kernel, wrapped in the FF RTOS API, up until 2010. 
 
-From a reverse-engineering perspective, pSOS+ and VxWorks 5.5 based cameras I think are a somewhat exotic targets. Although [pSOS+](https://manualzilla.com/doc/5780678/psosystem-system-calls) and [VxWorks 5.5](https://bitsavers.org/pdf/windRiver/VxWorks-5.5/DOC-14604-ND-00_OS_Libraries_API_Reference_200206.pdf) are well documented (with some public [code](https://edelivery.windriver.com/release/vxworks/vxworks-5.5.1/source/GCC2.9.6_VxWorks5.5.1.zip)) and MIPS64 is well supported by Ghidra (the same cannot be said for M32R though), only 2 Fujifilm models (S3 Pro and S710) have publicly available firmware for analysis. On the other hand, there is a special joy in reversing ancient architectures -- dead or dying CPUs and operating systems. It has little practical value, but offers a quiet satisfaction, like repairing an old VHS player to watch long-forgotten tapes.
+From a reverse-engineering perspective, pSOS+ and VxWorks 5.5 based cameras I think are a somewhat exotic targets. Although [pSOS+](https://manualzilla.com/doc/5780678/psosystem-system-calls) and [VxWorks 5.5](https://bitsavers.org/pdf/windRiver/VxWorks-5.5/DOC-14604-ND-00_OS_Libraries_API_Reference_200206.pdf) are well documented (with some public [code](https://edelivery.windriver.com/release/vxworks/vxworks-5.5.1/source/GCC2.9.6_VxWorks5.5.1.zip)) and MIPS64 ABI is well supported by Ghidra (the same cannot be said for the ancient [m32r](https://github.com/tiredboffin/ghidra-m32r) and [V850](https://github.com/tiredboffin/ghidra-v850-fuji) though), only 2 Fujifilm models (S3 Pro and S710) have publicly available firmware for analysis. On the other hand, there is a special joy in reversing ancient architectures -- dead or dying CPUs and operating systems. It has little practical value, but offers a quiet satisfaction, like repairing an old VHS player to watch long-forgotten tapes.
 
 Firmware for more modern cameras running Norti RTOS is more widely available. Three models use Norti on MIPS64, more than ten models run Norti RTOS on ARM, and one model, the F440, uses M32R (though I cannot say much about that one yet).
 
