@@ -14,7 +14,7 @@ In general, very little is known about the hardware and firmware of these early 
 
 The earliest cameras I have managed to obtain so far are the Clip-it DS-7 from 1996 and the Clip-it DS-10 (also known as DX10) from 1997. However, I have not yet had time to analyze these cameras so I do not yet know what CPU or RTOS they used.
 
-To my knowledge, the first Fujifilm camera to mention the CPU model and be marketed as using a new "RISC CPU" was the Clip-it 50, also known as the DX-8, announced in May 1998. It was soon followed by the NX-500, MX-600 Zoom, MX-2700, MX-1500 and, in May 1999, the “Dual RISC CPU” MX-2900.
+To my knowledge, the first Fujifilm camera to mention the CPU model and be marketed as using a new "RISC CPU" was the Clip-it 50, also known as the DX-8, announced in May 1998. It was soon followed by the MX-500, MX-600 Zoom, MX-2700, MX-1500 and, in May 1999, the “Dual RISC CPU” MX-2900.
 
 These cameras used Fujifilm Image Processor SoC and a _separate_ M32R/D core based SoC -- and the MX-2900 even had two of them -- an off the shelf Mitsubishi 32-bit "microcomputer", the M32000D4BFP-80 chip, with a 16-bit data bus and 2 or 4 MB of fast internal DRAM.
 
