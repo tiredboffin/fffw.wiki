@@ -28,7 +28,7 @@ Firmware updates for these cameras were typically performed through Fujifilm ser
 
 For the later generation of cameras  -- FinePix S2 Pro, FinePix S601Z and Finepix S602Z, all announced in January 2002 -- the firmware, was reportedly leaked by a Fujifilm support employee [long ago](https://www.dpreview.com/forums/threads/s602-new-firmware.430068/) and it was distributed in [S-record format](https://en.wikipedia.org/wiki/Motorola_S-record) to service centers. 
 
-The ultra-compact line of the time -- the FinePix F401 from 2002 and the F410 early 2003 both based on Fuji MD2315 SoC (Fujifilm Micro Devices?) -- based on the recent NOR flash dumps also ran the (slightly different version of) pSOS+ RTOS but and included NEC/Renesas V850E core.
+The ultra-compact line of the time -- the FinePix F401 from 2002 and the F410 early 2003 both based on Fuji MD2315 SoC (Fujifilm Micro Devices?) that combined Fujifilm Image Processor and NEC/Renesas V850E core and ran the slightly newer version of pSOS+ RTOS.  
 
 Another firmware leak comes from the FinePix S7000, announced in July 2003. String analysis indicates that it runs on a MIPS64-based Toshiba TX49 processor together with the VxWorks 5.5 RTOS from Wind River. Several later models, including the FinePix S3 Pro and S5100, appear to follow the same design path, using the TX49 family and the same VxWorks 5.5 RTOS.
 
