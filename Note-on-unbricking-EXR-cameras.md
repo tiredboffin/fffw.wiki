@@ -8,7 +8,7 @@ Its main job is to initialise the minimum hardware needed to boot, including DRA
 
 For recovery purposes, the interesting part is that the boot ROM also includes a path for loading code from a **FAT-formatted SD card** instead of NAND. When the camera is powered on with the SD boot key combination held down (typically Fn + back dial), it looks at the SD card and expects to find:
 
-- Hardware configuration data,in `ffsys.bin`
+- Hardware configuration data in `ffsys.bin`
 - A stage0 loader in `ffboot.bin`
 
 That stage0 loader can do something as simple as blink an LED (see the example code in `fffw/boot`) or it can reprogram NAND or run DOOM. This provides a possible recovery path for a camera bricked by a faulty firmware update.
@@ -21,7 +21,7 @@ For example, I have an unpublished implementation (ffre) that directly programs 
 
 With help from agents, a more practical approach is to reuse the NAND-handling code in the normal firmware rather than reimplement it from scratch. 
 
-- There has also been at least one successful experiment using the NAND programming function in the loaded firmware to selectively rewrite a single NAND block containing faulty code.
+- There has been at least one successful experiment using the NAND programming function in the loaded firmware to selectively rewrite a single NAND block containing faulty code.
 
 - Or the agents can create the loader directly from a patched standard firmware image (DAT file). The boot ROM loads it from SD and it then uses the standard firmware update functionality. 
 
